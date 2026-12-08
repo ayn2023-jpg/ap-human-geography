@@ -1,0 +1,883 @@
+[
+  {
+    "id": "3a-core-term-1",
+    "sectionId": "culture-foundations",
+    "slides": [
+      9,
+      15
+    ],
+    "name": "Habit",
+    "definition": "A repeated act performed by an individual.",
+    "example": "One student follows a personal study routine.",
+    "contrast": "Custom concerns a group; tradition concerns transmission across generations.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p34#slide=id.p34"
+  },
+  {
+    "id": "3a-core-term-2",
+    "sectionId": "culture-foundations",
+    "slides": [
+      9,
+      15
+    ],
+    "name": "Custom",
+    "definition": "A repeated practice shared by a group.",
+    "example": "A community regularly follows the same celebration practice.",
+    "contrast": "A habit can belong to one person.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p34#slide=id.p34"
+  },
+  {
+    "id": "3a-core-term-3",
+    "sectionId": "culture-foundations",
+    "slides": [
+      15,
+      27
+    ],
+    "name": "Tradition",
+    "definition": "A practice passed from one generation to another.",
+    "example": "Families teach a song or celebration to their children.",
+    "contrast": "A recent widespread trend does not automatically become a tradition.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g2905d07accb_0_15#slide=id.g2905d07accb_0_15"
+  },
+  {
+    "id": "3a-core-term-4",
+    "sectionId": "culture-foundations",
+    "slides": [
+      9
+    ],
+    "name": "Mentifact",
+    "definition": "An idea, value, belief, or body of knowledge within a culture.",
+    "example": "A belief about the proper way to behave toward elders.",
+    "contrast": "A physical building is part of material culture or the cultural landscape.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p34#slide=id.p34"
+  },
+  {
+    "id": "3a-core-term-5",
+    "sectionId": "culture-foundations",
+    "slides": [
+      10,
+      15
+    ],
+    "name": "Cultural landscape",
+    "definition": "The visible imprint of human activity on the physical environment.",
+    "example": "Buildings, cultivated fields, signs, and roads.",
+    "contrast": "A natural feature alone does not show how people have modified a place.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g140e48798a_0_5#slide=id.g140e48798a_0_5"
+  },
+  {
+    "id": "3a-core-term-6",
+    "sectionId": "culture-foundations",
+    "slides": [
+      11
+    ],
+    "name": "Cultural hearth",
+    "definition": "A place where a cultural trait or innovation originates.",
+    "example": "The center from which a new activity begins to spread.",
+    "contrast": "Origin describes the hearth; diffusion describes movement from it.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-term-7",
+    "sectionId": "culture-foundations",
+    "slides": [
+      11,
+      16,
+      20,
+      27
+    ],
+    "name": "Folk culture",
+    "definition": "Locally rooted practices commonly associated with small communities, inherited traditions, and gradual change.",
+    "example": "An orally transmitted song about familiar community life.",
+    "contrast": "These are general patterns, not a claim that all folk communities are identical or unchanging.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-term-8",
+    "sectionId": "culture-foundations",
+    "slides": [
+      11,
+      16,
+      20,
+      28
+    ],
+    "name": "Popular culture",
+    "definition": "Widely distributed cultural traits often spread through commercial networks and mass communication.",
+    "example": "A commercially released song heard by audiences in many countries.",
+    "contrast": "Popular culture can still have regional variations.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-term-9",
+    "sectionId": "culture-foundations",
+    "slides": [
+      16,
+      19
+    ],
+    "name": "Relocation diffusion",
+    "definition": "Spread of a trait when people move and bring it with them.",
+    "example": "Migrants continue their celebrations in their new home.",
+    "contrast": "Expansion diffusion can gain new users without moving the original users.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-term-10",
+    "sectionId": "culture-foundations",
+    "slides": [
+      16,
+      23,
+      94
+    ],
+    "name": "Expansion diffusion",
+    "definition": "Spread to additional people or places while a trait continues at its origin.",
+    "example": "A media trend gains users in more communities.",
+    "contrast": "Hierarchical, contagious, and stimulus diffusion describe different forms of expansion.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-term-11",
+    "sectionId": "culture-foundations",
+    "slides": [
+      16,
+      17,
+      94
+    ],
+    "name": "Hierarchical diffusion",
+    "definition": "Spread through influential people or important centers.",
+    "example": "A celebrity’s followers adopt a style.",
+    "contrast": "Contagious diffusion emphasizes direct contacts among peers.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-term-12",
+    "sectionId": "culture-foundations",
+    "slides": [
+      18,
+      94
+    ],
+    "name": "Contagious diffusion",
+    "definition": "Spread through contact from person to person.",
+    "example": "Friends repeatedly share an idea with other friends.",
+    "contrast": "The pattern does not require the original users to migrate.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_16#slide=id.g88141d1d4c_0_16"
+  },
+  {
+    "id": "3a-core-term-13",
+    "sectionId": "culture-foundations",
+    "slides": [
+      16,
+      57
+    ],
+    "name": "Stimulus diffusion",
+    "definition": "Spread of an underlying idea while its form changes in a new cultural setting.",
+    "example": "A practice is adapted rather than copied exactly.",
+    "contrast": "Focus on the changed form of the spreading idea.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-term-14",
+    "sectionId": "culture-foundations",
+    "slides": [
+      24,
+      38
+    ],
+    "name": "Assimilation",
+    "definition": "The process through which a group becomes increasingly similar to another culture, often the surrounding dominant culture.",
+    "example": "A group increasingly adopts the surrounding culture’s language and practices.",
+    "contrast": "Acculturation emphasizes change while distinctive cultural features remain.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g4269ea0d7d_0_0#slide=id.g4269ea0d7d_0_0"
+  },
+  {
+    "id": "3a-core-term-15",
+    "sectionId": "culture-foundations",
+    "slides": [
+      24,
+      38
+    ],
+    "name": "Acculturation",
+    "definition": "Cultural change through contact while groups retain distinctive cultural features.",
+    "example": "A community adopts some new practices and maintains inherited traditions.",
+    "contrast": "This does not require a complete replacement of the community’s culture.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g4269ea0d7d_0_0#slide=id.g4269ea0d7d_0_0"
+  },
+  {
+    "id": "3a-core-term-16",
+    "sectionId": "culture-foundations",
+    "slides": [
+      24,
+      25
+    ],
+    "name": "Adaptation",
+    "definition": "Adjusting practices to a new cultural setting as part of daily life.",
+    "example": "Learning practices that help someone function in a new community.",
+    "contrast": "Adaptation describes adjustment; relocation describes moving with a cultural trait.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g4269ea0d7d_0_0#slide=id.g4269ea0d7d_0_0"
+  },
+  {
+    "id": "3a-core-term-17",
+    "sectionId": "culture-foundations",
+    "slides": [
+      31,
+      35,
+      38
+    ],
+    "name": "Regionalism",
+    "definition": "Geographic variation in cultural preferences and practices.",
+    "example": "A widespread sport has stronger support in some regions.",
+    "contrast": "Being popular culture does not mean being equally common everywhere.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_41#slide=id.g88141d1d4c_0_41"
+  },
+  {
+    "id": "3a-core-term-18",
+    "sectionId": "material-culture",
+    "slides": [
+      10,
+      39
+    ],
+    "name": "Material culture",
+    "definition": "Physical things a culture produces or uses, especially food, clothing, and shelter in this unit.",
+    "example": "A house, a garment, or a prepared food.",
+    "contrast": "Values and beliefs are mentifacts.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g140e48798a_0_5#slide=id.g140e48798a_0_5"
+  },
+  {
+    "id": "3a-core-term-19",
+    "sectionId": "material-culture",
+    "slides": [
+      49,
+      50,
+      56
+    ],
+    "name": "Terroir",
+    "definition": "The connection between a food and the environmental conditions of the place where it is produced.",
+    "example": "Local growing conditions help shape local food preferences and characteristics.",
+    "contrast": "A food taboo concerns cultural restriction, not simply growing conditions.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_6#slide=id.g1ee2918e5a_0_6"
+  },
+  {
+    "id": "3a-core-term-20",
+    "sectionId": "material-culture",
+    "slides": [
+      54,
+      56
+    ],
+    "name": "Food taboo",
+    "definition": "A social, cultural, or religious restriction on consuming a particular food.",
+    "example": "A religious tradition restricts eating a certain animal.",
+    "contrast": "Limited supply or high price alone does not make a food taboo.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p55#slide=id.p55"
+  },
+  {
+    "id": "3a-core-term-21",
+    "sectionId": "material-culture",
+    "slides": [
+      57,
+      58
+    ],
+    "name": "Glocalization",
+    "definition": "Adapting a global product or practice to a local cultural setting.",
+    "example": "A global restaurant changes its menu for local tastes.",
+    "contrast": "The product remains global, even though its local form changes.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g59d25cf0aa_0_0#slide=id.g59d25cf0aa_0_0"
+  },
+  {
+    "id": "3a-core-term-22",
+    "sectionId": "material-culture",
+    "slides": [
+      45,
+      57
+    ],
+    "name": "Neolocalism",
+    "definition": "Renewed interest in local identity and regional products.",
+    "example": "Residents support local foods and regional producers.",
+    "contrast": "Glocalization adapts a global product; neolocalism emphasizes renewed local attachment.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g173a2cc9e2b_0_7#slide=id.g173a2cc9e2b_0_7"
+  },
+  {
+    "id": "3a-core-term-23",
+    "sectionId": "material-culture",
+    "slides": [
+      49,
+      57,
+      121
+    ],
+    "name": "Placelessness",
+    "definition": "Weakening of distinctive local identity through increasingly uniform landscapes.",
+    "example": "The same chain businesses and designs make different towns look alike.",
+    "contrast": "A place can participate in global networks while also preserving local features.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_6#slide=id.g1ee2918e5a_0_6"
+  },
+  {
+    "id": "3a-core-term-24",
+    "sectionId": "material-culture",
+    "slides": [
+      60,
+      62,
+      65
+    ],
+    "name": "Folk housing",
+    "definition": "Housing shaped by local materials, climate, terrain, inherited practices, and cultural beliefs.",
+    "example": "House designs spread with migrants and adapt to their surroundings.",
+    "contrast": "Popular housing more often follows widely shared architectural fashions.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p63#slide=id.p63"
+  },
+  {
+    "id": "3a-core-term-25",
+    "sectionId": "media-access",
+    "slides": [
+      84,
+      96,
+      138
+    ],
+    "name": "Time-space compression",
+    "definition": "Faster transport and communication reduce the time needed to connect distant places.",
+    "example": "A cultural trend can reach a distant audience soon after it begins.",
+    "contrast": "Distance still exists; its effects on the time needed for interaction are reduced.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p88#slide=id.p88"
+  },
+  {
+    "id": "3a-core-term-26",
+    "sectionId": "media-access",
+    "slides": [
+      92,
+      102,
+      104
+    ],
+    "name": "Censorship",
+    "definition": "Control or restriction of the information people can receive or share.",
+    "example": "A government blocks websites containing political criticism.",
+    "contrast": "This is a political access barrier, distinct from affordability or infrastructure.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g3a962a74d6_0_4#slide=id.g3a962a74d6_0_4"
+  },
+  {
+    "id": "3a-core-term-27",
+    "sectionId": "media-access",
+    "slides": [
+      108,
+      110
+    ],
+    "name": "Misinformation",
+    "definition": "False or inaccurate information that can spread through communication networks.",
+    "example": "An unsupported report is widely shared as if it were verified news.",
+    "contrast": "Popularity and agreement are not proof of accuracy.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_166#slide=id.g88141d1d4c_0_166"
+  },
+  {
+    "id": "3a-core-term-28",
+    "sectionId": "media-access",
+    "slides": [
+      108
+    ],
+    "name": "Echo chamber",
+    "definition": "Repeated exposure mainly to views that reinforce existing beliefs.",
+    "example": "A media network circulates the same claims among people who already agree.",
+    "contrast": "Comparing reliable evidence and different perspectives can challenge this pattern.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_166#slide=id.g88141d1d4c_0_166"
+  },
+  {
+    "id": "3a-core-term-29",
+    "sectionId": "culture-change",
+    "slides": [
+      115,
+      121,
+      122
+    ],
+    "name": "Cultural convergence",
+    "definition": "Increasing similarity among cultures or places.",
+    "example": "Widely shared popular customs create similar landscapes.",
+    "contrast": "Divergence emphasizes maintaining or increasing differences.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-term-30",
+    "sectionId": "culture-change",
+    "slides": [
+      115,
+      124,
+      128
+    ],
+    "name": "Cultural divergence",
+    "definition": "Maintaining or increasing cultural differences.",
+    "example": "Communities preserve distinct language or regional practices.",
+    "contrast": "Connection to global networks does not eliminate every local difference.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-term-31",
+    "sectionId": "culture-change",
+    "slides": [
+      115,
+      116,
+      121,
+      126
+    ],
+    "name": "Sustainability challenges",
+    "definition": "Pressures on cultural continuity, environmental quality, and scarce resources.",
+    "example": "Mass consumption can increase raw-material demand and waste.",
+    "contrast": "Recycling addresses some pressures but does not remove all environmental impacts.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-term-32",
+    "sectionId": "language-foundations",
+    "slides": [
+      6,
+      9
+    ],
+    "name": "Language",
+    "definition": "A shared system of communication whose users understand common meanings.",
+    "example": "People use meaningful speech to communicate within a community.",
+    "contrast": "A literary tradition is specifically written communication.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-term-33",
+    "sectionId": "language-foundations",
+    "slides": [
+      6,
+      8
+    ],
+    "name": "Literary tradition",
+    "definition": "A system of written communication.",
+    "example": "A language can be recorded through a writing system.",
+    "contrast": "A language can be used orally without a literary tradition.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-term-34",
+    "sectionId": "language-foundations",
+    "slides": [
+      7,
+      9
+    ],
+    "name": "Institutional language",
+    "definition": "A language used in settings such as work, education, mass media, and government.",
+    "example": "Schools and public institutions operate in the language.",
+    "contrast": "Institutional describes formal uses; official describes government designation.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-term-35",
+    "sectionId": "language-foundations",
+    "slides": [
+      7,
+      9
+    ],
+    "name": "Developing language",
+    "definition": "A language used actively across generations, with growing use of standardized writing and literature.",
+    "example": "A community uses its language daily while producing learning materials and other written resources.",
+    "contrast": "Written development is different from whether children are learning and using the language.",
+    "verificationUrl": "https://scholars.sil.org/sites/scholars/files/gary_f_simons/presentation/simons_and_lewis_icldc_2013.pdf",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-term-36",
+    "sectionId": "language-foundations",
+    "slides": [
+      7,
+      9
+    ],
+    "name": "Vigorous language",
+    "definition": "A language actively used in daily life by people of all ages.",
+    "example": "Children and adults regularly use the language, even when written materials are limited.",
+    "contrast": "Strong everyday use is different from formal institutional use; lack of writing alone does not make a language dying.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-term-37",
+    "sectionId": "language-foundations",
+    "slides": [
+      10,
+      11
+    ],
+    "name": "Language family",
+    "definition": "A broad collection of languages related through a common ancestral language.",
+    "example": "Indo-European includes several major branches.",
+    "contrast": "Common ancestry, not a shared political border, determines the relationship.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-term-38",
+    "sectionId": "language-foundations",
+    "slides": [
+      10
+    ],
+    "name": "Language branch",
+    "definition": "A subdivision of a family containing more closely related languages.",
+    "example": "Germanic and Romance are branches of Indo-European.",
+    "contrast": "The branch relationship is closer and more recent than the broad family relationship.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-term-39",
+    "sectionId": "language-foundations",
+    "slides": [
+      10
+    ],
+    "name": "Language group",
+    "definition": "A subdivision within a branch whose languages share a relatively recent origin and similar grammar and vocabulary.",
+    "example": "West Germanic is the group used to classify English.",
+    "contrast": "Family → branch → group → language moves from broad to specific.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-term-40",
+    "sectionId": "language-foundations",
+    "slides": [
+      12,
+      17
+    ],
+    "name": "Indo-European",
+    "definition": "A major language family widespread in Europe, South Asia, and the Americas.",
+    "example": "English and Spanish belong to different branches of this family.",
+    "contrast": "Do not confuse the family with a single language or branch.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p39#slide=id.p39"
+  },
+  {
+    "id": "3a-core-term-41",
+    "sectionId": "language-foundations",
+    "slides": [
+      12,
+      17
+    ],
+    "name": "Sino-Tibetan",
+    "definition": "A major language family concentrated in China and nearby parts of Asia.",
+    "example": "Mandarin belongs to this family.",
+    "contrast": "It is a family, not a single uniform Chinese language.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p39#slide=id.p39"
+  },
+  {
+    "id": "3a-core-term-42",
+    "sectionId": "language-foundations",
+    "slides": [
+      21,
+      24
+    ],
+    "name": "Afro-Asiatic",
+    "definition": "A major language family with a broad concentration in North Africa and Southwest Asia.",
+    "example": "Arabic is one language within this wider ancestral family.",
+    "contrast": "A family contains several related languages; it is not the same as one language or one country.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p49#slide=id.p49"
+  },
+  {
+    "id": "3a-core-term-43",
+    "sectionId": "language-foundations",
+    "slides": [
+      23,
+      24
+    ],
+    "name": "Niger-Congo",
+    "definition": "A major language family widespread in sub-Saharan Africa.",
+    "example": "Swahili is one language within this broader family.",
+    "contrast": "A family label describes ancestry across multiple languages, rather than a shared official status.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p51#slide=id.p51"
+  },
+  {
+    "id": "3a-core-term-44",
+    "sectionId": "language-foundations",
+    "slides": [
+      19,
+      20
+    ],
+    "name": "Austronesian",
+    "definition": "A language family whose widely separated communities illustrate how related languages can diverge.",
+    "example": "Related speakers settle apart and their speech changes in different ways.",
+    "contrast": "Separation can increase differences without removing a common ancestral relationship.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p47#slide=id.p47"
+  },
+  {
+    "id": "3a-core-term-45",
+    "sectionId": "language-foundations",
+    "slides": [
+      21,
+      22
+    ],
+    "name": "Turkic",
+    "definition": "A language family associated with Turkey and parts of Central Asia.",
+    "example": "Turkish is one language within the wider family.",
+    "contrast": "The family includes related languages; it is broader than one country or one language.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p49#slide=id.p49"
+  },
+  {
+    "id": "3a-core-term-46",
+    "sectionId": "language-origins",
+    "slides": [
+      33,
+      34,
+      37,
+      149
+    ],
+    "name": "Germanic / West Germanic",
+    "definition": "Germanic is an Indo-European branch; English is placed in its West Germanic group.",
+    "example": "English retains this ancestry despite borrowing French and Latin words.",
+    "contrast": "Borrowed vocabulary does not by itself change a language’s family.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-term-47",
+    "sectionId": "language-origins",
+    "slides": [
+      33,
+      40,
+      44
+    ],
+    "name": "Romance branch",
+    "definition": "The Indo-European branch whose languages developed from Latin.",
+    "example": "Spanish, French, Portuguese, and Italian.",
+    "contrast": "Romance and Germanic are branches within the same broader family.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-term-48",
+    "sectionId": "language-origins",
+    "slides": [
+      33,
+      34,
+      35
+    ],
+    "name": "Indo-Iranian branch",
+    "definition": "The Indo-European branch concentrated in South Asia and nearby parts of western Asia.",
+    "example": "Hindi, Urdu, and Persian are examples.",
+    "contrast": "A branch is a subdivision of a language family, rather than a separate family.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-term-49",
+    "sectionId": "language-origins",
+    "slides": [
+      33,
+      35,
+      39
+    ],
+    "name": "Balto-Slavic branch",
+    "definition": "An Indo-European branch that includes languages such as Russian and Polish.",
+    "example": "Several related languages belong to this branch within the larger family.",
+    "contrast": "A branch contains related languages; it is not itself an individual language.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-term-50",
+    "sectionId": "language-origins",
+    "slides": [
+      54
+    ],
+    "name": "Proto-Indo-European",
+    "definition": "The proposed common ancestral language of the Indo-European family.",
+    "example": "Its proposed descendants form several major branches.",
+    "contrast": "A reconstructed ancestor concerns historical descent, whereas a lingua franca concerns a shared communication role.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p73#slide=id.p73"
+  },
+  {
+    "id": "3a-core-term-51",
+    "sectionId": "language-origins",
+    "slides": [
+      54,
+      55,
+      61
+    ],
+    "name": "Kurgan / nomadic-warrior hypothesis",
+    "definition": "A hypothesis linking early Indo-European diffusion to movement and conquest by nomadic groups.",
+    "example": "Language spreads alongside the expansion of warrior groups.",
+    "contrast": "It emphasizes a different proposed mechanism from agricultural expansion; the two models are not proven sequential stages.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p73#slide=id.p73"
+  },
+  {
+    "id": "3a-core-term-52",
+    "sectionId": "language-origins",
+    "slides": [
+      54,
+      56,
+      61
+    ],
+    "name": "Anatolian / sedentary-farmer hypothesis",
+    "definition": "A hypothesis linking early Indo-European diffusion to the spread of agriculture.",
+    "example": "Farming and language spread into additional regions together.",
+    "contrast": "It emphasizes farming expansion rather than the conquest mechanism associated with the Kurgan model.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p73#slide=id.p73"
+  },
+  {
+    "id": "3a-core-term-53",
+    "sectionId": "language-contact",
+    "slides": [
+      6,
+      65,
+      70
+    ],
+    "name": "Official language",
+    "definition": "A language designated by a government for official public business.",
+    "example": "Government documents and legislation use the designated language.",
+    "contrast": "Official status does not mean it is every resident’s first language.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-term-54",
+    "sectionId": "language-contact",
+    "slides": [
+      65,
+      70
+    ],
+    "name": "Working language",
+    "definition": "A language chosen by an organization for its everyday communication.",
+    "example": "An international organization uses it in meetings and correspondence.",
+    "contrast": "It need not have official government status wherever the organization works.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g936fbba92b_1_0#slide=id.g936fbba92b_1_0"
+  },
+  {
+    "id": "3a-core-term-55",
+    "sectionId": "language-contact",
+    "slides": [
+      71,
+      81
+    ],
+    "name": "Dialect",
+    "definition": "A regional variety of a language distinguished by vocabulary, spelling, or pronunciation.",
+    "example": "Different communities use different words for the same drink.",
+    "contrast": "Regional variation does not automatically create a separate language.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-term-56",
+    "sectionId": "language-contact",
+    "slides": [
+      71,
+      73,
+      78
+    ],
+    "name": "Isogloss",
+    "definition": "The geographic boundary of a particular linguistic feature.",
+    "example": "A map shows where a preferred word changes between regions.",
+    "contrast": "It need not match a political border or enclose an entire language family.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-term-57",
+    "sectionId": "language-contact",
+    "slides": [
+      7,
+      82
+    ],
+    "name": "Standard language variety",
+    "definition": "A variety widely accepted for government, business, education, and formal communication.",
+    "example": "Institutions consistently use one recognized variety.",
+    "contrast": "Standard status does not mean other dialects are inferior or lack structure.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-term-58",
+    "sectionId": "language-contact",
+    "slides": [
+      92,
+      94,
+      103
+    ],
+    "name": "Lingua franca",
+    "definition": "A shared language used for communication between people with different native languages.",
+    "example": "Traders use Swahili, or international colleagues use English.",
+    "contrast": "Its bridging function does not require users to abandon their first languages.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g19065eb7f3_0_0#slide=id.g19065eb7f3_0_0"
+  },
+  {
+    "id": "3a-core-term-59",
+    "sectionId": "language-contact",
+    "slides": [
+      104,
+      108
+    ],
+    "name": "Pidgin",
+    "definition": "A simplified contact language drawing on parts of two or more languages.",
+    "example": "Groups without a shared language develop a practical means of communication.",
+    "contrast": "The key contrast with a creole is whether it becomes a community’s native language.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18a7b6d10a_0_1239#slide=id.g18a7b6d10a_0_1239"
+  },
+  {
+    "id": "3a-core-term-60",
+    "sectionId": "language-contact",
+    "slides": [
+      104,
+      106,
+      108
+    ],
+    "name": "Creole",
+    "definition": "A fully developed native language that can arise when a pidgin becomes a community’s first language.",
+    "example": "Children grow up speaking the contact language at home.",
+    "contrast": "A creole is a language, not an incomplete or defective form of speech.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18a7b6d10a_0_1239#slide=id.g18a7b6d10a_0_1239"
+  },
+  {
+    "id": "3a-core-term-61",
+    "sectionId": "language-preservation",
+    "slides": [
+      7,
+      9
+    ],
+    "name": "Threatened language",
+    "definition": "A language still used for face-to-face communication but losing users.",
+    "example": "People increasingly shift to a more dominant language.",
+    "contrast": "Dying specifically emphasizes the lack of transmission to children.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-term-62",
+    "sectionId": "language-preservation",
+    "slides": [
+      7,
+      9
+    ],
+    "name": "Dying language",
+    "definition": "A language used by older people but no longer transmitted to children.",
+    "example": "Younger generations stop acquiring it in everyday life.",
+    "contrast": "It still has speakers, unlike an extinct language.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-term-63",
+    "sectionId": "language-preservation",
+    "slides": [
+      135
+    ],
+    "name": "Extinct language",
+    "definition": "A language no longer used by a continuing community in daily activities.",
+    "example": "Records can survive even when everyday community use has ended.",
+    "contrast": "Loss of daily users differs from lacking a written tradition.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p107#slide=id.p107"
+  },
+  {
+    "id": "3a-core-term-64",
+    "sectionId": "language-preservation",
+    "slides": [
+      119,
+      133
+    ],
+    "name": "Language isolate",
+    "definition": "A language with no established family relationship to another language.",
+    "example": "A language has no established ancestral relationship to any other known language.",
+    "contrast": "Remoteness, few speakers, or lack of writing do not by themselves establish that a language is an isolate.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-term-65",
+    "sectionId": "language-preservation",
+    "slides": [
+      119,
+      131
+    ],
+    "name": "Linguistic fragmentation",
+    "definition": "The presence of many distinct language communities within a region.",
+    "example": "A region contains several language groups with different communication needs.",
+    "contrast": "Diversity can create governance challenges, but conflict is not inevitable.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-term-66",
+    "sectionId": "language-preservation",
+    "slides": [
+      135,
+      140,
+      141,
+      142
+    ],
+    "name": "Language revival and preservation",
+    "definition": "Efforts to rebuild or sustain active language use through teaching, daily practice, and learning resources.",
+    "example": "A community uses recordings and written resources to teach children and support everyday conversations.",
+    "contrast": "Preservation sustains active use; revival rebuilds use that has declined or stopped. Both involve speakers as well as records.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p107#slide=id.p107"
+  }
+]

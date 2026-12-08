@@ -1,0 +1,263 @@
+{
+  "revision": "concepts-v18",
+  "title": "Unit 3A: understand the core ideas",
+  "questionCount": 100,
+  "lessonCount": 30,
+  "summary": "Learn the core terms, compare related ideas, and apply them to short examples. Explanations and concept coaches show why an answer fits. The scope follows your class learning targets.",
+  "sources": [
+    {
+      "title": "Culture & Social Media",
+      "id": "1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk",
+      "slideCount": 139,
+      "key": "culture",
+      "url": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit",
+      "sourceSha256": "d1da6c368a87ac5bfea6f31dd66f01c6197d3e32ab053f0787a9ca9eb7ee1414"
+    },
+    {
+      "title": "Language",
+      "id": "1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68",
+      "slideCount": 151,
+      "key": "language",
+      "url": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit",
+      "sourceSha256": "c25f9f3636b97100024cc509b791ff131da5585bb1b284911651906cf47d8103"
+    }
+  ],
+  "sections": [
+    {
+      "id": "culture-foundations",
+      "title": "Culture basics & diffusion",
+      "deck": "culture",
+      "objectiveSlide": 7,
+      "slides": [
+        9,
+        10,
+        11,
+        16,
+        18,
+        20,
+        24,
+        27,
+        28,
+        32,
+        38
+      ],
+      "takeaway": "Separate individual habits from group customs. Compare how folk and popular culture begin, spread, and change.",
+      "concepts": [
+        "Habit, custom, tradition, mentifact, cultural landscape, hearth",
+        "Folk versus popular culture: origin, distribution, music, sports",
+        "Relocation, expansion, hierarchical, contagious, and stimulus diffusion",
+        "Assimilation, acculturation, and adaptation"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_0#slide=id.g1ee2918e5a_0_0",
+      "questionCount": 20
+    },
+    {
+      "id": "material-culture",
+      "title": "Food, clothing & housing",
+      "deck": "culture",
+      "objectiveSlide": 49,
+      "slides": [
+        39,
+        40,
+        43,
+        50,
+        54,
+        57,
+        60,
+        62,
+        64,
+        65,
+        66
+      ],
+      "takeaway": "Explain how environment, beliefs, income, and globalization shape the material landscape.",
+      "concepts": [
+        "Material culture and environmental influences",
+        "Terroir and food taboos",
+        "Glocalization, neolocalism, and placelessness",
+        "Folk housing versus popular housing"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_6#slide=id.g1ee2918e5a_0_6",
+      "questionCount": 10
+    },
+    {
+      "id": "media-access",
+      "title": "Media, access & connection",
+      "deck": "culture",
+      "objectiveSlide": 74,
+      "slides": [
+        78,
+        80,
+        83,
+        84,
+        86,
+        94,
+        97,
+        98,
+        100,
+        102,
+        105,
+        108
+      ],
+      "takeaway": "Explain why media speed up diffusion and why people and places have unequal access.",
+      "concepts": [
+        "Media diffusion and time-space compression",
+        "Income, infrastructure, and government restrictions",
+        "Regional differences and media influence",
+        "Misinformation, echo chambers, and the geography of cyberattacks"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_18#slide=id.g1ee2918e5a_0_18",
+      "questionCount": 12
+    },
+    {
+      "id": "culture-change",
+      "title": "Cultural change & sustainability",
+      "deck": "culture",
+      "objectiveSlide": 115,
+      "slides": [
+        116,
+        118,
+        119,
+        121,
+        122,
+        124,
+        126,
+        128
+      ],
+      "takeaway": "Connect cultural convergence and divergence to local identity, resource use, and environmental change.",
+      "concepts": [
+        "Convergence versus divergence",
+        "Preserving folk culture during globalization",
+        "Gender roles and cultural change",
+        "Landscape pollution, resource depletion, and waste"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12",
+      "questionCount": 8
+    },
+    {
+      "id": "language-foundations",
+      "title": "Language & language families",
+      "deck": "language",
+      "objectiveSlide": 4,
+      "slides": [
+        6,
+        7,
+        10,
+        12,
+        13,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26
+      ],
+      "takeaway": "Understand language classification and recognize the broad world regions of major language families.",
+      "concepts": [
+        "Language, literary tradition, and institutional use",
+        "Family, branch, group, and individual language",
+        "Indo-European and Sino-Tibetan",
+        "Other major families and the effect of geographic isolation"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g72ed44f01_0_0#slide=id.g72ed44f01_0_0",
+      "questionCount": 12
+    },
+    {
+      "id": "language-origins",
+      "title": "English origins & diffusion",
+      "deck": "language",
+      "objectiveSlide": 31,
+      "slides": [
+        33,
+        34,
+        35,
+        39,
+        40,
+        45,
+        46,
+        47,
+        51,
+        54,
+        55,
+        56,
+        59
+      ],
+      "takeaway": "Place English in its language family and compare the processes that spread languages.",
+      "concepts": [
+        "Germanic, Romance, Indo-Iranian, and Balto-Slavic branches",
+        "English as a West Germanic language",
+        "Common ancestry, vocabulary borrowing, and language diffusion",
+        "Kurgan warrior and Anatolian farmer hypotheses"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g216cd305f1_0_6#slide=id.g216cd305f1_0_6",
+      "questionCount": 10
+    },
+    {
+      "id": "language-contact",
+      "title": "Dialects & language contact",
+      "deck": "language",
+      "objectiveSlide": 64,
+      "additionalObjectiveSlides": [
+        92
+      ],
+      "slides": [
+        65,
+        71,
+        73,
+        74,
+        75,
+        77,
+        82,
+        84,
+        85,
+        92,
+        94,
+        99,
+        103,
+        104,
+        107
+      ],
+      "takeaway": "Explain regional language differences and how people communicate across language boundaries.",
+      "concepts": [
+        "Official, working, and standard languages",
+        "Dialect, isogloss, and regional settlement patterns",
+        "Lingua franca and the global spread of English",
+        "Pidgin versus creole"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.gfd5f2d40c8_0_0#slide=id.gfd5f2d40c8_0_0",
+      "questionCount": 16
+    },
+    {
+      "id": "language-preservation",
+      "title": "Language, identity & preservation",
+      "deck": "language",
+      "objectiveSlide": 119,
+      "slides": [
+        7,
+        120,
+        121,
+        122,
+        123,
+        127,
+        128,
+        131,
+        133,
+        135,
+        140,
+        141,
+        142,
+        147,
+        150
+      ],
+      "takeaway": "Explain language loss and preservation, and compare conflict with cooperation in multilingual places.",
+      "concepts": [
+        "Threatened, dying, extinct, and isolated languages",
+        "Intergenerational transmission and revival",
+        "Language identity and linguistic fragmentation",
+        "Language recognition, public services, and local political voice"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657",
+      "questionCount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="28" viewBox="0 0 24 28">
+  <title>Atlas lavender link pointer</title>
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.35" flood-color="#b69af3" flood-opacity=".68"/>
+    </filter>
+  </defs>
+  <g filter="url(#glow)">
+    <g transform="translate(3 3) scale(.72)">
+      <path d="M8.5 14V4a2 2 0 0 1 4 0v7.5a1.85 1.85 0 0 1 3.7 0v.7a1.8 1.8 0 0 1 3.6 0v1a1.65 1.65 0 0 1 3.3.1v5.4c0 2.8-1 4.1-2.2 6.1V27H9.6v-1.7c-1.1-1.6-2.1-3.2-3.2-4.7L2.7 16a2.05 2.05 0 0 1 3.1-2.7L8.5 16V14Z" fill="#11111b" stroke="#eee8ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12.5 12v4m3.7-3.5V17m3.6-2.5V18" fill="none" stroke="#ad98cd" stroke-width="1" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

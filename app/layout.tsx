@@ -1,0 +1,34 @@
+import type { Metadata } from "next";
+import "./globals.css";
+import "./atlas.css";
+import "./refinements.css";
+import "../styles/cursors.css";
+import "./profile-polish.css";
+import "./experience.css";
+import "./ui-polish.css";
+import "./study-assistant.css";
+import "./study-flashcards.css";
+
+export const metadata: Metadata = {
+  title: "Atlas · AP Human Geography",
+  description: "AP Human Geography quizzes for Units 1, 2, 3A, and 3B, with class notes, explanations, and study tools.",
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <head>
+        <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
+      <body className="antialiased">{children}</body>
+    </html>
+  );
+}

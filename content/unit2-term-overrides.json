@@ -1,0 +1,95 @@
+[
+  {
+    "name": "Non-ecumene",
+    "definition": "Land without permanent human settlement.",
+    "example": "An uninhabited ice-covered area lies outside the ecumene.",
+    "contrast": "Sparse settlement is different from no permanent settlement: a difficult environment can still contain permanent communities."
+  },
+  {
+    "name": "Population concentration",
+    "definition": "The degree to which people cluster in particular places.",
+    "example": "Most residents live in a few river valleys while the rest of the country is sparsely settled.",
+    "contrast": "Concentration describes clustering; density compares the population with an area."
+  },
+  {
+    "name": "Regional variation",
+    "definition": "Differences between places within a larger region or country.",
+    "example": "Crowded coastal cities and a sparsely settled interior can exist in the same country.",
+    "contrast": "A national average does not describe every local area."
+  },
+  {
+    "name": "Total fertility rate (TFR)",
+    "definition": "The estimated number of children per woman if current fertility patterns continue throughout her childbearing years.",
+    "example": "A lower TFR means fewer estimated births per woman, rather than fewer residents overall.",
+    "contrast": "CBR counts annual births per 1,000 residents; TFR is children per woman."
+  },
+  {
+    "name": "Replacement-level fertility",
+    "definition": "Fertility at which one generation replaces itself over time; about 2.1 children per woman where mortality is low.",
+    "example": "A population may keep growing for a time after fertility reaches replacement level because a large generation is entering adulthood.",
+    "contrast": "The 2.1 figure is a TFR, not a 2.1% NIR, and it does not mean immediate zero population growth."
+  },
+  {
+    "name": "Population momentum",
+    "definition": "Continued population growth influenced by a large younger generation reaching childbearing ages.",
+    "example": "Many potential parents can produce many births even after the average number of children per woman falls.",
+    "contrast": "It is an age-structure effect, rather than proof that fertility is rising."
+  },
+  {
+    "name": "Cornucopian perspective",
+    "definition": "The view that human ingenuity and innovation can expand resources and production.",
+    "example": "New farming methods can raise food output, and inventions can make additional resources useful.",
+    "contrast": "This view emphasizes the ability to respond to pressure, while Malthus emphasizes the risk of food limits."
+  },
+  {
+    "name": "Pestilence and famine",
+    "definition": "Epidemiologic stage 1, with high mortality from infectious disease and famine.",
+    "example": "Poor food supplies and infectious or parasitic diseases can keep mortality high.",
+    "contrast": "Later stages describe falling infectious deaths and a changing mix of health threats."
+  },
+  {
+    "name": "John Snow’s cholera investigation",
+    "definition": "An example of comparing disease locations with possible exposure sources to investigate a cause.",
+    "example": "Cholera cases clustered near a shared water pump, directing attention to its water.",
+    "contrast": "The useful concept is spatial investigation: a pattern guides further evidence rather than proving every case has the same cause."
+  },
+  {
+    "name": "International migration",
+    "example": "A household changes its permanent residence from one country to another.",
+    "contrast": "Crossing a national border matters; a long move within one country remains internal migration."
+  },
+  {
+    "name": "Interregional migration",
+    "example": "A worker moves from an inland region to a coastal region within the same country.",
+    "contrast": "Intraregional migration remains within the same region; interregional migration crosses between regions."
+  },
+  {
+    "name": "Zelinsky’s migration transition",
+    "definition": "A model connecting types of migration and circulation with demographic transition stages.",
+    "example": "Stage 2 is associated with rural-to-urban movement and emigration; later stages can have extensive internal movement and immigration.",
+    "contrast": "Low natural increase does not mean low mobility, and the model describes broad patterns rather than a fixed timetable."
+  },
+  {
+    "name": "Counterurbanization",
+    "example": "A household moves from a large city to a rural village beyond its metropolitan area.",
+    "contrast": "Suburbanization goes to surrounding suburbs; counterurbanization goes toward rural areas."
+  },
+  {
+    "name": "Guest worker",
+    "definition": "A migrant recruited to work in a host country, often through a temporary employment arrangement.",
+    "example": "A country with a labor shortage recruits foreign workers for available jobs.",
+    "contrast": "The central purpose is labor demand, rather than family reunification or refugee protection."
+  },
+  {
+    "name": "Immigration quota",
+    "definition": "A numerical limit or allocation controlling admission.",
+    "example": "A government can set an annual admission cap, with separate preferences for who is admitted.",
+    "contrast": "Ending national-origin quotas changes the selection system; it does not make all admissions unlimited."
+  },
+  {
+    "name": "Selective immigration policy",
+    "definition": "An approach that gives priority to some applicants or categories.",
+    "example": "A policy may prioritize family connections or employment skills.",
+    "contrast": "Who is prioritized is different from how many people may enter."
+  }
+]

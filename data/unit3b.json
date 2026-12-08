@@ -1,0 +1,3336 @@
+[
+  {
+    "id": "3b-001",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "which-description-fits-a-universalizing-religion",
+    "prompt": "Which description fits a universalizing religion?",
+    "choices": [
+      "It centers on one ancestral community.",
+      "It welcomes followers from many cultures.",
+      "It requires membership in one ethnic group.",
+      "It is practiced only in its homeland."
+    ],
+    "answer": 1,
+    "hint": "Think about who can join.",
+    "explanation": "Universalizing religions seek followers across cultural and geographic boundaries.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          9
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-002",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "which-pair-matches-the-largest-universalizing-religion-and-the-largest-ethnic-religion-in-that-order",
+    "prompt": "Which pair matches the largest universalizing religion and the largest ethnic religion, in that order?",
+    "choices": [
+      "Islam and Buddhism",
+      "Buddhism and Judaism",
+      "Christianity and Islam",
+      "Christianity and Hinduism"
+    ],
+    "answer": 3,
+    "hint": "The second faith in the pair is concentrated in South Asia.",
+    "explanation": "Christianity has the most followers among universalizing religions. Hinduism is the largest ethnic religion.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 9, 53",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          9,
+          53
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-003",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "what-is-a-major-division-within-a-religion-such-as-protestant-christianity",
+    "prompt": "What is a major division within a religion, such as Protestant Christianity?",
+    "choices": [
+      "A branch",
+      "A denomination",
+      "A congregation",
+      "A sect"
+    ],
+    "answer": 0,
+    "hint": "Start at the broadest level below a religion.",
+    "explanation": "A branch is a major division. Denominations are smaller groups within a branch.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 16",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          16
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-004",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "in-this-diagram-what-is-the-baptist-group-within-the-protestant-branch",
+    "prompt": "In this diagram, what is the Baptist group within the Protestant branch?",
+    "choices": [
+      "A congregation",
+      "A separate religion",
+      "A denomination",
+      "A religious hearth"
+    ],
+    "answer": 2,
+    "hint": "Look one level above the local church.",
+    "explanation": "A denomination connects multiple local congregations within a religious tradition.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 16",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          16
+        ]
+      }
+    ],
+    "visual": {
+      "type": "steps",
+      "caption": "Example of levels within a religion",
+      "nodes": [
+        "Christianity",
+        "Protestant",
+        "Baptist",
+        "Local church"
+      ]
+    },
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-005",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "a-small-group-breaks-away-from-an-established-denomination-what-term-describes-the-new-group",
+    "prompt": "A small group breaks away from an established denomination. What term describes the new group?",
+    "choices": [
+      "Congregation",
+      "Hearth",
+      "Sect",
+      "Branch"
+    ],
+    "answer": 2,
+    "hint": "Focus on the break from a larger group.",
+    "explanation": "In the class vocabulary, a sect is a smaller group that has separated from an established denomination.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 16, 24",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          16,
+          24
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-006",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "which-three-groups-are-the-major-branches-of-christianity-in-the-class-notes",
+    "prompt": "Which three groups are the major branches of Christianity in the class notes?",
+    "choices": [
+      "Roman Catholic, Protestant, Eastern Orthodox",
+      "Roman Catholic, Baptist, Eastern Orthodox",
+      "Protestant, Methodist, Eastern Orthodox",
+      "Roman Catholic, Lutheran, Eastern Orthodox"
+    ],
+    "answer": 0,
+    "hint": "Three familiar Protestant denominations appear together in one choice.",
+    "explanation": "Roman Catholicism, Protestantism, and Eastern Orthodoxy are broad branches. Baptist, Methodist, and Lutheran are examples within Protestant Christianity.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 19, 20, 22",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          19,
+          20,
+          22
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-007",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "why-does-the-class-map-show-a-strong-roman-catholic-presence-in-latin-america",
+    "prompt": "Why does the class map show a strong Roman Catholic presence in Latin America?",
+    "choices": [
+      "Buddhist missions spread the faith.",
+      "Islamic traders spread the faith.",
+      "Eastern Orthodox rulers spread the faith.",
+      "Iberian colonization spread the faith."
+    ],
+    "answer": 3,
+    "hint": "Think about the religion brought by Spain and Portugal.",
+    "explanation": "Spanish and Portuguese colonization and missionary activity left a lasting Roman Catholic presence across much of Latin America.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 20, 22, 26",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          20,
+          22,
+          26
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-008",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "which-history-best-helps-explain-the-catholic-presence-in-the-u-s-southwest-shown-here",
+    "prompt": "Which history best helps explain the Catholic presence in the U.S. Southwest shown here?",
+    "choices": [
+      "Puritan settlement and later migration from England",
+      "Spanish missions and later migration from Latin America",
+      "Latter-day Saint settlement along the Wasatch Front",
+      "Baptist growth and migration from the U.S. Southeast"
+    ],
+    "answer": 1,
+    "hint": "Consider the region’s ties to Mexico and the Spanish colonial period.",
+    "explanation": "Spanish colonial missions and migration from predominantly Catholic parts of Latin America help explain the Southwest pattern.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 26, 22",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          26,
+          22
+        ]
+      }
+    ],
+    "visual": {
+      "type": "table",
+      "caption": "Broad U.S. patterns in the class map",
+      "headers": [
+        "Region",
+        "Example of a religious presence"
+      ],
+      "rows": [
+        [
+          "Southwest",
+          "Roman Catholic communities"
+        ],
+        [
+          "Intermountain West",
+          "Latter-day Saint communities"
+        ],
+        [
+          "Southeast",
+          "Many Protestant communities"
+        ]
+      ]
+    },
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-009",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "which-statement-correctly-compares-sunni-and-shia-islam",
+    "prompt": "Which statement correctly compares Sunni and Shia Islam?",
+    "choices": [
+      "Shia is the larger branch globally, while Iran is a major Sunni cluster.",
+      "Sunni and Shia have the same worldwide distribution.",
+      "Both branches are concentrated mainly in Western Europe.",
+      "Sunni is the larger branch globally, while Iran is a major Shia cluster."
+    ],
+    "answer": 3,
+    "hint": "Separate the worldwide pattern from the pattern in one country.",
+    "explanation": "Sunni is the larger branch worldwide. Iran is an important center of Shia Islam.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 37, 41",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          37,
+          41
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-010",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "why-can-a-map-of-islam-show-major-concentrations-outside-southwest-asia",
+    "prompt": "Why can a map of Islam show major concentrations outside Southwest Asia?",
+    "choices": [
+      "Followers of Islam are required to live near the hearth.",
+      "Islam is practiced mainly along the Mediterranean coast.",
+      "Islam spread into other regions through trade and migration.",
+      "The religion started in every region shown on the map."
+    ],
+    "answer": 2,
+    "hint": "A hearth and a present-day cluster can be far apart.",
+    "explanation": "Islam reached places well beyond its Arabian hearth. South and Southeast Asia include major Muslim populations.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 39, 40",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          39,
+          40
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-011",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "which-pairing-fits-the-broad-distribution-of-buddhist-branches-in-the-diagram",
+    "prompt": "Which pairing fits the broad distribution of Buddhist branches in the diagram?",
+    "choices": [
+      "Theravada in East Asia and Mahayana in mainland Southeast Asia",
+      "Mahayana in East Asia and Theravada in mainland Southeast Asia",
+      "Vajrayana in mainland Southeast Asia and Theravada in Tibet",
+      "Mahayana in Tibet and Vajrayana in mainland Southeast Asia"
+    ],
+    "answer": 1,
+    "hint": "Compare the two regions shown east and southeast of the hearth.",
+    "explanation": "Mahayana is widespread in East Asia, Theravada in much of mainland Southeast Asia, and Vajrayana in the Tibetan region.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 43, 44",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          43,
+          44
+        ]
+      }
+    ],
+    "graphic": "<figure><figcaption>Broad patterns in Asia · schematic</figcaption><svg viewBox=\"0 0 490 176\" role=\"img\" aria-label=\"Tibetan region: Vajrayana. East Asia: Mahayana. Mainland Southeast Asia: Theravada. These are broad patterns.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-011\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"25\" y=\"35\" width=\"154\" height=\"53\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"102\" y=\"56.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Tibetan region</text><text x=\"102\" y=\"76.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Vajrayana</text><rect x=\"282\" y=\"18\" width=\"186\" height=\"53\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"375\" y=\"39.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">East Asia</text><text x=\"375\" y=\"59.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Mahayana</text><rect x=\"254\" y=\"108\" width=\"214\" height=\"58\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"361\" y=\"132\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Mainland Southeast Asia</text><text x=\"361\" y=\"152\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Theravada</text></svg></figure>",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-012",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "which-distinction-separates-monotheism-from-polytheism",
+    "prompt": "Which distinction separates monotheism from polytheism?",
+    "choices": [
+      "Belief in one god versus belief in many gods",
+      "Belief in a god versus uncertainty about knowing",
+      "Worship at home versus worship in a congregation",
+      "One denomination versus many denominations"
+    ],
+    "answer": 0,
+    "hint": "Focus on the number of gods.",
+    "explanation": "Monotheism refers to belief in one god. Polytheism refers to belief in multiple gods.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 9, 65",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          9,
+          65
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-013",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "in-the-class-vocabulary-which-statement-describes-agnosticism",
+    "prompt": "In the class vocabulary, which statement describes agnosticism?",
+    "choices": [
+      "A person is unsure whether a god exists.",
+      "A person believes that no gods exist.",
+      "A person believes in many gods.",
+      "A person worships only one god."
+    ],
+    "answer": 0,
+    "hint": "Look for the claim about what a person can know.",
+    "explanation": "Agnosticism concerns knowledge or uncertainty about whether a god exists. Atheism concerns a lack of belief in gods.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          9
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-014",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "using-the-diagram-which-religion-originated-on-the-indian-subcontinent-and-spread-widely-into-east-asia",
+    "prompt": "Using the diagram, which religion originated on the Indian subcontinent and spread widely into East Asia?",
+    "choices": [
+      "Christianity",
+      "Buddhism",
+      "Islam",
+      "Judaism"
+    ],
+    "answer": 1,
+    "hint": "Trace the route starting on the Indian subcontinent.",
+    "explanation": "Buddhism began on the Indian subcontinent and reached East and Southeast Asia through missionaries and trade routes.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 79, 80",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          79,
+          80
+        ]
+      }
+    ],
+    "visual": {
+      "type": "table",
+      "caption": "Origins and early routes in the notes",
+      "headers": [
+        "Hearth",
+        "Direction of early spread"
+      ],
+      "rows": [
+        [
+          "Eastern Mediterranean",
+          "Around the Mediterranean"
+        ],
+        [
+          "Arabian Peninsula",
+          "North Africa and farther into Asia"
+        ],
+        [
+          "Indian subcontinent",
+          "East and Southeast Asia"
+        ]
+      ]
+    },
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-015",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "which-comparison-fits-the-class-notes-on-religious-origins",
+    "prompt": "Which comparison fits the class notes on religious origins?",
+    "choices": [
+      "Hinduism has a known founder and hearth. Islam developed without a founder.",
+      "Both traditions trace their beginnings to the same individual.",
+      "Islam has a known founder and hearth. Hinduism developed over time.",
+      "Both traditions trace their beginnings to the same city."
+    ],
+    "answer": 2,
+    "hint": "One is tied to the life of Muhammad.",
+    "explanation": "Islam traces its origin to Muhammad in Arabia. Hinduism developed over time without a single known founder.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 79, 80, 105",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          79,
+          80,
+          105
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-016",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "a-roman-emperor-adopts-christianity-increasing-its-influence-throughout-the-empire-which-diffusion-process-is-illustrated",
+    "prompt": "A Roman emperor adopts Christianity, increasing its influence throughout the empire. Which diffusion process is illustrated?",
+    "choices": [
+      "Relocation diffusion",
+      "Stimulus diffusion",
+      "Environmental adaptation",
+      "Hierarchical diffusion"
+    ],
+    "answer": 3,
+    "hint": "Ask who adopted the belief first in this example.",
+    "explanation": "Hierarchical diffusion works through people or places with influence. Here, an emperor helped spread the faith.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 83, 84",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          83,
+          84
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-017",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "missionaries-travel-to-new-settlements-and-bring-christianity-with-them-which-diffusion-process-is-illustrated",
+    "prompt": "Missionaries travel to new settlements and bring Christianity with them. Which diffusion process is illustrated?",
+    "choices": [
+      "Hierarchical diffusion",
+      "Stimulus diffusion",
+      "Local segregation",
+      "Relocation diffusion"
+    ],
+    "answer": 3,
+    "hint": "Focus on the movement of the people carrying the religion.",
+    "explanation": "Relocation diffusion happens when people move and carry a trait or belief to a new place.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 83, 84",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          83,
+          84
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-018",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "what-does-the-route-diagram-suggest-about-the-spread-of-islam",
+    "prompt": "What does the route diagram suggest about the spread of Islam?",
+    "choices": [
+      "Conquest and trade spread Islam along different routes.",
+      "Conquest explains the spread shown along every route.",
+      "Trade explains the spread shown along every route.",
+      "The religion stayed within its original region."
+    ],
+    "answer": 0,
+    "hint": "Check the two labels on the arrows.",
+    "explanation": "Military expansion spread Islam into parts of North Africa and Southwest Asia. Traders and missionaries helped spread it across the Indian Ocean and farther east.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 93, 95",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          93,
+          95
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>Two broad routes from the Arabian hearth · schematic</figcaption><svg viewBox=\"0 0 490 160\" role=\"img\" aria-label=\"A westward route from Arabia toward North Africa and Iberia involves military expansion. An eastward route from Arabia toward South and Southeast Asia involves trade and missionary activity.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-018\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"8\" y=\"74\" width=\"132\" height=\"62\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"74\" y=\"100\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">North Africa</text><text x=\"74\" y=\"120\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">& Iberia</text><rect x=\"176\" y=\"74\" width=\"132\" height=\"62\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"242\" y=\"100\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Arabian</text><text x=\"242\" y=\"120\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Peninsula</text><rect x=\"345\" y=\"74\" width=\"137\" height=\"62\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"413.5\" y=\"100\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">South &</text><text x=\"413.5\" y=\"120\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Southeast Asia</text><line x1=\"172\" y1=\"106\" x2=\"143\" y2=\"106\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-018)\"/><line x1=\"311\" y1=\"106\" x2=\"342\" y2=\"106\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-018)\"/><text x=\"110\" y=\"48\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Conquest</text><text x=\"384\" y=\"48\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Trade & missions</text></svg></figure>",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-019",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "what-does-the-comparison-of-the-two-mosques-show-about-diffusion",
+    "prompt": "What does the comparison of the two mosques show about diffusion?",
+    "choices": [
+      "A religion always keeps one building style as it spreads.",
+      "Different rooflines prove the buildings serve different faiths.",
+      "A shared religion can take on local building styles.",
+      "Local architecture shows where a religion first began."
+    ],
+    "answer": 2,
+    "hint": "Separate the building’s function from how it looks.",
+    "explanation": "The two structures serve the same faith while using different architectural traditions. Diffusion can change a landscape and leave room for local design.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          94
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>Two mosque styles in the review · schematic</figcaption><svg viewBox=\"0 0 490 155\" role=\"img\" aria-label=\"A mosque in Morocco has a tall tower beside its roofline. A mosque in China uses layered roofs with upturned edges.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-019\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M35 112V75h141v37M138 112V39h25v73M136 39l15-14 14 14M59 112V90h24v22M285 111h157M301 111V89h126v22M291 90q39-5 64-24 31 19 83 24M319 69V53h91v16M304 54q37-4 60-21 25 17 61 21\" fill=\"none\" stroke=\"#afc0de\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"103\" y=\"140\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Morocco</text><text x=\"364\" y=\"140\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">China</text></svg></figure>",
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-020",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "which-process-helped-buddhism-reach-china",
+    "prompt": "Which process helped Buddhism reach China?",
+    "choices": [
+      "A Roman emperor made it the official religion.",
+      "Teachings traveled with missionaries and traders.",
+      "Conquest from Arabia introduced it to the region.",
+      "Pilgrims brought it back from the Americas."
+    ],
+    "answer": 1,
+    "hint": "Think of overland routes linking South and East Asia.",
+    "explanation": "Missionaries and trade routes carried Buddhist teachings from their hearth into East Asia.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 100, 102",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          100,
+          102
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-021",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "why-is-judaism-s-distribution-unusual-for-an-ethnic-religion",
+    "prompt": "Why is Judaism’s distribution unusual for an ethnic religion?",
+    "choices": [
+      "Communities expanded mainly by converting strangers abroad.",
+      "Communities remained Jewish after dispersing far from their hearth.",
+      "Followers moved back to the hearth and stopped settling elsewhere.",
+      "Most followers adopted the local religion when they migrated."
+    ],
+    "answer": 1,
+    "hint": "Think about what can happen to a faith when its followers move.",
+    "explanation": "The Jewish diaspora spread communities far beyond their ancestral homeland. Jewish identity and traditions continued in many destinations.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 106",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          106
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-022",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "a-family-adopts-the-local-language-after-migrating-and-keeps-its-religion-which-idea-does-this-show",
+    "prompt": "A family adopts the local language after migrating and keeps its religion. Which idea does this show?",
+    "choices": [
+      "Assimilation always happens before a family learns a language.",
+      "Religious identity changes as soon as a family moves.",
+      "A religion stays in one place when its followers move.",
+      "Acculturation can affect different traits at different rates."
+    ],
+    "answer": 3,
+    "hint": "Notice which part of family life changed and which stayed.",
+    "explanation": "Acculturation can be selective. A household may adopt a new language and retain its faith.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 106",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          106
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-023",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "a-family-combines-buddhist-observances-with-confucian-and-daoist-traditions-what-does-this-illustrate",
+    "prompt": "A family combines Buddhist observances with Confucian and Daoist traditions. What does this illustrate?",
+    "choices": [
+      "Syncretism",
+      "Secularization",
+      "Diaspora",
+      "Hierarchical diffusion"
+    ],
+    "answer": 0,
+    "hint": "Look for blending within the same community.",
+    "explanation": "Syncretism is the blending of traditions. Several belief systems can shape how the same household practices.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 56, 59",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          56,
+          59
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-024",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "which-pairing-fits-the-class-distinction-between-confucianism-and-daoism",
+    "prompt": "Which pairing fits the class distinction between Confucianism and Daoism?",
+    "choices": [
+      "Confucianism emphasizes harmony with nature. Daoism emphasizes civic duties.",
+      "Both emphasize conversion by military conquest.",
+      "Confucianism emphasizes ethical conduct. Daoism emphasizes harmony with nature.",
+      "Both center on a pilgrimage to one sacred city."
+    ],
+    "answer": 2,
+    "hint": "One tradition focuses on social relationships, the other on harmony with the natural world.",
+    "explanation": "Confucian teachings emphasize ethical behavior and social relationships. Daoist teaching often emphasizes harmony with the Dao and the natural world.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 59, 107",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          59,
+          107
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-025",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "which-belief-best-illustrates-animism-in-the-class-notes",
+    "prompt": "Which belief best illustrates animism in the class notes?",
+    "choices": [
+      "Sacred authority comes from one worldwide religious hierarchy.",
+      "Pilgrimage centers on the birthplace of a known founder.",
+      "Spirits are present in rivers, trees, or other natural features.",
+      "Religious holidays must use a single global calendar."
+    ],
+    "answer": 2,
+    "hint": "Focus on how the belief treats natural features.",
+    "explanation": "Animist traditions recognize spiritual presence or agency in parts of the natural world.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 56, 61, 62",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          56,
+          61,
+          62
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-026",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "the-slides-discuss-daoism-in-both-ethnic-and-universalizing-terms-which-fact-explains-its-ethnic-side",
+    "prompt": "The slides discuss Daoism in both ethnic and universalizing terms. Which fact explains its ethnic side?",
+    "choices": [
+      "Many shrines are rooted in Chinese cultural landscapes.",
+      "Its hearth is a sacred city in Southwest Asia.",
+      "Its followers all belong to one global church.",
+      "Its teachings are restricted to European converts."
+    ],
+    "answer": 0,
+    "hint": "Think about the geography of the shrines.",
+    "explanation": "The class notes connect Daoism to longstanding Chinese traditions and sacred physical features, even though its teachings can travel.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 107, 109",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          107,
+          109
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-027",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "which-match-between-building-and-use-fits-the-diagram-and-the-notes",
+    "prompt": "Which match between building and use fits the diagram and the notes?",
+    "choices": [
+      "A pagoda is a Buddhist congregation’s main weekly meeting place.",
+      "A church is mainly used to house relics, with few group gatherings.",
+      "A synagogue is used mainly for Islamic Friday prayers.",
+      "A mosque is a place for communal Muslim prayer."
+    ],
+    "answer": 3,
+    "hint": "Identify the building associated with Muslim worship.",
+    "explanation": "A mosque serves Muslim prayer and community life. Churches serve Christian congregations, and Buddhist pagodas often house relics or serve as devotional sites.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 121, 123, 125",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          121,
+          123,
+          125
+        ]
+      }
+    ],
+    "graphic": "<figure><figcaption>Three structures from the class comparison · schematic</figcaption><svg viewBox=\"0 0 490 136\" role=\"img\" aria-label=\"A church is shown with a steeple, a mosque with a dome and tower, and a pagoda with tiered roofs.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-027\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M26 97V66l49-27 49 27v31ZM74 39V20m-9 9h19m-16 68V79h15v18M184 97V65h100v32m-86-32q36-57 71 0m16 32V39h14v58M340 98h119m-107-3V84h95v11m-105-11q39-6 58-20 23 14 57 20m-89-15V59h64v10m-73-10q27-6 40-17 13 11 44 17m-63-12V38h39v9m-46-10 26-15 26 15\" fill=\"none\" stroke=\"#afc0de\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"75\" y=\"124\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Church</text><text x=\"239\" y=\"124\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Mosque</text><text x=\"397\" y=\"124\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Pagoda</text></svg></figure>",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-028",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "what-does-the-journey-to-the-kaaba-in-the-diagram-illustrate",
+    "prompt": "What does the journey to the Kaaba in the diagram illustrate?",
+    "choices": [
+      "The journey marks the spread of Islam by conquest.",
+      "The Hajj connects Muslims to a sacred site in Makkah.",
+      "The journey creates a permanent move to a new country.",
+      "The journey follows a local agricultural calendar."
+    ],
+    "answer": 1,
+    "hint": "Decide whether the journey is a visit, a migration, or a route of conquest.",
+    "explanation": "The Hajj is a pilgrimage to Makkah. The Kaaba is a sacred focus of the journey and of Muslim prayer.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 127, 129, 130",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          127,
+          129,
+          130
+        ]
+      }
+    ],
+    "visual": {
+      "type": "steps",
+      "caption": "A religious journey",
+      "nodes": [
+        "Travel from home",
+        "Reach Makkah",
+        "Visit the Kaaba"
+      ]
+    },
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-029",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "why-is-the-river-itself-important-in-the-hindu-pilgrimage-shown-here",
+    "prompt": "Why is the river itself important in the Hindu pilgrimage shown here?",
+    "choices": [
+      "The river divides the faith into two branches.",
+      "The river connects all temples to a central religious office.",
+      "Bathing in the river celebrates a ruler’s conversion.",
+      "Bathing in the sacred river is associated with purification."
+    ],
+    "answer": 3,
+    "hint": "Focus on the religious meaning of the water.",
+    "explanation": "The Ganges is sacred in Hinduism, and bathing in it can be an act of ritual purification. This shows a link between physical geography and belief.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 133, 138",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          133,
+          138
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>A pilgrimage landscape inspired by the review · schematic</figcaption><svg viewBox=\"0 0 490 142\" role=\"img\" aria-label=\"Steps connect a settlement to the bank of the Ganges River. Pilgrims gather at the water.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-029\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M0 103Q76 68 155 97t160 0 175 4v40H0Z\" fill=\"#284c71\" stroke=\"#83bce1\" stroke-width=\"2\"/><path d=\"M55 45h106v14h25v14h25v15h25v16h-181z\" fill=\"#463958\" stroke=\"#c0addf\" stroke-width=\"2\"/><circle cx=\"204\" cy=\"70\" r=\"5\" fill=\"#f8ce97\"/><circle cx=\"226\" cy=\"85\" r=\"5\" fill=\"#f8ce97\"/><text x=\"111\" y=\"35\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Steps to the bank</text><text x=\"365\" y=\"125\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Ganges River</text><text x=\"311\" y=\"66\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Pilgrims</text></svg></figure>",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-030",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "what-makes-the-sites-on-the-map-sacred-to-many-buddhists",
+    "prompt": "What makes the sites on the map sacred to many Buddhists?",
+    "choices": [
+      "They mark the edges of a single religious district.",
+      "They show where all Buddhist branches separated.",
+      "They are linked to events in the Buddha’s life.",
+      "They mark sites where Buddhism first reached Europe."
+    ],
+    "answer": 2,
+    "hint": "Read the labels next to the two places.",
+    "explanation": "Lumbini is associated with the Buddha’s birth and Bodh Gaya with his enlightenment. Events in the founder’s life give the sites religious significance.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 101, 127, 132",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          101,
+          127,
+          132
+        ]
+      }
+    ],
+    "graphic": "<figure><figcaption>Two sites on the Indian subcontinent · schematic</figcaption><svg viewBox=\"0 0 490 150\" role=\"img\" aria-label=\"Lumbini, Nepal, is associated with the Buddha’s birth. Bodh Gaya, India, is associated with his enlightenment.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-030\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M14 33q140 34 225-6t237 0v25q-149-33-225 9T14 65Z\" fill=\"#214944\" stroke=\"#87b8a6\"/><rect x=\"12\" y=\"79\" width=\"204\" height=\"59\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"114\" y=\"103.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Bodh Gaya, India</text><text x=\"114\" y=\"123.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Enlightenment</text><rect x=\"270\" y=\"7\" width=\"208\" height=\"57\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"374\" y=\"30.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Lumbini, Nepal</text><text x=\"374\" y=\"50.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Birth</text><line x1=\"268\" y1=\"57\" x2=\"219\" y2=\"100\" stroke=\"#97adcb\" stroke-width=\"2.5\" /></svg></figure>",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-031",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "which-muslim-practice-listed-here-involves-travel-to-a-sacred-place",
+    "prompt": "Which Muslim practice listed here involves travel to a sacred place?",
+    "choices": [
+      "Fasting in Ramadan",
+      "Completing the Hajj",
+      "Giving to charity",
+      "Praying each day"
+    ],
+    "answer": 1,
+    "hint": "Which practice involves a journey to Makkah?",
+    "explanation": "The Hajj is pilgrimage to Makkah for Muslims who are able to make it. Fasting, charity, and daily prayer are other practices among the Five Pillars.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 127, 129, 130, 143",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          127,
+          129,
+          130,
+          143
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-032",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "which-practice-is-especially-associated-with-hindu-funeral-rites-in-the-notes",
+    "prompt": "Which practice is especially associated with Hindu funeral rites in the notes?",
+    "choices": [
+      "Cremation",
+      "Burial in a cemetery",
+      "Burial below a church",
+      "Burial oriented toward Makkah"
+    ],
+    "answer": 0,
+    "hint": "The slides contrast a funeral pyre with a cemetery.",
+    "explanation": "Cremation is common in Hindu funeral traditions. The specific practices and settings vary across communities.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 136",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          136
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-033",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "which-two-types-of-change-in-the-diagram-show-religion-shaping-the-cultural-landscape",
+    "prompt": "Which two types of change in the diagram show religion shaping the cultural landscape?",
+    "choices": [
+      "Architecture and place names",
+      "Migration rates and employment",
+      "Voting districts and citizenship",
+      "Population density and climate"
+    ],
+    "answer": 0,
+    "hint": "Look for a building and a name that tell a story about a place.",
+    "explanation": "Worship buildings change what people see, while religious place names show cultural influence on the map. Both can reflect settlement history.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 140",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          140
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "visual": {
+      "type": "table",
+      "caption": "Illustrative landscape changes like those in the U.S. religion map review",
+      "headers": [
+        "Region",
+        "Example of a visible change"
+      ],
+      "rows": [
+        [
+          "Mountain West",
+          "A temple becomes a town landmark"
+        ],
+        [
+          "Southwest",
+          "A mission leaves a religious place name"
+        ],
+        [
+          "Northeast",
+          "A congregation opens a new place of worship"
+        ]
+      ]
+    },
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-034",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "which-pair-illustrates-a-festival-tied-to-a-seasonal-cycle-and-a-holiday-tied-to-an-event-in-a-founder-s-life",
+    "prompt": "Which pair illustrates a festival tied to a seasonal cycle and a holiday tied to an event in a founder’s life?",
+    "choices": [
+      "Easter and a harvest festival",
+      "A harvest festival and Easter",
+      "Two spring harvest festivals",
+      "Two celebrations of the resurrection"
+    ],
+    "answer": 1,
+    "hint": "Read the requested order and separate seasons from religious events.",
+    "explanation": "Harvest festivals follow seasonal cycles. Easter commemorates Jesus’s resurrection, an event in Christianity’s origin story.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 143",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          143
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-035",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "what-does-cosmogony-explain",
+    "prompt": "What does cosmogony explain?",
+    "choices": [
+      "How congregations share authority",
+      "How a pilgrimage route is chosen",
+      "How the universe came into being",
+      "How religious holidays are scheduled"
+    ],
+    "answer": 2,
+    "hint": "Think about origins on the largest possible scale.",
+    "explanation": "Cosmogony is an account of the origin of the universe. It differs from a religion’s own historical origins or its calendar.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 143",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          143
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-036",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "which-example-shows-hierarchical-religious-organization",
+    "prompt": "Which example shows hierarchical religious organization?",
+    "choices": [
+      "Local congregations govern themselves and cooperate voluntarily.",
+      "Independent mosques share traditions across neighboring towns.",
+      "Local worship groups share a festival without a governing body.",
+      "Local parishes answer to dioceses within a wider church structure."
+    ],
+    "answer": 3,
+    "hint": "Follow the arrows showing who is accountable to whom.",
+    "explanation": "A hierarchy has levels of authority. Roman Catholic dioceses and parishes illustrate how those levels organize religious territory.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 145, 147, 150",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          145,
+          147,
+          150
+        ]
+      }
+    ],
+    "visual": {
+      "type": "steps",
+      "caption": "Example of levels within a church",
+      "nodes": [
+        "Wider church",
+        "Diocese",
+        "Parish"
+      ]
+    },
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-037",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "what-makes-a-religion-locally-autonomous-in-the-class-model",
+    "prompt": "What makes a religion locally autonomous in the class model?",
+    "choices": [
+      "A single authority directs each local community.",
+      "Each community is organized into the same formal districts.",
+      "Every local leader answers to a higher official.",
+      "Local communities manage their own affairs."
+    ],
+    "answer": 3,
+    "hint": "Ask where the authority to make decisions sits.",
+    "explanation": "In a locally autonomous structure, local communities can make decisions and cooperate without a single central administration.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 145, 150, 152",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          145,
+          150,
+          152
+        ]
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-038",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "what-does-a-holiday-such-as-sukkot-show-about-calendars",
+    "prompt": "What does a holiday such as Sukkot show about calendars?",
+    "choices": [
+      "A festival can mark a season and remember the past.",
+      "A seasonal festival loses its meaning outside the homeland.",
+      "An ethnic religion can only observe events from local agriculture.",
+      "A universalizing religion must use the same calendar everywhere."
+    ],
+    "answer": 0,
+    "hint": "Look for a choice that leaves room for more than one meaning.",
+    "explanation": "Sukkot has harvest associations and also commemorates a period in Jewish history. Calendar patterns describe tendencies rather than strict rules.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 139, 143",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          139,
+          143
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-039",
+    "topic": "Religion, territory & conflict",
+    "sectionId": "religion-conflict",
+    "focus": "which-three-faiths-are-known-as-the-abrahamic-religions",
+    "prompt": "Which three faiths are known as the Abrahamic religions?",
+    "choices": [
+      "Hinduism, Buddhism, Sikhism",
+      "Christianity, Islam, Buddhism",
+      "Judaism, Christianity, Islam",
+      "Judaism, Shinto, Daoism"
+    ],
+    "answer": 2,
+    "hint": "Which three connect their traditions to Abraham?",
+    "explanation": "Judaism, Christianity, and Islam connect to Abraham through their religious traditions.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 65, 170, 171",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          65,
+          170,
+          171
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-040",
+    "topic": "Religion, territory & conflict",
+    "sectionId": "religion-conflict",
+    "focus": "what-does-the-jerusalem-diagram-help-explain",
+    "prompt": "What does the Jerusalem diagram help explain?",
+    "choices": [
+      "Sacred places are spread far apart, with no geographic overlap.",
+      "More than one religion attaches meaning to the same small area.",
+      "Religious sites in the city belong to a single tradition.",
+      "Each site can be reached from only one modern country."
+    ],
+    "answer": 1,
+    "hint": "Compare the distance between sites of different traditions.",
+    "explanation": "Sacred sites tied to multiple traditions are close together. That overlap helps explain why access and control are sensitive issues.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 170, 176",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          170,
+          176
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>Sacred sites in and around the Old City · schematic</figcaption><svg viewBox=\"0 0 490 158\" role=\"img\" aria-label=\"The Western Wall, Dome of the Rock, and Church of the Holy Sepulchre are close to one another in Jerusalem.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-040\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M34 26H453V134H34Z\" rx=\"10\" fill=\"#192638\" stroke=\"#91a1bf\" stroke-dasharray=\"5 4\"/><rect x=\"54\" y=\"64\" width=\"174\" height=\"52\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"141\" y=\"85\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Holy Sepulchre</text><text x=\"141\" y=\"105\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">church</text><rect x=\"257\" y=\"39\" width=\"169\" height=\"33\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"341.5\" y=\"60.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Dome of the Rock</text><rect x=\"257\" y=\"87\" width=\"169\" height=\"33\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"341.5\" y=\"108.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Western Wall</text></svg></figure>",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-041",
+    "topic": "Religion, territory & conflict",
+    "sectionId": "religion-conflict",
+    "focus": "what-pattern-does-the-simplified-belfast-map-show",
+    "prompt": "What pattern does the simplified Belfast map show?",
+    "choices": [
+      "Both communities are evenly mixed across the city.",
+      "Religious communities cluster in different parts of one city.",
+      "One community lives only outside the city limits.",
+      "The two communities are separated by an international border."
+    ],
+    "answer": 1,
+    "hint": "Compare the west and east sides in the legend.",
+    "explanation": "The notes use Belfast to show residential segregation, with Catholic and Protestant communities historically concentrated in different neighborhoods.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 167, 169",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          167,
+          169
+        ]
+      }
+    ],
+    "graphic": "<figure><figcaption>Historic residential patterns in Belfast · schematic</figcaption><svg viewBox=\"0 0 490 157\" role=\"img\" aria-label=\"Catholic neighborhoods were concentrated in the west, Protestant neighborhoods in the east. The schematic shows broad historical concentrations, with some mixed areas.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-041\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"19\" y=\"22\" width=\"452\" height=\"119\" rx=\"9\" fill=\"#1d2b40\" stroke=\"#91a1bf\"/><text x=\"245\" y=\"86.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\"></text><path d=\"M29 33h178l21 24-17 31 12 44H29Z\" fill=\"#4a3969\"/><path d=\"M459 33H289l-21 24 15 31-18 44h194Z\" fill=\"#245453\"/><path d=\"M246 26v112\" stroke=\"#9cb1c8\" stroke-dasharray=\"4 5\"/><text x=\"118\" y=\"58\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">West</text><text x=\"118\" y=\"94\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Catholic clusters</text><text x=\"371\" y=\"58\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">East</text><text x=\"371\" y=\"94\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Protestant clusters</text></svg></figure>",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-042",
+    "topic": "Religion, territory & conflict",
+    "sectionId": "religion-conflict",
+    "focus": "in-the-historical-northern-ireland-conflict-what-political-goal-generally-distinguished-unionists-from-nationalists",
+    "prompt": "In the historical Northern Ireland conflict, what political goal generally distinguished unionists from nationalists?",
+    "choices": [
+      "Unionists favored Irish unity. Nationalists wanted to stay in the UK.",
+      "Both groups wanted Northern Ireland to join another country.",
+      "Both groups wanted to move the international border into Belfast.",
+      "Unionists wanted to stay in the UK. Nationalists favored Irish unity."
+    ],
+    "answer": 3,
+    "hint": "Think about which political union is in the name unionist.",
+    "explanation": "Unionists generally favored remaining in the United Kingdom. Irish nationalists generally supported a united Ireland. Religion often overlapped with these political identities.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 167, 168",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          167,
+          168
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-043",
+    "topic": "Religion, territory & conflict",
+    "sectionId": "religion-conflict",
+    "focus": "which-situation-best-illustrates-religious-fundamentalism-as-the-notes-use-the-term",
+    "prompt": "Which situation best illustrates religious fundamentalism as the notes use the term?",
+    "choices": [
+      "A movement demands strict adherence to sacred teachings.",
+      "Several congregations cooperate on a community food drive.",
+      "A city protects equal access for several religious traditions.",
+      "A religious group uses a local style in its new building."
+    ],
+    "answer": 0,
+    "hint": "Look for strict adherence to a set of teachings.",
+    "explanation": "Religious fundamentalism emphasizes strict adherence to what followers see as foundational teachings.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 159, 161",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          159,
+          161
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-044",
+    "topic": "Religion, territory & conflict",
+    "sectionId": "religion-conflict",
+    "focus": "what-did-the-1947-united-nations-plan-for-palestine-propose",
+    "prompt": "What did the 1947 United Nations plan for Palestine propose?",
+    "choices": [
+      "One state governed by a single religious authority",
+      "Two states that would share Jerusalem as a national capital",
+      "Two states and international administration for Jerusalem",
+      "Three states divided by the main religious branches"
+    ],
+    "answer": 2,
+    "hint": "This asks what the plan proposed, before implementation.",
+    "explanation": "The UN proposal recommended an Arab state and a Jewish state, with a separate international regime for Jerusalem.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 171, 172",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          171,
+          172
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-045",
+    "topic": "Religion, territory & conflict",
+    "sectionId": "religion-conflict",
+    "focus": "why-can-palestinian-identity-be-found-in-several-countries-and-territories",
+    "prompt": "Why can Palestinian identity be found in several countries and territories?",
+    "choices": [
+      "People can identify as Palestinian only if they live in one city.",
+      "Palestinian communities formed through religious conversion alone.",
+      "Migration and displacement created communities in multiple places.",
+      "The population has always lived in a single territory."
+    ],
+    "answer": 2,
+    "hint": "Think about refugees and descendants as well as current residents.",
+    "explanation": "Palestinian identity spans people living in their homeland and diaspora communities. Displacement and migration shaped that distribution.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 177",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          177
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-046",
+    "topic": "Religion, territory & conflict",
+    "sectionId": "religion-conflict",
+    "focus": "why-do-the-crusades-appear-in-a-geography-lesson-about-religion",
+    "prompt": "Why do the Crusades appear in a geography lesson about religion?",
+    "choices": [
+      "They show how control of sacred territory can become contested.",
+      "They explain how Buddhism spread into East Asia.",
+      "They created the modern religious branches of Islam.",
+      "They explain why Hinduism remained concentrated in India."
+    ],
+    "answer": 0,
+    "hint": "Identify the place different powers wanted to control.",
+    "explanation": "The Crusades included military campaigns by European Christians seeking control of Jerusalem and other parts of the Holy Land.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 171",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          171
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-047",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "a-student-identifies-with-a-group-through-shared-ancestry-family-traditions-and-a-heritage-language-which-term-fits-best",
+    "prompt": "A student identifies with a group through shared ancestry, family traditions, and a heritage language. Which term fits best?",
+    "choices": [
+      "Nationality",
+      "Citizenship",
+      "Centrifugal force",
+      "Ethnicity"
+    ],
+    "answer": 3,
+    "hint": "Focus on inherited cultural traditions.",
+    "explanation": "Ethnicity is a shared identity grounded in cultural heritage. Nationality, in the class comparison, often emphasizes ties to a country.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 12, 13",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          12,
+          13
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-048",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "why-is-race-unreliable-for-predicting-a-person-s-language-or-religion",
+    "prompt": "Why is race unreliable for predicting a person’s language or religion?",
+    "choices": [
+      "Race and ethnicity always identify the same social groups.",
+      "Racial labels vary and cannot predict cultural traits.",
+      "Racial categories directly identify a person’s nationality.",
+      "Racial labels stay the same across countries and eras."
+    ],
+    "answer": 1,
+    "hint": "Think about how societies classify people differently.",
+    "explanation": "Race is a social classification often based on perceived physical traits. It does not tell you what a person believes or how they live.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 12, 13, 25",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          12,
+          13,
+          25
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-049",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "which-clue-best-shows-nationality-in-the-class-distinction",
+    "prompt": "Which clue best shows nationality in the class distinction?",
+    "choices": [
+      "A recipe shows a family’s cultural heritage.",
+      "A surname traces a family’s ancestors.",
+      "A religious festival is shared across borders.",
+      "A passport shows a legal link to a country."
+    ],
+    "answer": 3,
+    "hint": "Look for the link to a state and its civic institutions.",
+    "explanation": "A passport can show citizenship, a legal link to a country. Shared ancestry and traditions are clues to ethnicity.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 12, 105",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          12,
+          105
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-050",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "a-person-claims-one-racial-group-is-inherently-superior-to-another-which-vocabulary-pair-fits",
+    "prompt": "A person claims one racial group is inherently superior to another. Which vocabulary pair fits?",
+    "choices": [
+      "Ethnicity describes the belief. Nationality describes the person.",
+      "Segregation describes the belief. Sharecropper describes the person.",
+      "Racism describes the belief. Racist describes the person or claim.",
+      "Assimilation describes the belief. Nationalist describes the person."
+    ],
+    "answer": 2,
+    "hint": "The clue is a claimed racial hierarchy.",
+    "explanation": "Racism involves racial hierarchy or discrimination. Racist can describe the claim or the person expressing it.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 25, 85",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          25,
+          85
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-051",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "which-pairing-fits-the-broad-patterns-on-the-class-map",
+    "prompt": "Which pairing fits the broad patterns on the class map?",
+    "choices": [
+      "Hispanic Americans in the Northeast and African Americans in the Pacific Northwest",
+      "African Americans in the Southeast and Hispanic Americans in the Southwest",
+      "Asian Americans in the Great Plains and Hispanic Americans in the Northeast",
+      "African Americans in the Mountain West and Asian Americans in the Southeast"
+    ],
+    "answer": 1,
+    "hint": "Read the two regions on the map with the strongest shading for the listed groups.",
+    "explanation": "The class map shows broad regional clustering, including African Americans in the Southeast and Hispanic Americans in the Southwest. These groups live throughout the country.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 30, 34",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          30,
+          34
+        ]
+      }
+    ],
+    "graphic": "<figure><figcaption>Selected regional concentrations in the U.S. · schematic</figcaption><svg viewBox=\"0 0 490 158\" role=\"img\" aria-label=\"The West has a concentration of Asian Americans, the Southwest of Hispanic Americans, and the Southeast of African Americans. Groups live across the U.S.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-051\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"m38 22 39 9 54-9 42 12 79 7 61 13 47-9 31 5 40-25 23 11-13 41-23 21-40 16-6 29-17-25-53-9-39 11-28-2-23-15-42 3-35-11-40-13-16-24z\" fill=\"#202e43\" stroke=\"#89a0be\" stroke-width=\"2\"/><rect x=\"44\" y=\"30\" width=\"133\" height=\"48\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"110.5\" y=\"49\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">West</text><text x=\"110.5\" y=\"69\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Asian American</text><rect x=\"62\" y=\"88\" width=\"147\" height=\"49\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"135.5\" y=\"107.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Southwest</text><text x=\"135.5\" y=\"127.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Hispanic</text><rect x=\"310\" y=\"91\" width=\"163\" height=\"49\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"391.5\" y=\"110.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Southeast</text><text x=\"391.5\" y=\"130.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">African American</text></svg></figure>",
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-052",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "what-changes-when-you-look-at-ethnic-distribution-at-a-city-scale-instead-of-a-national-scale",
+    "prompt": "What changes when you look at ethnic distribution at a city scale instead of a national scale?",
+    "choices": [
+      "Neighborhood clusters can be seen inside a broader regional pattern.",
+      "National patterns disappear because ethnicity changes at city limits.",
+      "The largest group nationally is the largest in every neighborhood.",
+      "Every neighborhood begins to look like the national average."
+    ],
+    "answer": 0,
+    "hint": "Zooming in can reveal details that a national map hides.",
+    "explanation": "Ethnic patterns depend on scale. A national map may show regions, while an urban map reveals clusters within a city.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 37, 39, 42",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          37,
+          39,
+          42
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-053",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "why-do-several-minnesota-counties-in-the-diagram-still-show-swedish-ancestry-clusters",
+    "prompt": "Why do several Minnesota counties in the diagram still show Swedish ancestry clusters?",
+    "choices": [
+      "Earlier migration created settlements where heritage persisted.",
+      "A recent state law assigned residents to counties by ethnicity.",
+      "The pattern must reflect recent arrivals from Sweden alone.",
+      "Residents moved away from the original settlements at the same rate."
+    ],
+    "answer": 0,
+    "hint": "Think about whether a present-day pattern can have a historical origin.",
+    "explanation": "Nineteenth-century settlement shaped lasting concentrations. Family connections and cultural institutions can preserve ethnic identity over generations.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          38
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>Swedish ancestry clusters in Minnesota · schematic</figcaption><svg viewBox=\"0 0 490 160\" role=\"img\" aria-label=\"A schematic county grid shows darker squares in parts of northern and central Minnesota, reflecting several clusters in the class map.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-053\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"34\" y=\"18\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"62\" y=\"18\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"90\" y=\"18\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"118\" y=\"18\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"146\" y=\"18\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"174\" y=\"18\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"34\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"62\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"90\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"118\" y=\"48\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"146\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"174\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"34\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"62\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"90\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"118\" y=\"78\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"146\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"174\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"34\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"62\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"90\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"118\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"146\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"174\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"252\" y=\"30\" width=\"210\" height=\"37\" rx=\"9\" fill=\"#4a3969\" stroke=\"#91a1bf\"/><text x=\"357\" y=\"53.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Higher reported share</text><rect x=\"252\" y=\"86\" width=\"210\" height=\"37\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"357\" y=\"109.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Lower reported share</text></svg></figure>",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-054",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "what-distinguishes-an-ethnoburb-from-a-traditional-inner-city-ethnic-neighborhood",
+    "prompt": "What distinguishes an ethnoburb from a traditional inner-city ethnic neighborhood?",
+    "choices": [
+      "An ethnoburb is a rural settlement with no nearby city.",
+      "An ethnoburb is a suburban concentration with a distinct ethnic presence.",
+      "An ethnoburb is a city-center district with one dominant industry.",
+      "An ethnoburb is a state-created district that limits who can live there."
+    ],
+    "answer": 1,
+    "hint": "The end of the word points to its location.",
+    "explanation": "An ethnoburb is a suburban area where a group has a significant presence. An ethnic neighborhood can be in the central city.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 39, 40",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          39,
+          40
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-055",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "a-neighborhood-has-many-shops-community-centers-and-signs-tied-to-one-heritage-group-which-term-fits-the-cluster",
+    "prompt": "A neighborhood has many shops, community centers, and signs tied to one heritage group. Which term fits the cluster?",
+    "choices": [
+      "Ethnic cleansing",
+      "Nation-state",
+      "Ethnic enclave",
+      "Exclave"
+    ],
+    "answer": 2,
+    "hint": "Look for a group concentrated within a larger area.",
+    "explanation": "An ethnic enclave is an area where a group is concentrated within a wider population. Cultural institutions can help it keep a visible identity.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 40, 41, 42",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-056",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "what-can-you-reasonably-conclude-from-the-sample-projection-diagram",
+    "prompt": "What can you reasonably conclude from the sample projection diagram?",
+    "choices": [
+      "Each group is expected to grow by exactly the same amount.",
+      "Neighborhoods are projected to have identical mixes by the last year.",
+      "One group’s projected share proves it will eventually disappear.",
+      "The population mix is projected to become more diverse."
+    ],
+    "answer": 3,
+    "hint": "Read the changes in shares. The chart gives no neighborhood data.",
+    "explanation": "The projection shows a less concentrated overall population mix. It cannot predict where people will live or whether they will assimilate.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 35",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          35
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "visual": {
+      "type": "table",
+      "caption": "Illustrative population projection · sample values, not census data",
+      "headers": [
+        "Group",
+        "Earlier share",
+        "Projected share"
+      ],
+      "rows": [
+        [
+          "A",
+          "72%",
+          "59%"
+        ],
+        [
+          "B",
+          "14%",
+          "19%"
+        ],
+        [
+          "C",
+          "9%",
+          "14%"
+        ],
+        [
+          "D",
+          "5%",
+          "8%"
+        ]
+      ]
+    },
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-057",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "which-observation-most-clearly-supports-the-idea-of-an-ethnic-mosaic",
+    "prompt": "Which observation most clearly supports the idea of an ethnic mosaic?",
+    "choices": [
+      "All groups give up their traditions and adopt one shared culture.",
+      "One group leaves the city and no new groups arrive.",
+      "Every community uses the same customs and institutions.",
+      "Several groups share a city and maintain distinct traditions."
+    ],
+    "answer": 3,
+    "hint": "Think about how the separate pieces of a mosaic remain visible.",
+    "explanation": "The mosaic metaphor describes cultural groups coexisting while retaining recognizable identities.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 35, 39",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          35,
+          39
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-058",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "which-practice-can-help-descendants-of-immigrants-preserve-their-ethnic-identity",
+    "prompt": "Which practice can help descendants of immigrants preserve their ethnic identity?",
+    "choices": [
+      "Maintaining heritage associations and festivals",
+      "Using a passport issued by their current country",
+      "Joining a trade route through several countries",
+      "Living in a city with no heritage institutions"
+    ],
+    "answer": 0,
+    "hint": "Look for a practice that passes traditions down.",
+    "explanation": "Festivals, family practices, and heritage organizations can preserve identity long after the first generation migrates.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 38, 40",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          38,
+          40
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-059",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "a-group-adjusts-a-traditional-celebration-to-fit-a-new-climate-while-keeping-its-meaning-which-term-fits-best",
+    "prompt": "A group adjusts a traditional celebration to fit a new climate while keeping its meaning. Which term fits best?",
+    "choices": [
+      "Segregation",
+      "Ethnic cleansing",
+      "Adaptation",
+      "Self-determination"
+    ],
+    "answer": 2,
+    "hint": "The tradition changes in response to new conditions.",
+    "explanation": "Adaptation is an adjustment to local conditions. Changing the timing or setting of a celebration can help a tradition continue.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 39",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          39
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-060",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "which-arrow-represents-the-middle-passage-on-the-triangular-trade-diagram",
+    "prompt": "Which arrow represents the Middle Passage on the triangular trade diagram?",
+    "choices": [
+      "Americas to Europe",
+      "West Africa to the Americas",
+      "Europe to West Africa",
+      "Europe to the Americas"
+    ],
+    "answer": 1,
+    "hint": "Find the crossing that carried enslaved people.",
+    "explanation": "The Middle Passage was the forced transatlantic journey of enslaved Africans to the Americas.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 63, 64, 66",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          63,
+          64,
+          66
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>Routes in the Atlantic trade system · schematic</figcaption><svg viewBox=\"0 0 490 185\" role=\"img\" aria-label=\"Three arrows run from Europe to West Africa, from West Africa to the Americas, and from the Americas to Europe.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-060\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><line x1=\"153\" y1=\"119\" x2=\"207\" y2=\"62\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-060)\"/><line x1=\"294\" y1=\"62\" x2=\"341\" y2=\"119\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-060)\"/><line x1=\"338\" y1=\"143\" x2=\"154\" y2=\"143\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-060)\"/><rect x=\"181\" y=\"13\" width=\"128\" height=\"46\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"245\" y=\"41\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Europe</text><rect x=\"338\" y=\"121\" width=\"145\" height=\"43\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"410.5\" y=\"147.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">West Africa</text><rect x=\"7\" y=\"121\" width=\"146\" height=\"43\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"80\" y=\"147.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Americas</text></svg></figure>",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-061",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "why-is-the-trade-called-triangular",
+    "prompt": "Why is the trade called triangular?",
+    "choices": [
+      "All ships took three voyages to the same port.",
+      "Routes linked Europe, Africa, and the Americas.",
+      "Three colonial governments banned the trade together.",
+      "The same cargo moved on every part of the route."
+    ],
+    "answer": 1,
+    "hint": "Think about the three world regions in the trade network.",
+    "explanation": "The routes linked three major regions. Manufactured goods, enslaved people, and plantation products were carried on different parts of the network.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 64, 66",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          64,
+          66
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-062",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "which-regions-of-the-americas-received-the-largest-shares-of-africans-forced-across-the-atlantic",
+    "prompt": "Which regions of the Americas received the largest shares of Africans forced across the Atlantic?",
+    "choices": [
+      "New England and Atlantic Canada",
+      "The Pacific Northwest and Alaska",
+      "The Great Lakes and the Great Plains",
+      "The Caribbean and Brazil"
+    ],
+    "answer": 3,
+    "hint": "Think about major plantation economies.",
+    "explanation": "The Caribbean and Brazil received the largest shares. Direct arrivals in mainland North America were a smaller share of the transatlantic trade.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 64, 66",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          64,
+          66
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-063",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "what-distinction-does-the-review-emphasize-between-the-atlantic-slave-trade-and-many-recent-migrations-to-the-u-s",
+    "prompt": "What distinction does the review emphasize between the Atlantic slave trade and many recent migrations to the U.S.?",
+    "choices": [
+      "The slave trade was forced. Many later moves were for work or family.",
+      "Both patterns consisted mainly of people seized and sold abroad.",
+      "The slave trade was voluntary. Many later moves were forced by traders.",
+      "Both patterns were mainly moves between nearby U.S. neighborhoods."
+    ],
+    "answer": 0,
+    "hint": "Ask whether the migrants could decide to leave.",
+    "explanation": "Enslaved Africans were moved by force. Many later Asian and Latin American migrants chose to move for jobs or family, although some were refugees or faced coercion.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 63, 69",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          63,
+          69
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-064",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "a-farmer-works-another-person-s-land-and-pays-the-owner-with-part-of-the-harvest-what-is-the-farmer-called",
+    "prompt": "A farmer works another person’s land and pays the owner with part of the harvest. What is the farmer called?",
+    "choices": [
+      "Tenant who pays a fixed cash rent",
+      "Plantation owner",
+      "Sharecropper",
+      "Factory worker"
+    ],
+    "answer": 2,
+    "hint": "Look at how payment is calculated.",
+    "explanation": "A sharecropper pays the landowner with a share of the crop. After emancipation, many formerly enslaved people entered this arrangement.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 74",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          74
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-065",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "which-combination-explains-a-major-great-migration-route-in-the-diagram",
+    "prompt": "Which combination explains a major Great Migration route in the diagram?",
+    "choices": [
+      "Factory layoffs pushed people out of the North. Southern farms drew them south.",
+      "A new international border split a single settlement into two countries.",
+      "Jim Crow and limited opportunities pushed people out. Factory jobs drew them north.",
+      "Religious pilgrims traveled north to visit a sacred site."
+    ],
+    "answer": 2,
+    "hint": "Separate what people left from what drew them to the destination.",
+    "explanation": "During the Great Migration, many Black Americans left the South and moved to cities in the North, Midwest, and West. Jobs and escape from Jim Crow were important factors.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 74, 75, 76",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          74,
+          75,
+          76
+        ]
+      }
+    ],
+    "graphic": "<figure><figcaption>Selected routes of the Great Migration · schematic</figcaption><svg viewBox=\"0 0 490 145\" role=\"img\" aria-label=\"Arrows lead from the U.S. South to urban destinations in the Northeast and Midwest. Other routes also led west.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-065\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><line x1=\"246\" y1=\"97\" x2=\"112\" y2=\"58\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-065)\"/><line x1=\"246\" y1=\"97\" x2=\"376\" y2=\"58\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-065)\"/><rect x=\"9\" y=\"12\" width=\"186\" height=\"46\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"102\" y=\"40\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Midwest cities</text><rect x=\"295\" y=\"12\" width=\"186\" height=\"46\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Northeast cities</text><rect x=\"150\" y=\"99\" width=\"190\" height=\"40\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"245\" y=\"124\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">U.S. South</text></svg></figure>",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-066",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "which-move-is-intraregional-rather-than-interregional",
+    "prompt": "Which move is intraregional rather than interregional?",
+    "choices": [
+      "Moving from a downtown neighborhood to a suburb of the same city",
+      "Moving from the Deep South to an industrial city in the Midwest",
+      "Moving from the U.S. Southwest to the Northeast",
+      "Moving from a Southern farm to a Pacific Coast city"
+    ],
+    "answer": 0,
+    "hint": "Look for the move within one metropolitan area.",
+    "explanation": "Intraregional migration stays within one region. Interregional migration moves between regions.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 76, 78",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          76,
+          78
+        ]
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-067",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "how-does-a-ghetto-formed-through-housing-discrimination-differ-from-a-voluntary-ethnic-enclave",
+    "prompt": "How does a ghetto formed through housing discrimination differ from a voluntary ethnic enclave?",
+    "choices": [
+      "Residents share foods and community traditions.",
+      "Businesses use signs in a heritage language.",
+      "Newcomers live near friends and relatives.",
+      "Restrictions limit where residents can live."
+    ],
+    "answer": 3,
+    "hint": "Focus on whether people can freely choose where to live.",
+    "explanation": "Ghettos can form when discrimination restricts residential choices. Voluntary enclaves can form through community ties and shared resources.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 78, 85",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          78,
+          85
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-068",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "which-change-best-illustrates-white-flight-in-the-class-notes",
+    "prompt": "Which change best illustrates white flight in the class notes?",
+    "choices": [
+      "Black families move from the rural South to Northern cities.",
+      "Many white households leave city neighborhoods for suburbs.",
+      "Immigrant families settle near relatives in a city district.",
+      "Employers build factories closer to existing workers."
+    ],
+    "answer": 1,
+    "hint": "Pay attention to who moves and where they go.",
+    "explanation": "White flight describes a pattern of white residents leaving areas as their racial composition changed, often moving to suburbs.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 78, 80, 82",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          78,
+          80,
+          82
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-069",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "a-real-estate-agent-stokes-racial-fears-so-homeowners-sell-cheaply-then-resells-the-homes-for-a-profit-what-is-this-practice",
+    "prompt": "A real estate agent stokes racial fears so homeowners sell cheaply, then resells the homes for a profit. What is this practice?",
+    "choices": [
+      "White flight",
+      "Sharecropping",
+      "Self-determination",
+      "Blockbusting"
+    ],
+    "answer": 3,
+    "hint": "Focus on the agent’s role and motive.",
+    "explanation": "Blockbusting is a discriminatory practice in which real estate agents use fears of racial change to profit from home sales. White flight describes the movement of residents.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 78, 80",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          78,
+          80
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-070",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "in-a-neighborhood-change-model-what-does-a-tipping-point-describe",
+    "prompt": "In a neighborhood-change model, what does a tipping point describe?",
+    "choices": [
+      "A fixed racial percentage in every city",
+      "A formal law that draws a neighborhood boundary",
+      "A threshold after which change speeds up",
+      "A guarantee that the original mix will return"
+    ],
+    "answer": 2,
+    "hint": "Think of a shift in the pace of change.",
+    "explanation": "A tipping point is a threshold in a model after which change can accelerate. There is no single cutoff that applies to every neighborhood.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 78, 80",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          78,
+          80
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-071",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "what-did-south-african-apartheid-and-u-s-jim-crow-laws-have-in-common",
+    "prompt": "What did South African apartheid and U.S. Jim Crow laws have in common?",
+    "choices": [
+      "Both created voluntary cultural neighborhoods.",
+      "Both enforced racial separation through laws.",
+      "Both guaranteed equal access to schools and housing.",
+      "Both encouraged residents to move between regions."
+    ],
+    "answer": 1,
+    "hint": "Focus on how governments shaped access to space.",
+    "explanation": "Apartheid and Jim Crow were different legal systems that enforced racial segregation and unequal access to resources.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 85, 89",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          85,
+          89
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-072",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "how-did-brown-v-board-of-education-differ-from-plessy-v-ferguson",
+    "prompt": "How did Brown v. Board of Education differ from Plessy v. Ferguson?",
+    "choices": [
+      "Brown rejected segregation in public schools. Plessy had upheld separate facilities.",
+      "Brown upheld school segregation. Plessy had ruled against separate facilities.",
+      "Both upheld school segregation if facilities were equal.",
+      "Both dealt only with voting rules in Southern states."
+    ],
+    "answer": 0,
+    "hint": "Separate the earlier railcar case from the later school case.",
+    "explanation": "Plessy upheld a segregated railcar law under separate-but-equal reasoning. Brown held that separate public schools are inherently unequal.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 85, 86",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          85,
+          86
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-073",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "which-case-shows-assimilation-more-clearly-than-acculturation",
+    "prompt": "Which case shows assimilation more clearly than acculturation?",
+    "choices": [
+      "Descendants adopt the dominant language and stop using their heritage language.",
+      "Descendants learn a second language and keep speaking their heritage language.",
+      "Families change where a festival is held and preserve its traditions.",
+      "Neighbors share recipes across groups and keep their own customs."
+    ],
+    "answer": 0,
+    "hint": "Look for a heritage trait that is replaced.",
+    "explanation": "Assimilation involves becoming more like a dominant culture, often with loss of some original traits. Acculturation can add traits while keeping earlier ones.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 39, 63",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          39,
+          63
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-074",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "what-distinguishes-a-nation-from-a-state",
+    "prompt": "What distinguishes a nation from a state?",
+    "choices": [
+      "A nation is a legal territory. A state is a group with common ancestry.",
+      "A nation is a people. A state is a governed territory.",
+      "A nation must have one government. A state must have one culture.",
+      "A nation is a religious group. A state is a language community."
+    ],
+    "answer": 1,
+    "hint": "Decide which term refers to people and which to government and land.",
+    "explanation": "A nation is a community with a shared identity, often with a sense of political belonging. A state has a government and territory.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 103, 105",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          105
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-075",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "what-makes-japan-a-common-classroom-example-of-a-nation-state",
+    "prompt": "What makes Japan a common classroom example of a nation-state?",
+    "choices": [
+      "Every person in the state has the same ancestry and background.",
+      "The state’s territory contains no regional cultures or minority groups.",
+      "A major national identity broadly overlaps the state’s territory.",
+      "A single nationality controls every nearby state as well."
+    ],
+    "answer": 2,
+    "hint": "Think about broad overlap, even when minorities exist.",
+    "explanation": "A nation-state has a strong overlap between a state’s territory and a major nation. The model allows for minority groups and internal diversity.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 103, 112, 113",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          112,
+          113
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-076",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "why-is-the-united-kingdom-a-classroom-example-of-a-multinational-state",
+    "prompt": "Why is the United Kingdom a classroom example of a multinational state?",
+    "choices": [
+      "It has only one national identity within its territory.",
+      "It is a region without a shared national government.",
+      "It contains several independent states under no shared authority.",
+      "It contains several national identities within one sovereign state."
+    ],
+    "answer": 3,
+    "hint": "Consider Scottish and Welsh identities alongside shared state institutions.",
+    "explanation": "The UK contains several national identities under one sovereign state. British citizenship can coexist with Scottish, Welsh, English, or other national identities.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 103, 109, 119",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          109,
+          119
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-077",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "which-statement-about-a-multiethnic-state-is-correct",
+    "prompt": "Which statement about a multiethnic state is correct?",
+    "choices": [
+      "Each ethnic group has an independent state of its own.",
+      "Every ethnic group is a separate nationality seeking autonomy.",
+      "The population belongs to only one major ethnic group.",
+      "More than one ethnic group lives within the state."
+    ],
+    "answer": 3,
+    "hint": "Look at what multi describes.",
+    "explanation": "A multiethnic state has more than one ethnic group. A multinational state specifically contains more than one national community.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 103",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-078",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "citizens-feel-loyalty-to-their-country-and-express-it-through-shared-symbols-what-is-the-best-term",
+    "prompt": "Citizens feel loyalty to their country and express it through shared symbols. What is the best term?",
+    "choices": [
+      "Nationalism",
+      "Xenophobia",
+      "Assimilation",
+      "Balkanization"
+    ],
+    "answer": 0,
+    "hint": "Focus on the attachment to a nation.",
+    "explanation": "Nationalism is loyalty to a nation. Shared symbols can express it and sometimes bring people together.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 103, 114",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          114
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-079",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "which-example-best-illustrates-ethnonationalism",
+    "prompt": "Which example best illustrates ethnonationalism?",
+    "choices": [
+      "A community invites people of all backgrounds to share local traditions.",
+      "A city changes its transit system to link distant neighborhoods.",
+      "A movement treats one ethnic heritage as the basis of national membership.",
+      "A state protects equal access for several heritage languages."
+    ],
+    "answer": 2,
+    "hint": "Look for a political definition of belonging built around ancestry or heritage.",
+    "explanation": "Ethnonationalism defines the nation through an ethnic identity. It can exclude minority groups from full belonging.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 114, 115, 145",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          114,
+          115,
+          145
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-080",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "which-example-is-a-centripetal-force-in-the-diagram",
+    "prompt": "Which example is a centripetal force in the diagram?",
+    "choices": [
+      "Unequal rights increase mistrust between groups.",
+      "A shared institution connects people across regions.",
+      "Political exclusion pushes regions toward separation.",
+      "A boundary dispute divides nearby communities."
+    ],
+    "answer": 1,
+    "hint": "Look for something pulling people together.",
+    "explanation": "A centripetal force strengthens unity. Shared institutions and symbols can bring groups together.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 114, 116",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          114,
+          116
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "visual": {
+      "type": "table",
+      "caption": "Four possible influences on unity",
+      "headers": [
+        "Example",
+        "What changes?"
+      ],
+      "rows": [
+        [
+          "Shared institutions",
+          "Regions work together"
+        ],
+        [
+          "Unequal rights",
+          "Mistrust increases"
+        ],
+        [
+          "Political exclusion",
+          "A region seeks separation"
+        ],
+        [
+          "Boundary dispute",
+          "Communities compete"
+        ]
+      ]
+    },
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-081",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "which-example-is-a-centrifugal-force",
+    "prompt": "Which example is a centrifugal force?",
+    "choices": [
+      "A national holiday is widely celebrated across regions.",
+      "A government excludes a minority group from political power.",
+      "A shared language helps regions coordinate public services.",
+      "A transportation network makes regional trade easier."
+    ],
+    "answer": 1,
+    "hint": "Think about which situation can increase division.",
+    "explanation": "A centrifugal force weakens unity. Exclusion can increase resentment and pressure for separation.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 114, 116",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          114,
+          116
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-082",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "how-can-the-same-language-policy-unify-some-people-and-divide-others",
+    "prompt": "How can the same language policy unify some people and divide others?",
+    "choices": [
+      "It can give every region equal power without affecting participation.",
+      "It can remove all other cultural differences among regions.",
+      "It can change only place names and have no political effect.",
+      "It can ease communication while excluding minority-language speakers."
+    ],
+    "answer": 3,
+    "hint": "Consider the people whose language is left out.",
+    "explanation": "A common language can help people communicate, while restrictions on minority languages can cause exclusion. One policy can have different effects for different groups.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 114, 116",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          114,
+          116
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-083",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "a-people-seeks-the-ability-to-decide-how-it-is-governed-which-idea-is-at-the-center-of-the-request",
+    "prompt": "A people seeks the ability to decide how it is governed. Which idea is at the center of the request?",
+    "choices": [
+      "Self-determination",
+      "Religious autonomy",
+      "Residential segregation",
+      "Cultural assimilation"
+    ],
+    "answer": 0,
+    "hint": "Think about who makes the political decisions.",
+    "explanation": "Self-determination is the ability of a people to decide its political status or how it is governed.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 129, 131",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          129,
+          131
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-084",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "why-are-kurds-a-common-example-of-a-stateless-nation",
+    "prompt": "Why are Kurds a common example of a stateless nation?",
+    "choices": [
+      "They live in a sovereign state that includes several nationalities.",
+      "Their identity is defined entirely by citizenship in one sovereign country.",
+      "They share an identity across states and lack a state of their own.",
+      "They are a majority in a state that includes many minority groups."
+    ],
+    "answer": 2,
+    "hint": "Compare the area of settlement with the state borders.",
+    "explanation": "Kurdish communities span parts of Türkiye, Iraq, Iran, and Syria. A shared identity crosses state borders without an independent Kurdish state.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 129, 130",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          129,
+          130
+        ]
+      }
+    ],
+    "graphic": "<figure><figcaption>Kurdish settlement across borders · schematic</figcaption><svg viewBox=\"0 0 490 176\" role=\"img\" aria-label=\"A shaded area crosses parts of eastern Türkiye, northern Iraq, western Iran, and northern Syria. Shading indicates a broad settlement pattern, not a proposed border.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-084\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M30 17H461V153H30Z\" fill=\"#1c3044\" stroke=\"#92a4bd\"/><path d=\"M117 72q77-49 162-9t118 31l-48 25q-88-45-148-10l-76-7Z\" fill=\"#654986\" stroke=\"#ae98d0\" stroke-width=\"2\"/><path d=\"M30 84l146-18 67 7 58-35 58-8m-186 37 10 87m118-116 25 115\" stroke=\"#e0e7f4\" stroke-dasharray=\"4 4\" stroke-width=\"2\" fill=\"none\"/><text x=\"111\" y=\"46\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Türkiye</text><text x=\"99\" y=\"133\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Syria</text><text x=\"248\" y=\"137\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Iraq</text><text x=\"385\" y=\"127\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Iran</text><text x=\"244\" y=\"169\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Dashed lines = state boundaries</text></svg></figure>",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-085",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "on-the-historical-map-why-could-east-pakistan-be-described-as-an-exclave-of-pakistan-before-1971",
+    "prompt": "On the historical map, why could East Pakistan be described as an exclave of Pakistan before 1971?",
+    "choices": [
+      "It was fully inside West Pakistan and surrounded by that same territory.",
+      "It belonged to India and contained people who had migrated from Pakistan.",
+      "It was part of Pakistan but separated from its western territory by India.",
+      "It was a district within West Pakistan that later changed its name."
+    ],
+    "answer": 2,
+    "hint": "Focus on which country owned the territory and what separated its two parts.",
+    "explanation": "An exclave is a piece of a state separated from its main territory. East Pakistan was separated from West Pakistan by India and later became Bangladesh.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 126, 127",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          126,
+          127
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>South Asia after the 1947 partition · schematic</figcaption><svg viewBox=\"0 0 490 118\" role=\"img\" aria-label=\"India lies between West Pakistan and East Pakistan. West and East Pakistan were parts of the same state until East Pakistan became Bangladesh in 1971.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-085\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"9\" y=\"21\" width=\"145\" height=\"62\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"81.5\" y=\"57\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">West Pakistan</text><rect x=\"165\" y=\"21\" width=\"160\" height=\"62\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"245\" y=\"57\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">India</text><rect x=\"336\" y=\"21\" width=\"145\" height=\"62\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"408.5\" y=\"57\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">East Pakistan</text><text x=\"245\" y=\"107\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Purple = territory of Pakistan, 1947–1971</text></svg></figure>",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-086",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "why-did-the-1947-partition-of-british-india-cause-large-scale-migration",
+    "prompt": "Why did the 1947 partition of British India cause large-scale migration?",
+    "choices": [
+      "People sought safety where their religious community was larger.",
+      "New transportation rules required most households to move abroad.",
+      "Industrial jobs drew city residents to factories near the border.",
+      "The two new states required everyone to join the same religion."
+    ],
+    "answer": 0,
+    "hint": "Consider what happened when new borders cut across a mixed population.",
+    "explanation": "Partition created India and Pakistan. Fear, violence, and uncertainty drove many Muslims toward Pakistan and many Hindus and Sikhs toward India.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 126, 127",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          126,
+          127
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>South Asia after the 1947 partition · schematic</figcaption><svg viewBox=\"0 0 490 118\" role=\"img\" aria-label=\"India lies between West Pakistan and East Pakistan. West and East Pakistan were parts of the same state until East Pakistan became Bangladesh in 1971.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-086\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"9\" y=\"21\" width=\"145\" height=\"62\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"81.5\" y=\"57\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">West Pakistan</text><rect x=\"165\" y=\"21\" width=\"160\" height=\"62\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"245\" y=\"57\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">India</text><rect x=\"336\" y=\"21\" width=\"145\" height=\"62\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"408.5\" y=\"57\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">East Pakistan</text><text x=\"245\" y=\"107\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Purple = territory of Pakistan, 1947–1971</text></svg></figure>",
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-087",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "what-makes-yugoslavia-s-breakup-an-example-of-balkanization",
+    "prompt": "What makes Yugoslavia’s breakup an example of balkanization?",
+    "choices": [
+      "Several independent states united under one government.",
+      "A city government transferred authority to neighborhoods.",
+      "A heritage group adopted a new national language.",
+      "A larger state fragmented into smaller states amid conflict."
+    ],
+    "answer": 3,
+    "hint": "Compare the number of political units before and after.",
+    "explanation": "Balkanization means fragmentation into smaller, often competing political units. The former Yugoslavia is a standard classroom example.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 120, 121",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          120,
+          121
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>Breakup of Yugoslavia · schematic</figcaption><svg viewBox=\"0 0 490 168\" role=\"img\" aria-label=\"One federation becomes several independent states. Croatia, Bosnia and Herzegovina, and Slovenia are examples among the successor states.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-087\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"8\" y=\"57\" width=\"154\" height=\"60\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"85\" y=\"92\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Yugoslavia</text><line x1=\"168\" y1=\"84\" x2=\"224\" y2=\"84\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-087)\"/><rect x=\"237\" y=\"7\" width=\"245\" height=\"42\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"359.5\" y=\"33\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Slovenia</text><rect x=\"237\" y=\"62\" width=\"245\" height=\"42\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"359.5\" y=\"88\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Croatia</text><rect x=\"237\" y=\"116\" width=\"245\" height=\"42\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"359.5\" y=\"142\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Bosnia & Herzegovina</text></svg></figure>",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-088",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "what-was-a-centripetal-force-in-yugoslavia-before-its-breakup",
+    "prompt": "What was a centripetal force in Yugoslavia before its breakup?",
+    "choices": [
+      "Rival nationalist movements seeking separation",
+      "Tito’s leadership and shared federal institutions",
+      "Warfare between forces claiming the same territory",
+      "Forced removal of communities from contested areas"
+    ],
+    "answer": 1,
+    "hint": "Pick the factor that helped hold the federation together.",
+    "explanation": "Tito’s leadership and common institutions helped unify Yugoslavia. Rival nationalist movements and wars instead pulled it apart.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 120, 121",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          120,
+          121
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-089",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "someone-judges-all-other-cultures-by-the-standards-of-their-own-and-calls-them-inferior-what-term-fits-best",
+    "prompt": "Someone judges all other cultures by the standards of their own and calls them inferior. What term fits best?",
+    "choices": [
+      "Ethnic mosaic",
+      "Self-determination",
+      "Religious syncretism",
+      "Ethnocentrism"
+    ],
+    "answer": 3,
+    "hint": "Look for the use of one’s own culture as the standard.",
+    "explanation": "Ethnocentrism means judging other cultures through one’s own cultural standards, often treating one’s own as superior.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 145",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          145
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-090",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "which-situation-most-directly-illustrates-xenophobia",
+    "prompt": "Which situation most directly illustrates xenophobia?",
+    "choices": [
+      "Residents organize a festival to preserve their own heritage.",
+      "A minority group asks for a larger role in local government.",
+      "Residents express hostility to newcomers because they are foreign.",
+      "A town helps new residents learn the local language."
+    ],
+    "answer": 2,
+    "hint": "Identify the response specifically directed at outsiders.",
+    "explanation": "Xenophobia is fear or hostility toward foreigners or people perceived as outsiders.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 145",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          145
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-091",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "a-militia-forces-an-ethnic-group-to-leave-a-district-to-make-it-more-homogeneous-which-term-fits",
+    "prompt": "A militia forces an ethnic group to leave a district to make it more homogeneous. Which term fits?",
+    "choices": [
+      "Voluntary migration",
+      "Ethnic cleansing",
+      "Cultural adaptation",
+      "Residential assimilation"
+    ],
+    "answer": 1,
+    "hint": "Focus on the use of force and the goal for the territory.",
+    "explanation": "Ethnic cleansing forcibly removes a population from a territory to change who lives there.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 147, 149",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          147,
+          149
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-092",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "which-goal-distinguishes-genocide-from-a-campaign-aimed-at-removing-a-group-from-a-territory",
+    "prompt": "Which goal distinguishes genocide from a campaign aimed at removing a group from a territory?",
+    "choices": [
+      "Destroying a protected group in whole or in part",
+      "Moving a group across a new national boundary",
+      "Separating populations into different districts",
+      "Restricting one community’s access to farmland"
+    ],
+    "answer": 0,
+    "hint": "Consider the intent toward the group itself.",
+    "explanation": "Genocide requires intent to destroy a national, ethnic, racial, or religious group, in whole or in part. It can overlap with ethnic cleansing.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 147, 154, 161",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          147,
+          154,
+          161
+        ]
+      }
+    ],
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "3b-093",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "what-geographic-goal-does-the-bosnia-diagram-illustrate",
+    "prompt": "What geographic goal does the Bosnia diagram illustrate?",
+    "choices": [
+      "Connecting areas of control through forced removal",
+      "Helping refugees return to homes across the same territory",
+      "Keeping every community in its original settlement",
+      "Creating a neutral zone where residents govern together"
+    ],
+    "answer": 0,
+    "hint": "Follow what changes between the separated areas.",
+    "explanation": "The notes show how forced removals in Bosnia were used to change population patterns and connect controlled territory.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 149, 152",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          149,
+          152
+        ]
+      }
+    ],
+    "graphic": "<figure><figcaption>Simplified territorial pattern in the Bosnia case · schematic</figcaption><svg viewBox=\"0 0 490 150\" role=\"img\" aria-label=\"Before, two controlled areas are separated by inhabited land. After forced removals, the two controlled areas are joined.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-093\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"8\" y=\"30\" width=\"210\" height=\"96\" rx=\"9\" fill=\"#1e3046\" stroke=\"#91a1bf\"/><rect x=\"272\" y=\"30\" width=\"210\" height=\"96\" rx=\"9\" fill=\"#1e3046\" stroke=\"#91a1bf\"/><path d=\"M21 47h62v64H21zm120 0h62v64h-62zm144 0h62v64h-62zm120 0h62v64h-62zm-58 22h58v21h-58z\" fill=\"#8263a5\"/><path d=\"M104 63h16m-17 15h22m-22 15h17\" stroke=\"#b3c4df\" stroke-width=\"3\"/><line x1=\"222\" y1=\"76\" x2=\"268\" y2=\"76\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-093)\"/><text x=\"111\" y=\"21\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Before</text><text x=\"374\" y=\"21\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">After forced removal</text><text x=\"245\" y=\"145\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Purple = areas of control</text></svg></figure>",
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-094",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "why-can-colonial-borders-contribute-to-ethnic-conflict-after-independence",
+    "prompt": "Why can colonial borders contribute to ethnic conflict after independence?",
+    "choices": [
+      "They always place each ethnic group in its own country.",
+      "They can divide a group or put several groups under one state.",
+      "They remove competition for political power and resources.",
+      "They give every group the same relationship to the government."
+    ],
+    "answer": 1,
+    "hint": "Compare the line on the map with the areas where groups live.",
+    "explanation": "Colonial borders often cut across existing settlement patterns. After independence, mismatches could contribute to disputes over power, land, and identity.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 146, 164",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          146,
+          164
+        ]
+      }
+    ],
+    "graphic": "<figure><figcaption>A political border over an existing settlement pattern · schematic</figcaption><svg viewBox=\"0 0 490 132\" role=\"img\" aria-label=\"The same shaded community extends across both sides of a newly drawn political border.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-094\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"10\" y=\"14\" width=\"470\" height=\"105\" rx=\"11\" fill=\"#21394f\" stroke=\"#91a1bf\"/><ellipse cx=\"245\" cy=\"65\" rx=\"132\" ry=\"35\" fill=\"#695088\" stroke=\"#c6b2eb\"/><path d=\"M245 16v101\" stroke=\"#f0d4af\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/><text x=\"153\" y=\"70\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Same community</text><text x=\"348\" y=\"70\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Same community</text><text x=\"245\" y=\"129\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Dashed line = political border</text></svg></figure>",
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-095",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "in-the-diagram-which-movement-crosses-an-international-border-and-creates-refugees",
+    "prompt": "In the diagram, which movement crosses an international border and creates refugees?",
+    "choices": [
+      "From one part of Darfur to another",
+      "From one district of Sudan to another",
+      "From Darfur in Sudan to Chad",
+      "From one district of Chad to another"
+    ],
+    "answer": 2,
+    "hint": "Distinguish an international crossing from internal displacement.",
+    "explanation": "People fleeing violence in Darfur who enter Chad cross an international border. People displaced within Sudan remain internally displaced.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 154, 157, 159",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          154,
+          157,
+          159
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "graphic": "<figure><figcaption>Two ways people can flee Darfur · schematic</figcaption><svg viewBox=\"0 0 490 154\" role=\"img\" aria-label=\"Darfur is in Sudan and next to Chad. One arrow stays in Sudan. Another crosses from Darfur into Chad.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-095\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"7\" y=\"28\" width=\"166\" height=\"107\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"90\" y=\"86.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Chad</text><rect x=\"181\" y=\"28\" width=\"302\" height=\"107\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"332\" y=\"86.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\"></text><text x=\"415\" y=\"55\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Sudan</text><rect x=\"195\" y=\"69\" width=\"111\" height=\"46\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"250.5\" y=\"97\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Darfur</text><line x1=\"192\" y1=\"102\" x2=\"157\" y2=\"102\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-095)\"/><line x1=\"310\" y1=\"102\" x2=\"434\" y2=\"102\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-095)\"/></svg></figure>",
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-096",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "what-geographic-effect-did-violence-in-rwanda-have-on-nearby-countries",
+    "prompt": "What geographic effect did violence in Rwanda have on nearby countries?",
+    "choices": [
+      "The conflict and all displacement stayed within the capital city.",
+      "Colonial borders were removed throughout the region.",
+      "Neighboring countries became part of the same nation-state.",
+      "Refugees crossed borders into neighboring countries."
+    ],
+    "answer": 3,
+    "hint": "Think about where people can go when forced to flee.",
+    "explanation": "The genocide in Rwanda and subsequent refugee flows affected nearby states, including what is now the Democratic Republic of the Congo.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 161, 163",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          161,
+          163
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-097",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "which-two-groups-were-the-main-sides-in-the-sri-lankan-civil-war-discussed-in-class",
+    "prompt": "Which two groups were the main sides in the Sri Lankan civil war discussed in class?",
+    "choices": [
+      "Iraqi government forces and Kurdish separatists",
+      "Sunni and Shia political movements in Iraq",
+      "British unionists and Irish nationalists in Northern Ireland",
+      "Sinhalese-led forces and Tamil separatists"
+    ],
+    "answer": 3,
+    "hint": "Match the conflict to the groups on the island south of India.",
+    "explanation": "The Sri Lankan state fought Tamil separatists. Language, discrimination, and demands for autonomy were important to the conflict.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 125",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          125
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-098",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "what-can-you-conclude-from-the-iraq-chart",
+    "prompt": "What can you conclude from the Iraq chart?",
+    "choices": [
+      "Religious branch and ethnicity overlap without being identical.",
+      "All Arabs shown belong to the same Islamic branch.",
+      "Every Kurd in the chart belongs to the same Islamic branch.",
+      "The chart lists only religious groups, without ethnic identities."
+    ],
+    "answer": 0,
+    "hint": "Look for the same ethnicity in more than one row.",
+    "explanation": "The table shows both Sunni and Shia Arabs and Kurds. Ethnicity and religious branch are separate dimensions of identity.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 132, 136",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          132,
+          136
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "visual": {
+      "type": "table",
+      "caption": "Selected identities in Iraq · categories from the review chart",
+      "headers": [
+        "Ethnicity",
+        "Branch of Islam"
+      ],
+      "rows": [
+        [
+          "Arab",
+          "Shia"
+        ],
+        [
+          "Arab",
+          "Sunni"
+        ],
+        [
+          "Kurdish",
+          "Sunni"
+        ],
+        [
+          "Kurdish",
+          "Shia"
+        ]
+      ]
+    },
+    "difficulty": 3,
+    "math": false
+  },
+  {
+    "id": "3b-099",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "why-is-lebanon-included-in-the-review-on-ethnic-and-religious-competition",
+    "prompt": "Why is Lebanon included in the review on ethnic and religious competition?",
+    "choices": [
+      "Its civil war grew mainly out of a conflict between Sunni Arabs and Kurdish separatists.",
+      "Its conflict divided people between joining Britain and joining Ireland.",
+      "Political power and community identities have overlapped along religious lines.",
+      "Its boundaries placed two formerly separate Buddhist states under one government."
+    ],
+    "answer": 2,
+    "hint": "Think about how seats and influence can be tied to community identity.",
+    "explanation": "Lebanon’s political system allocates major positions by religious community. Disputes over representation and power contributed to tensions that had several causes.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 124",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          124
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "3b-100",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "what-geographic-pattern-does-the-rohingya-case-illustrate",
+    "prompt": "What geographic pattern does the Rohingya case illustrate?",
+    "choices": [
+      "Workers can move voluntarily between farms in the same district.",
+      "Persecution can send refugees to a neighboring country.",
+      "A religion can spread through missionaries traveling abroad.",
+      "A population can adopt a new language without leaving home."
+    ],
+    "answer": 1,
+    "hint": "Ask what pushed people to leave Myanmar.",
+    "explanation": "Violence and persecution forced many Rohingya to flee Myanmar to Bangladesh. This is forced international migration.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 165, 166, 167",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          165,
+          166,
+          167
+        ]
+      }
+    ],
+    "difficulty": 2,
+    "math": false
+  }
+]

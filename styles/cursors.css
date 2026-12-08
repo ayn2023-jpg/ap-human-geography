@@ -1,0 +1,18 @@
+/* Native cursors stay precise and fast; no pointer-hiding or tracking layer. */
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  html, body {
+    cursor: url("/cursors/atlas-arrow-glow.svg") 5 4, auto;
+  }
+  body :is(a, button:not(:disabled), summary, select,
+    input[type="checkbox"], input[type="radio"],
+    [role="button"]:not([aria-disabled="true"]), [role="switch"]) {
+    cursor: url("/cursors/atlas-hand-glow.svg") 10 4, pointer;
+  }
+  body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+    textarea, [contenteditable="true"]) {
+    cursor: text;
+  }
+  body input[type="range"] { cursor: ew-resize; }
+  body :is(button:disabled, input:disabled, select:disabled, textarea:disabled,
+    [aria-disabled="true"]) { cursor: not-allowed !important; }
+}

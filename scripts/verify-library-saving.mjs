@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {DatabaseSync} from 'node:sqlite';
+const base='http://127.0.0.1:5173';
+const login=await fetch(base+'/signin-with-chatgpt?return_to=/',{redirect:'manual'});
+const cookie=login.headers.getSetCookie().map(s=>s.split(';')[0]).join('; ');
+async function api(route,body,status=200){const r=await fetch(base+'/api/'+route,{method:body?'POST':'GET',headers:{Cookie:cookie,Origin:base,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});const d=await r.json();assert.equal(r.status,status,JSON.stringify(d));return d;}
+const before=await api('bootstrap');if(!before.profile)await api('profile',{name:'Atlas Preview',avatar:1});
+const banks=Object.fromEntries(['unit1','unit2','unit3a'].map(id=>[id,JSON.parse(fs.readFileSync('data/'+id+'.json','utf8'))]));
+const saved=[...banks.unit2.map(q=>({moduleId:'unit2',questionId:q.id})),...banks.unit3a.slice(0,15).map(q=>({moduleId:'unit3a',questionId:q.id}))];
+for(const item of saved)await api('bookmarks',item);
+let boot=await api('bootstrap');assert.ok(boot.bookmarks.length>100,'Bookmarks have no 100-question session cap');for(const item of saved)assert.ok(boot.bookmarks.some(q=>q.id===item.questionId));
+// Emulate an already-started, owned v11 session using the actual previous bank.
+const retired=JSON.parse(fs.readFileSync('scripts/fixtures/retired-question-v11.json','utf8'));assert.ok(!banks.unit3a.some(q=>q.id===retired.id));
+const session=await api('sessions',{moduleId:'unit3a',count:1,mode:'learn'});
+const dir='.wrangler/state/v3/d1/miniflare-D1DatabaseObject',file=fs.readdirSync(dir).find(f=>f.endsWith('.sqlite')&&f!=='metadata.sqlite');assert.ok(file);
+const db=new DatabaseSync(path.resolve(dir,file));db.exec('PRAGMA busy_timeout=10000');
+const original=db.prepare('SELECT user_id,payload FROM quiz_sessions WHERE id=?').get(session.id);
+const payload=JSON.stringify({items:[{...retired,options:[0,1,2,3]}],answers:{},hints:[]});
+db.prepare('UPDATE quiz_sessions SET payload=? WHERE id=?').run(payload,session.id);
+await api('bookmarks',{moduleId:'unit3a',questionId:retired.id},400);
+await api('bookmarks',{moduleId:'unit2',questionId:retired.id,sessionId:session.id},400);
+db.prepare('UPDATE quiz_sessions SET user_id=? WHERE id=?').run('local-other-owner',session.id);
+await api('bookmarks',{moduleId:'unit3a',questionId:retired.id,sessionId:session.id},404);
+db.prepare('UPDATE quiz_sessions SET user_id=? WHERE id=?').run(original.user_id,session.id);
+await api('bookmarks',{moduleId:'unit3a',questionId:retired.id,sessionId:session.id,snapshot:{prompt:'Untrusted replacement'}});
+boot=await api('bootstrap');assert.equal(boot.bookmarks.find(b=>b.id===retired.id).question.prompt,retired.prompt,'Only the server-owned session snapshot is saved');
+await api('bookmarks',{moduleId:'unit3a',questionId:'3a-core-made-up',sessionId:session.id,snapshot:retired},400);
+assert.equal(boot.progressEpoch.at,before.progressEpoch.at,'Content updates never repeat the dashboard clear');
+db.close();console.log('PASS: library bookmarks across units exceed 100, refresh retains all saved questions, retired questions use trusted owned sessions, cross-owner/module access and client snapshots are rejected, and the cleanup marker stays unchanged.');

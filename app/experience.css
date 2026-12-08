@@ -1,0 +1,147 @@
+/* A single type family, clearer hierarchy, and restrained front-page motion. */
+body {
+  font-optical-sizing:auto;
+  font-size:14px;
+  line-height:1.65;
+  letter-spacing:-.012em;
+}
+h1,h2,h3 { font-weight:650; }
+h1 { letter-spacing:-.045em; }
+h2 { letter-spacing:-.03em; }
+h3 { letter-spacing:-.02em; }
+button,input,select { letter-spacing:inherit; }
+.eyebrow,.course-code,.sidebar-label { letter-spacing:.1em; }
+.welcome-header { border-bottom-color:#20232c; }
+.welcome h1 { font-weight:650; line-height:1.08; letter-spacing:-.055em; margin:24px 0; }
+.welcome h1 em { color:#c2afff; }
+.welcome .intro { font-size:15px; line-height:1.85; color:#a0a9bc; max-width:410px; text-wrap:pretty; }
+.welcome-buttons { margin-top:28px; }
+.welcome-buttons .btn { font-size:13px; padding-inline:19px; min-height:49px; }
+.welcome-note { align-items:flex-start; font-size:10px; line-height:1.8; color:#8993a8; max-width:415px; }
+.welcome-note svg { margin-top:2px; }
+.welcome-metrics { gap:32px; margin-top:39px; }
+.welcome-metrics strong { font-weight:650; font-size:28px; }
+.welcome-metrics span { font-size:10px; color:#8a94a9; }
+.welcome-challenge { color:#aaa1bd; font-size:11px; margin-top:22px; }
+.welcome-challenge b { font-weight:550; }
+.course-preview-heading { margin-bottom:17px; }
+.course-preview-heading .eyebrow { font-size:10px; }
+.preview-heading-tools { display:flex; align-items:center; gap:9px; color:#9ba4b7; font-size:11px; }
+.preview-atmosphere { position:absolute; width:calc(100% + 116px); max-width:calc(100vw - 24px); aspect-ratio:1; left:50%; top:50%; transform:translate(-50%,-50%); pointer-events:none; z-index:-1; color:#bda3fa; opacity:.43; }
+.preview-atmosphere svg { width:100%; height:100%; overflow:visible; }
+.preview-contours { opacity:.28; }
+.preview-orbit { transform-origin:280px 280px; animation:atlasOrbit 36s linear infinite; }
+.preview-orbit-inner { animation-direction:reverse; animation-duration:48s; opacity:.7; }
+.course-preview::before { inset:-20% -8%; background:radial-gradient(ellipse,#ab8ee71a,transparent 66%); animation:atlasAtmosphere 12s ease-in-out infinite alternate; }
+.preview-course { min-height:120px; background:linear-gradient(115deg,#1a1c29,#11151eee); box-shadow:0 14px 36px #0002; transition:border-color .25s,box-shadow .25s,transform .25s; animation:atlasCardReveal .6s cubic-bezier(.2,.7,.2,1) both; }
+.preview-course:nth-child(2) { animation-delay:.09s; }
+.preview-course:nth-child(3) { animation-delay:.18s; }
+.preview-course:hover { border-color:color-mix(in srgb,var(--course-tint) 42%,#303443); box-shadow:0 16px 40px #0004; transform:translateY(-2px); }
+.preview-course-copy h2 { font-size:17px; font-weight:600; line-height:1.4; letter-spacing:-.03em; }
+.preview-course-copy small { font-size:10px; font-weight:600; }
+.preview-course-copy p { font-size:10px; color:#9aa4b9; margin-top:7px; }
+.preview-course-count b { font-weight:600; font-size:27px; font-variant-numeric:tabular-nums; }
+.preview-course-count small { font-size:9px; color:#9aa4b7; }
+.preview-course.amber .preview-course-icon svg { animation:atlasCompass 9s ease-in-out infinite alternate; }
+.course-preview-note { font-size:11px; color:#9a93ad; margin-top:20px; }
+.sidebar nav button { font-size:13px; min-height:48px; }
+.sidebar nav .nav-label { flex:1; min-width:0; line-height:1.4; }
+.sidebar nav button .saved-count {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  align-self:center;
+  flex:0 0 auto;
+  min-width:22px;
+  height:22px;
+  margin:0;
+  padding:0 4px;
+  border:1px solid #bca4f32b;
+  border-radius:7px;
+  background:#bca4f310;
+  color:#c9b9eb;
+  font-size:11px;
+  font-weight:600;
+  font-variant-numeric:tabular-nums;
+  line-height:1;
+  letter-spacing:0;
+  text-align:center;
+}
+.sidebar nav button.active .saved-count { background:#bca4f326; border-color:#bca4f344; color:#e4d8ff; }
+.page-title h1 { font-size:34px; font-weight:600; }
+.page-title p,.section-title p { font-size:13px; color:#a0aabe; line-height:1.8; }
+.section-title h2 { font-size:21px; font-weight:600; }
+.stats-grid article span:not(.stat-icon) { font-size:12px; }
+.stats-grid strong { font-weight:600; letter-spacing:-.035em; }
+.stats-grid article small { font-size:10px; color:#8b98ae; }
+.course-body h2 { font-size:24px; font-weight:600; line-height:1.35; }
+.course-body>p { font-size:13px; line-height:1.8; color:#a4afc2; }
+.course-body .course-scope { font-size:10px!important; }
+.topic-chips span { font-size:10px; line-height:1.5; }
+.course-meta,.course-progress { font-size:11px; }
+.course-start,.course-learn-link { font-size:12px; }
+.challenge-banner-copy h2 { font-size:22px; font-weight:600; }
+.challenge-banner-copy p { font-size:12px; line-height:1.8; color:#aea3bd; }
+.feature-tile h3 { font-size:15px; }
+.feature-tile p { font-size:12px; line-height:1.7; }
+.question-card h1 { font-weight:600; letter-spacing:-.025em; line-height:1.55; }
+.answer { font-size:15px; line-height:1.7; }
+.feedback p,.hint p { letter-spacing:0; }
+footer .footer-links { padding-inline-end:56px; }
+@keyframes atlasOrbit { to { transform:rotate(360deg); } }
+@keyframes atlasAtmosphere { from { transform:translate(-8px,6px) scale(.96); opacity:.55; } to { transform:translate(8px,-6px) scale(1.04); opacity:.95; } }
+@keyframes atlasCompass { from { transform:rotate(-8deg); } to { transform:rotate(8deg); } }
+@keyframes atlasCardReveal { from { opacity:0; translate:0 12px; } to { opacity:1; translate:0 0; } }
+.course-icon svg,.preview-course .preview-course-icon svg { animation:atlasIconDrift 8s ease-in-out infinite; transform-origin:center; }
+.course-card:nth-child(2) .course-icon svg,.preview-course:nth-child(2) .preview-course-icon svg { animation-delay:-2s; animation-duration:9s; }
+.course-card:nth-child(3) .course-icon svg,.preview-course:nth-child(3) .preview-course-icon svg { animation-delay:-4s; }
+.course-card:nth-child(4) .course-icon svg,.preview-course:nth-child(4) .preview-course-icon svg { animation-delay:-6s; animation-duration:10s; }
+.sidebar .status-dot { animation:atlasStatusGlow 6s ease-in-out infinite; }
+@keyframes atlasIconDrift { 0%,100% { transform:translateY(0) rotate(-2deg); } 50% { transform:translateY(-2px) rotate(2deg); } }
+@keyframes atlasStatusGlow { 0%,100% { opacity:.55; } 50% { opacity:1; } }
+@media(max-width:979px) {
+  .welcome { gap:48px; }
+  .welcome h1 { font-size:clamp(43px,7.5vw,64px); }
+  .welcome .intro { max-width:530px; }
+  .course-preview { margin-block:8px 24px; }
+  .preview-atmosphere { width:calc(100% + 60px); }
+}
+@media(max-width:1100px) {
+  .sidebar nav button { font-size:12px; gap:5px; padding-inline:6px; }
+  .sidebar nav button .saved-count { padding-inline:2px; }
+}
+@media(max-width:600px) {
+  .page-title h1 { font-size:29px; }
+  .page-title p,.section-title p { font-size:12px; }
+  .stats-grid article span:not(.stat-icon) { font-size:10px; }
+  .stats-grid article small { font-size:9px; }
+  .course-body h2 { font-size:23px; }
+  .course-body>p { font-size:13px; }
+  .challenge-banner-copy h2 { font-size:18px; }
+  .challenge-banner-copy p { font-size:11px; }
+  .question-card h1 { font-size:22px; }
+  .answer { font-size:14px; }
+}
+@media(max-width:480px) {
+  .welcome { padding-top:34px; padding-bottom:25px; }
+  .welcome h1 { font-size:43px; }
+  .welcome .intro { font-size:14px; }
+  .welcome-buttons { gap:9px; }
+  .welcome-buttons .btn { font-size:12px; padding-inline:14px; }
+  .welcome-note { font-size:10px; }
+  .welcome-metrics { justify-content:space-between; gap:12px; margin-top:29px; }
+  .welcome-metrics strong { font-size:26px; }
+  .welcome-metrics span { font-size:9px; }
+  .preview-course { min-height:111px; }
+  .preview-course-copy h2 { font-size:15px; }
+  .preview-course-copy p { font-size:9px; }
+  .preview-course-count b { font-size:24px; }
+  .preview-course-count small { font-size:8px; }
+  .course-preview-heading .eyebrow { font-size:9px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .course-icon svg,.preview-course .preview-course-icon svg,.sidebar .status-dot { animation:none; }
+  .course-preview::before,.preview-orbit,.preview-course,.preview-course.amber .preview-course-icon svg { animation:none; }
+  .preview-course { transition:none; }
+  .preview-course:hover { transform:none; }
+}

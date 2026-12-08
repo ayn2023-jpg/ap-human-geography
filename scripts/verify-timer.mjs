@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+const base='http://127.0.0.1:5173';
+const r=await fetch(base+'/signin-with-chatgpt?return_to=/',{redirect:'manual'}),cookie=r.headers.getSetCookie().map(x=>x.split(';')[0]).join('; ');
+const call=async(path,body)=>{const r=await fetch(base+'/api/'+path,{method:body?'POST':'GET',headers:{Cookie:cookie,Origin:base,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});assert.equal(r.status,200);return r.json();};
+const s=await call('sessions',{moduleId:'unit2',count:50,mode:'exam',timed:false,minutes:1});assert.equal(s.deadline-s.startedAt,3600000);assert.match(s.id,/^[a-f0-9-]{36}$/);
+const past=Date.now()-1000;
+execFileSync(process.execPath,['--import','./scripts/sites-env.mjs','./node_modules/wrangler/bin/wrangler.js','d1','execute','DB','--local','--config','dist/server/wrangler.json','--persist-to','.wrangler/state','--command',`UPDATE quiz_sessions SET started_at=${past-3600000},deadline=${past} WHERE id='${s.id}'`],{stdio:'pipe'});
+const expired=await call('sessions/'+s.id);assert.equal(expired.done,true);assert.equal(expired.timedOut,true);assert.equal(expired.score,0);assert.equal(expired.elapsedMs,3600000,'A late refresh records the 60-minute deadline, not extra inactive time');assert.ok(expired.items.every(q=>q.correct!==undefined));assert.equal(expired.leaderboard.eligible,false);assert.equal(expired.leaderboard.status,'expired');
+const after=await call('sessions/'+s.id+'/answer',{index:0,choice:0});assert.equal(after.answered,0);assert.equal(after.score,0);
+console.log('PASS: server countdown, automatic expiry, skipped-answer review, and answer lock after expiry.');

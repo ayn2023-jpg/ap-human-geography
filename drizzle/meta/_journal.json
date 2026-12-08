@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793148919964,
+      "tag": "0000_jittery_garia",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793365308126,
+      "tag": "0001_flawless_bushwacker",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1793497014503,
+      "tag": "0002_motionless_millenium_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1793497753668,
+      "tag": "0003_long_thing",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1793714963421,
+      "tag": "0004_equal_jimmy_woo",
+      "breakpoints": true
+    }
+  ]
+}

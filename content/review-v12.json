@@ -1,0 +1,182 @@
+{
+  "revision": "clarity-v12",
+  "scope": "Plain-language concept practice for ninth-grade AP Human Geography. Unit 2 and Unit 3A follow the supplied class decks; Unit 1 follows the AP course framework.",
+  "units": {
+    "unit1": {
+      "audited": 100,
+      "active": 90,
+      "revised": 90,
+      "cuts": [
+        {
+          "focus": "Thematic map",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        },
+        {
+          "focus": "Spatially referenced information",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        },
+        {
+          "focus": "Combining evidence",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        },
+        {
+          "focus": "Uncertainty in decisions",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        },
+        {
+          "focus": "Comparing patterns",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        },
+        {
+          "focus": "Spatial distribution",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        },
+        {
+          "focus": "Limits of determinism",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        },
+        {
+          "focus": "Matching scale to a decision",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        },
+        {
+          "focus": "From area to individual",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        },
+        {
+          "focus": "Delivery region",
+          "reason": "The underlying concept is covered more usefully by another question and remains in the study guide."
+        }
+      ],
+      "sourceDecks": [
+        {
+          "title": "Official AP Human Geography framework",
+          "url": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf"
+        }
+      ],
+      "mathQuestions": 0,
+      "uniquelyLongestCorrect": 11
+    },
+    "unit2": {
+      "audited": 100,
+      "active": 100,
+      "revised": 86,
+      "cuts": [],
+      "sourceDecks": [
+        {
+          "title": "Population class slides",
+          "url": "https://docs.google.com/presentation/d/1iUq51Zfw4uxsYZ78gCBWLxnKOuER70and-_OQm_Fv6A/edit",
+          "sha256": "577c9bf54d3e4179bc6bfdd0620ef7c55c9ad51871516c43284d5497073c6222"
+        },
+        {
+          "title": "Migration class slides",
+          "url": "https://docs.google.com/presentation/d/1qWeOxbW-GI78NYlrmvHi3swlLpf1GB8YkgPRKt57BBE/edit",
+          "sha256": "03e3a445f2d78880dad20bd425384464c54fc71c47aebef83f712142f8f3c863"
+        }
+      ],
+      "mathQuestions": 2,
+      "uniquelyLongestCorrect": 20
+    },
+    "unit3a": {
+      "audited": 120,
+      "active": 100,
+      "revised": 68,
+      "cuts": [
+        {
+          "focus": "Expansion diffusion",
+          "reason": "The retained diffusion-evidence and social-media pattern questions already teach expansion and distinguish it from relocation."
+        },
+        {
+          "focus": "Folk music",
+          "reason": "Combine oral transmission and local-life content into the retained folk/popular music comparison."
+        },
+        {
+          "focus": "Popular music",
+          "reason": "Combine commercial production and wider audiences into the retained folk/popular music comparison."
+        },
+        {
+          "focus": "Change over time",
+          "reason": "The retained folk/popular comparison and housing-style question cover continuity and changing trends."
+        },
+        {
+          "focus": "Sacred spaces in houses",
+          "reason": "The retained housing-evidence table already connects religious beliefs with house design."
+        },
+        {
+          "focus": "Diffusion of folk housing",
+          "reason": "This repeats the relocation mechanism already tested through customs and language."
+        },
+        {
+          "focus": "Communication and diffusion speed",
+          "reason": "The retained comparison of television and newer communication technologies covers diffusion speed."
+        },
+        {
+          "focus": "Number versus global share",
+          "reason": "A useful general data distinction, but lower priority than the eight explicit media-access objectives and unnecessarily adds numerical reasoning here."
+        },
+        {
+          "focus": "Uniform commercial landscapes",
+          "reason": "The retained placelessness question already explains the cultural effect of repeated chain designs."
+        },
+        {
+          "focus": "Mass consumption",
+          "reason": "The retained environmental-impacts and landscape-modification questions can teach resource demand directly."
+        },
+        {
+          "focus": "Language",
+          "reason": "A very basic standalone definition repeated throughout the language questions and glossary; retain literary tradition and classification instead."
+        },
+        {
+          "focus": "Language group",
+          "reason": "The retained hierarchy question and its explanation distinguish family, branch, group, and language."
+        },
+        {
+          "focus": "Isolation and language diversity",
+          "reason": "This repeats the retained Austronesian isolation application."
+        },
+        {
+          "focus": "Reading a language tree",
+          "reason": "The retained hierarchy and English-classification questions cover the same classification path."
+        },
+        {
+          "focus": "Comparing branches",
+          "reason": "The retained English, Romance, Indo-Iranian, and Balto-Slavic questions already distinguish these branches."
+        },
+        {
+          "focus": "Norman influence",
+          "reason": "The retained borrowing-versus-ancestry question can include the French-contact example without a second near-duplicate."
+        },
+        {
+          "focus": "Institutional versus official use",
+          "reason": "The retained institutional, official, and working-language scenarios already teach these roles."
+        },
+        {
+          "focus": "Interpreting dialect evidence",
+          "reason": "Use the pop/soda example in the retained isogloss question rather than ask the same idea twice."
+        },
+        {
+          "focus": "Intergenerational transmission",
+          "reason": "The retained threatened/dying comparison and preservation question already teach transmission to children."
+        },
+        {
+          "focus": "Geographic isolation versus language isolate",
+          "reason": "The retained language-isolate question can directly contrast ancestry with remoteness."
+        }
+      ],
+      "sourceDecks": [
+        {
+          "title": "Culture & Social Media",
+          "url": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit",
+          "sha256": "07723846187750bd44b39dfb83350cad6efb181696cde9e65907a35da036b4a3"
+        },
+        {
+          "title": "Language",
+          "url": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit",
+          "sha256": "a044ea27feab5a120e28776776e4c4b1e00dfae076a34f9b825e2742b6c9d4bb"
+        }
+      ],
+      "mathQuestions": 0,
+      "uniquelyLongestCorrect": 15
+    }
+  }
+}

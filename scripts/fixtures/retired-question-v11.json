@@ -1,0 +1,36 @@
+{
+  "id": "3a-core-015",
+  "sectionId": "culture-foundations",
+  "topic": "Culture basics & diffusion",
+  "focus": "Expansion diffusion",
+  "prompt": "What happens in expansion diffusion?",
+  "hint": "Can a trait reach new users without its original users moving?",
+  "explanation": "The trait spreads to more people while continuing at its source. Relocation diffusion instead involves people carrying it as they move.",
+  "choices": [
+    "People move and take a trait with them.",
+    "A trait stops at a physical barrier.",
+    "A trait gains users while staying at its origin.",
+    "A group returns to an older local custom."
+  ],
+  "answer": 2,
+  "learning": {
+    "id": "expansion",
+    "title": "More users without moving",
+    "rule": "A trait can gain users while continuing at its source.",
+    "example": "People learn a language through work or media while remaining in their home region.",
+    "mixUp": "Relocation focuses on moving people. Expansion focuses on a trait gaining additional users.",
+    "practicePrompt": "Residents learn a new language for online work, without migrating. Why is relocation not the main clue?",
+    "practiceAnswer": "The residents did not move. The language expanded to additional users."
+  },
+  "math": false,
+  "source": {
+    "deck": "culture",
+    "slides": [
+      16,
+      23,
+      94
+    ]
+  },
+  "sourceLabel": "Culture lecture · slides 16, 23, 94",
+  "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+}

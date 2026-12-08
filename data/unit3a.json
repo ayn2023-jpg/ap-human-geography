@@ -1,0 +1,3820 @@
+[
+  {
+    "id": "3a-core-001",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Habit",
+    "prompt": "One student repeats the same study routine each day. What is this?",
+    "hint": "Is the repeated action done by one person or shared by a group?",
+    "explanation": "A habit is a repeated action by one person. A custom is shared by a group. The number of people, not the activity itself, makes the difference.",
+    "difficulty": 2,
+    "nudge": "Identify the unit of behavior described before matching it to a term.",
+    "choices": [
+      "A habit",
+      "A custom",
+      "A tradition",
+      "A mentifact"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "routines",
+      "title": "Who repeats it?",
+      "rule": "Ask two things: who repeats the practice, and how is it passed on?",
+      "example": "One person’s repeated routine is a habit. A shared group practice is a custom. Passing it across generations makes it a tradition.",
+      "mixUp": "A practice can be both a custom and a tradition. These terms describe different features.",
+      "practicePrompt": "A family passes a holiday recipe from grandparents to children. Why is “tradition” a useful description?",
+      "practiceAnswer": "The recipe is passed across generations. It is also a custom if the family shares the repeated practice."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        9,
+        15
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 9, 15",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p34#slide=id.p34"
+  },
+  {
+    "id": "3a-core-002",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Custom",
+    "prompt": "What distinguishes a custom from an individual habit?",
+    "hint": "Focus on who shares the practice.",
+    "explanation": "A habit is a repeated individual behavior. A custom is a repeated practice shared by a group; a tradition is passed across generations.",
+    "difficulty": 1,
+    "nudge": "Compare the scope of the definitions rather than relying on the familiar wording.",
+    "choices": [
+      "A custom is repeated by one person.",
+      "A custom is shared by a group.",
+      "A custom is a shared belief or value.",
+      "A custom is a human-built landscape feature."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "routines",
+      "title": "Who repeats it?",
+      "rule": "Ask two things: who repeats the practice, and how is it passed on?",
+      "example": "One person’s repeated routine is a habit. A shared group practice is a custom. Passing it across generations makes it a tradition.",
+      "mixUp": "A practice can be both a custom and a tradition. These terms describe different features.",
+      "practicePrompt": "A family passes a holiday recipe from grandparents to children. Why is “tradition” a useful description?",
+      "practiceAnswer": "The recipe is passed across generations. It is also a custom if the family shares the repeated practice."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        9,
+        15
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 9, 15",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p34#slide=id.p34"
+  },
+  {
+    "id": "3a-core-003",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Tradition",
+    "prompt": "A community teaches a celebration to each new generation. What makes it a tradition?",
+    "hint": "The important clue is the link between generations.",
+    "explanation": "A tradition is passed from one generation to the next. It can also be a custom: custom emphasizes shared group practice, while tradition emphasizes continuity over time.",
+    "difficulty": 2,
+    "nudge": "Separate the question’s main emphasis from other things the celebration might also do.",
+    "choices": [
+      "It spreads through a mass audience.",
+      "It is copied from a famous person.",
+      "It is passed down over time.",
+      "It is adjusted for a new market."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "routines",
+      "title": "Who repeats it?",
+      "rule": "Ask two things: who repeats the practice, and how is it passed on?",
+      "example": "One person’s repeated routine is a habit. A shared group practice is a custom. Passing it across generations makes it a tradition.",
+      "mixUp": "A practice can be both a custom and a tradition. These terms describe different features.",
+      "practicePrompt": "A family passes a holiday recipe from grandparents to children. Why is “tradition” a useful description?",
+      "practiceAnswer": "The recipe is passed across generations. It is also a custom if the family shares the repeated practice."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        15,
+        27
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 15, 27",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g2905d07accb_0_15#slide=id.g2905d07accb_0_15"
+  },
+  {
+    "id": "3a-core-004",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Mentifact",
+    "prompt": "Which example is a mentifact?",
+    "hint": "Look for a belief or idea rather than a physical object.",
+    "explanation": "A mentifact is an idea, belief, value, or piece of cultural knowledge. A building or tool is a physical object that may express those ideas.",
+    "difficulty": 2,
+    "nudge": "Sort the examples into kinds before matching them to the definition.",
+    "choices": [
+      "A building used for ceremonies",
+      "A tool made from local wood",
+      "A road linking two communities",
+      "A belief about proper behavior"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "ideas-landscapes",
+      "title": "An idea and its visible effect",
+      "rule": "A belief is an idea. A building or layout can be a visible expression of that idea.",
+      "example": "A belief that one direction is sacred is a mentifact. Orienting a house toward that direction shapes the cultural landscape.",
+      "mixUp": "The belief and the physical structure are connected, but they are not the same kind of thing.",
+      "practicePrompt": "A community designs its meeting place around a shared belief. Which part is the mentifact?",
+      "practiceAnswer": "The belief is the mentifact. The building and its layout are visible features of the cultural landscape."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        9
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p34#slide=id.p34"
+  },
+  {
+    "id": "3a-core-005",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Cultural landscape",
+    "prompt": "Which example is part of the cultural landscape?",
+    "hint": "Look for the visible effects of human activity.",
+    "explanation": "The cultural landscape is what people add to or change in the environment. Fields and buildings show human choices; natural rainfall alone does not.",
+    "difficulty": 2,
+    "nudge": "Apply the definition to one landscape feature at a time.",
+    "choices": [
+      "Fields and buildings made by people",
+      "Rainfall over a mountain range",
+      "Seasonal changes in a wild wetland",
+      "The course of an untouched river"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "ideas-landscapes",
+      "title": "An idea and its visible effect",
+      "rule": "A belief is an idea. A building or layout can be a visible expression of that idea.",
+      "example": "A belief that one direction is sacred is a mentifact. Orienting a house toward that direction shapes the cultural landscape.",
+      "mixUp": "The belief and the physical structure are connected, but they are not the same kind of thing.",
+      "practicePrompt": "A community designs its meeting place around a shared belief. Which part is the mentifact?",
+      "practiceAnswer": "The belief is the mentifact. The building and its layout are visible features of the cultural landscape."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        10,
+        15
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 10, 15",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g140e48798a_0_5#slide=id.g140e48798a_0_5"
+  },
+  {
+    "id": "3a-core-006",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Cultural hearth",
+    "prompt": "A cultural practice begins in one place and spreads outward. What is its starting place called?",
+    "hint": "Look for the term that names the origin.",
+    "explanation": "A hearth is where a cultural trait originates. Diffusion describes its spread from that origin to other places.",
+    "difficulty": 2,
+    "nudge": "Separate the place being named from the movement described around it.",
+    "choices": [
+      "A diffusion route",
+      "A cultural hearth",
+      "A cultural region",
+      "A cultural landscape"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "hearth",
+      "title": "Origin or movement?",
+      "rule": "A hearth tells you where a trait begins. Diffusion tells you how it spreads.",
+      "example": "A new style begins in a city, then spreads through media. The city is the hearth; the media help explain diffusion.",
+      "mixUp": "A place where a trait is popular today is not necessarily its place of origin.",
+      "practicePrompt": "A song starts in one town but becomes more popular elsewhere. Which place is its hearth?",
+      "practiceAnswer": "The town where it began is the hearth, even if another place now has a larger audience."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        11
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 11",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-007",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Folk culture",
+    "prompt": "Which pattern best fits folk culture?",
+    "hint": "Think about local ties and inherited practices.",
+    "explanation": "Folk culture usually has strong local ties and inherited traditions. Popular culture usually reaches larger audiences through commercial and media networks.",
+    "difficulty": 1,
+    "nudge": "Compare how each practice is maintained and reaches people.",
+    "choices": [
+      "Commercial products sold to mass audiences",
+      "New fashions spread by global companies",
+      "Local traditions passed through generations",
+      "Entertainment promoted through mass media"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "folk-pop",
+      "title": "How culture is produced and shared",
+      "rule": "Compare production, audience, transmission, and change over time.",
+      "example": "A community passes local songs down orally. A company markets recordings to a mass audience. These illustrate typical folk and popular patterns.",
+      "mixUp": "The same kind of activity can change its audience and organization over time; a local origin does not keep it permanently folk culture.",
+      "practicePrompt": "A local game gains shared rules, professional teams, and broadcast audiences. Why can it become popular culture?",
+      "practiceAnswer": "Its organization and communication connect it to a wider audience, beyond the local community that first played it."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        11,
+        16,
+        20
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 11, 16, 20",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-008",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Popular culture",
+    "prompt": "Which pattern best fits popular culture?",
+    "hint": "Consider the reach of media and commercial production.",
+    "explanation": "Popular culture often reaches large, connected audiences through media and commercial networks. Folk culture is more closely tied to inherited local practices.",
+    "difficulty": 1,
+    "nudge": "Consider the scale and channels of circulation in each pattern.",
+    "choices": [
+      "Songs spread mainly through local oral traditions.",
+      "Clothing follows inherited community practices.",
+      "House styles rely mainly on local traditions.",
+      "Trends spread widely through media and sales."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "folk-pop",
+      "title": "How culture is produced and shared",
+      "rule": "Compare production, audience, transmission, and change over time.",
+      "example": "A community passes local songs down orally. A company markets recordings to a mass audience. These illustrate typical folk and popular patterns.",
+      "mixUp": "The same kind of activity can change its audience and organization over time; a local origin does not keep it permanently folk culture.",
+      "practicePrompt": "A local game gains shared rules, professional teams, and broadcast audiences. Why can it become popular culture?",
+      "practiceAnswer": "Its organization and communication connect it to a wider audience, beyond the local community that first played it."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        11,
+        16,
+        20
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 11, 16, 20",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-009",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Folk and popular cultural production",
+    "prompt": "A community passes down local songs orally. A company markets recordings to a mass audience. Which comparison best fits?",
+    "hint": "Compare how the music is passed on and the audience it is made for.",
+    "explanation": "Oral transmission rooted in community life is a typical folk-culture pattern, while commercial production for a mass audience is typical of popular culture. The distinction concerns production and transmission, rather than the country where a song began.",
+    "difficulty": 2,
+    "nudge": "Describe each example on its own before comparing them.",
+    "choices": [
+      "First: folk culture; second: popular culture",
+      "First: popular culture; second: folk culture",
+      "Both mainly show folk cultural production",
+      "Both mainly show popular cultural production"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "folk-pop",
+      "title": "How culture is produced and shared",
+      "rule": "Compare production, audience, transmission, and change over time.",
+      "example": "A community passes local songs down orally. A company markets recordings to a mass audience. These illustrate typical folk and popular patterns.",
+      "mixUp": "The same kind of activity can change its audience and organization over time; a local origin does not keep it permanently folk culture.",
+      "practicePrompt": "A local game gains shared rules, professional teams, and broadcast audiences. Why can it become popular culture?",
+      "practiceAnswer": "Its organization and communication connect it to a wider audience, beyond the local community that first played it."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        7,
+        27,
+        28,
+        38
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 7, 27, 28, 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_0#slide=id.g1ee2918e5a_0_0"
+  },
+  {
+    "id": "3a-core-010",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Spatial patterns",
+    "prompt": "Which distribution is typical of folk culture compared with popular culture?",
+    "hint": "Distinguish a local cluster from a widespread distribution.",
+    "explanation": "Folk customs often cluster in particular communities. Popular culture is widely dispersed through connected markets and media, although its popularity still varies by region.",
+    "difficulty": 1,
+    "nudge": "Picture how each distribution would appear on a map.",
+    "choices": [
+      "Folk: widely dispersed; popular: local clusters",
+      "Folk: local clusters; popular: widely dispersed",
+      "Folk: large media markets; popular: isolated settlements",
+      "Folk: similar across regions; popular: tied to one region"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "folk-pop",
+      "title": "How culture is produced and shared",
+      "rule": "Compare production, audience, transmission, and change over time.",
+      "example": "A community passes local songs down orally. A company markets recordings to a mass audience. These illustrate typical folk and popular patterns.",
+      "mixUp": "The same kind of activity can change its audience and organization over time; a local origin does not keep it permanently folk culture.",
+      "practicePrompt": "A local game gains shared rules, professional teams, and broadcast audiences. Why can it become popular culture?",
+      "practiceAnswer": "Its organization and communication connect it to a wider audience, beyond the local community that first played it."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        20,
+        49
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 20, 49",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p39#slide=id.p39"
+  },
+  {
+    "id": "3a-core-011",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Relocation diffusion",
+    "prompt": "Families move abroad and bring their traditional celebration with them. Which type of diffusion is this?",
+    "hint": "Did the people carrying the custom move?",
+    "explanation": "The people move, and their custom moves with them. That is relocation diffusion.",
+    "difficulty": 2,
+    "nudge": "Trace the sequence from the first location to the second.",
+    "choices": [
+      "Hierarchical diffusion",
+      "Contagious diffusion",
+      "Relocation diffusion",
+      "Stimulus diffusion"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "relocation",
+      "title": "Follow the people",
+      "rule": "If people move and take a cultural trait with them, identify relocation diffusion.",
+      "example": "Migrants can bring celebrations, house designs, or speech patterns to a new home.",
+      "mixUp": "When existing residents adopt an idea without moving, expansion diffusion may be the better explanation.",
+      "practicePrompt": "A family moves to another region and continues speaking its home language there. What moved with the people?",
+      "practiceAnswer": "The language did. This is relocation diffusion, even if it later spreads to their neighbors through expansion diffusion."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        19
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 19",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-012",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Hierarchical diffusion",
+    "prompt": "A celebrity starts a fashion trend, and followers copy it. Which type of diffusion is this?",
+    "hint": "Does the spread follow someone with influence or status?",
+    "explanation": "The trend spreads from an influential person to followers. That is hierarchical diffusion. Peer-to-peer sharing without that hierarchy is contagious diffusion.",
+    "difficulty": 2,
+    "nudge": "Sketch the order in which the trend reaches its users.",
+    "choices": [
+      "Relocation diffusion",
+      "Stimulus diffusion",
+      "Contagious diffusion",
+      "Hierarchical diffusion"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "hierarchy",
+      "title": "Follow influence and status",
+      "rule": "Hierarchical diffusion follows influential people or important centers.",
+      "example": "A performer introduces a fashion, followers copy it, and wider audiences adopt it.",
+      "mixUp": "Friend-to-friend sharing can be contagious diffusion. One trend can spread through both patterns.",
+      "practicePrompt": "A celebrity introduces a phrase, then friends share it among themselves. Are both patterns possible?",
+      "practiceAnswer": "Yes. The celebrity-to-follower stage is hierarchical; the later peer-to-peer sharing is contagious."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        17,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 17, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-013",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Contagious diffusion",
+    "prompt": "Friends share a video with friends, who share it with more friends. Which type of diffusion is this?",
+    "hint": "Follow the direct contacts from person to person.",
+    "explanation": "Contagious diffusion spreads through direct contact. The clue is repeated friend-to-friend sharing, rather than migration or a status hierarchy.",
+    "difficulty": 2,
+    "nudge": "Follow the sequence of interactions rather than the video’s content.",
+    "choices": [
+      "Contagious diffusion",
+      "Relocation diffusion",
+      "Hierarchical diffusion",
+      "Stimulus diffusion"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "contagious",
+      "title": "Follow direct contacts",
+      "rule": "Repeated contact from person to person is the clue for contagious diffusion.",
+      "example": "A student shares a video with friends, who share it with more friends.",
+      "mixUp": "The trait does not have to be a disease. “Contagious” describes its spread through contacts.",
+      "practicePrompt": "Neighbors adopt an activity after watching one another, without anyone moving. Which diffusion pattern fits?",
+      "practiceAnswer": "Contagious diffusion: the activity spreads through direct contact among neighbors."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        18,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 18, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_16#slide=id.g88141d1d4c_0_16"
+  },
+  {
+    "id": "3a-core-014",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Stimulus diffusion",
+    "prompt": "A community adopts an idea but changes its form to fit local customs. Which type of diffusion is this?",
+    "hint": "The idea spreads, but it is adapted rather than copied exactly.",
+    "explanation": "Stimulus diffusion spreads an underlying idea in a changed form. The change to fit local needs is the key clue.",
+    "difficulty": 2,
+    "nudge": "Track the idea from its earlier use to its later use.",
+    "choices": [
+      "Relocation diffusion",
+      "Stimulus diffusion",
+      "Hierarchical diffusion",
+      "Contagious diffusion"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "stimulus",
+      "title": "The idea travels; the form changes",
+      "rule": "Ask whether a new place copies the exact form or adapts the underlying idea.",
+      "example": "A global restaurant can adapt its menu to local preferences. That is glocalization; adapting an idea as it spreads also illustrates stimulus diffusion.",
+      "mixUp": "Glocalization names the global–local adaptation. Stimulus describes the diffusion mechanism.",
+      "practicePrompt": "A community adopts a game’s basic idea but changes the rules for local customs. What feature suggests stimulus diffusion?",
+      "practiceAnswer": "The underlying idea spreads while its specific form changes."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        57
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 57",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-016",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Recognizing diffusion evidence",
+    "prompt": "Which types of diffusion match cases A and B?",
+    "hint": "Ask whether people move or a trait passes through contacts.",
+    "explanation": "In A, migrants carry a practice to a new place: relocation diffusion. In B, a practice spreads from person to person: contagious diffusion, a form of expansion diffusion. In expansion diffusion, a trait gains users while remaining in its original area.",
+    "visual": {
+      "type": "table",
+      "caption": "Two ways a custom spreads",
+      "headers": [
+        "Case",
+        "Evidence"
+      ],
+      "rows": [
+        [
+          "A",
+          "Families move and practice their custom in a new home."
+        ],
+        [
+          "B",
+          "Neighbors adopt a practice after sharing it with one another."
+        ]
+      ]
+    },
+    "difficulty": 2,
+    "nudge": "Work out each case independently before matching a paired answer.",
+    "choices": [
+      "A: contagious; B: relocation",
+      "A: hierarchical; B: stimulus",
+      "A: relocation; B: contagious",
+      "A: stimulus; B: hierarchical"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "relocation",
+      "title": "Follow the people",
+      "rule": "If people move and take a cultural trait with them, identify relocation diffusion.",
+      "example": "Migrants can bring celebrations, house designs, or speech patterns to a new home.",
+      "mixUp": "When existing residents adopt an idea without moving, expansion diffusion may be the better explanation.",
+      "practicePrompt": "A family moves to another region and continues speaking its home language there. What moved with the people?",
+      "practiceAnswer": "The language did. This is relocation diffusion, even if it later spreads to their neighbors through expansion diffusion."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        19,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 19, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-017",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Assimilation",
+    "prompt": "Over time, a minority group loses many of its distinct customs and increasingly resembles the surrounding culture. Which process is shown?",
+    "hint": "Focus on the loss of distinct cultural features.",
+    "explanation": "Assimilation means becoming more like the surrounding culture, often with a loss of distinct traits. Acculturation involves cultural change while groups retain distinct cultural features.",
+    "difficulty": 2,
+    "nudge": "Compare the group at the beginning and end of the change.",
+    "choices": [
+      "Acculturation",
+      "Neolocalism",
+      "Glocalization",
+      "Assimilation"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "cultural-contact",
+      "title": "Change can happen in different ways",
+      "rule": "Look for what changes and what stays distinctive.",
+      "example": "Adopting some new practices while keeping traditions suggests acculturation. Becoming increasingly like the surrounding culture suggests assimilation.",
+      "mixUp": "A community can adopt a new technology while keeping its traditions. Adaptation emphasizes adjustment to a new cultural setting.",
+      "practicePrompt": "A community learns a new language for work but keeps its home language and celebrations. What evidence supports acculturation?",
+      "practiceAnswer": "There is both change through contact and continued cultural distinctiveness."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        24,
+        38
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 24, 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g4269ea0d7d_0_0#slide=id.g4269ea0d7d_0_0"
+  },
+  {
+    "id": "3a-core-018",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Acculturation",
+    "prompt": "A community adopts some customs from another culture while keeping distinct traditions of its own. Which process best fits?",
+    "hint": "Look for cultural change alongside continued distinct identity.",
+    "explanation": "Acculturation occurs through cultural contact: people adopt some new practices but retain distinct features. Complete replacement of the earlier culture is not required.",
+    "difficulty": 2,
+    "nudge": "Consider the community’s earlier practices alongside its newer ones.",
+    "choices": [
+      "Acculturation",
+      "Assimilation",
+      "Placelessness",
+      "Neolocalism"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "cultural-contact",
+      "title": "Change can happen in different ways",
+      "rule": "Look for what changes and what stays distinctive.",
+      "example": "Adopting some new practices while keeping traditions suggests acculturation. Becoming increasingly like the surrounding culture suggests assimilation.",
+      "mixUp": "A community can adopt a new technology while keeping its traditions. Adaptation emphasizes adjustment to a new cultural setting.",
+      "practicePrompt": "A community learns a new language for work but keeps its home language and celebrations. What evidence supports acculturation?",
+      "practiceAnswer": "There is both change through contact and continued cultural distinctiveness."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        24,
+        38
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 24, 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g4269ea0d7d_0_0#slide=id.g4269ea0d7d_0_0"
+  },
+  {
+    "id": "3a-core-019",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Adaptation",
+    "prompt": "What does cultural adaptation involve?",
+    "hint": "Think about how someone learns to function in a new setting.",
+    "explanation": "Cultural adaptation involves adjusting practices to a new cultural environment. Relocation describes moving with a trait, while adaptation describes adjustment to the setting.",
+    "difficulty": 1,
+    "nudge": "Identify the process described by each definition before choosing.",
+    "choices": [
+      "Carrying a custom to a new location",
+      "Adjusting practices to a new cultural setting",
+      "Passing a practice to the next generation",
+      "Identifying the birthplace of a cultural trait"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "cultural-contact",
+      "title": "Change can happen in different ways",
+      "rule": "Look for what changes and what stays distinctive.",
+      "example": "Adopting some new practices while keeping traditions suggests acculturation. Becoming increasingly like the surrounding culture suggests assimilation.",
+      "mixUp": "A community can adopt a new technology while keeping its traditions. Adaptation emphasizes adjustment to a new cultural setting.",
+      "practicePrompt": "A community learns a new language for work but keeps its home language and celebrations. What evidence supports acculturation?",
+      "practiceAnswer": "There is both change through contact and continued cultural distinctiveness."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        24,
+        25
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 24, 25",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g4269ea0d7d_0_0#slide=id.g4269ea0d7d_0_0"
+  },
+  {
+    "id": "3a-core-022",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "From local activity to mass culture",
+    "prompt": "A local game gains shared rules, paid teams, and a broadcast audience. What change does this illustrate?",
+    "hint": "Consider how organization and communication change the activity’s reach.",
+    "explanation": "Shared rules and organized teams help an activity reach beyond its local community, while broadcasting connects it to a mass audience. Popular culture is identified by this wider organization and reach, rather than simply by the activity’s local origins.",
+    "difficulty": 2,
+    "nudge": "Compare the activity before and after the changes described.",
+    "choices": [
+      "A popular activity becomes an isolated folk custom.",
+      "A commercial activity becomes a personal habit.",
+      "A folk activity becomes part of popular culture.",
+      "A widely shared activity becomes only a local tradition."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "folk-pop",
+      "title": "How culture is produced and shared",
+      "rule": "Compare production, audience, transmission, and change over time.",
+      "example": "A community passes local songs down orally. A company markets recordings to a mass audience. These illustrate typical folk and popular patterns.",
+      "mixUp": "The same kind of activity can change its audience and organization over time; a local origin does not keep it permanently folk culture.",
+      "practicePrompt": "A local game gains shared rules, professional teams, and broadcast audiences. Why can it become popular culture?",
+      "practiceAnswer": "Its organization and communication connect it to a wider audience, beyond the local community that first played it."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        7,
+        32,
+        38
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 7, 32, 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_0#slide=id.g1ee2918e5a_0_0"
+  },
+  {
+    "id": "3a-core-023",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Regionalism",
+    "prompt": "A sport has spread worldwide but is much more popular in some regions. What does this show?",
+    "hint": "Widespread availability and equal popularity are different things.",
+    "explanation": "A popular sport can be available across the world while attracting different levels of support in different places. Wide diffusion does not erase regional preferences.",
+    "difficulty": 3,
+    "nudge": "Keep the two observations in the stem separate before drawing a conclusion.",
+    "choices": [
+      "Worldwide diffusion produces uniform preferences.",
+      "A regional preference makes a sport folk culture.",
+      "Uneven support means diffusion has not occurred.",
+      "Popular culture can retain regional preferences."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "folk-pop",
+      "title": "How culture is produced and shared",
+      "rule": "Compare production, audience, transmission, and change over time.",
+      "example": "A community passes local songs down orally. A company markets recordings to a mass audience. These illustrate typical folk and popular patterns.",
+      "mixUp": "The same kind of activity can change its audience and organization over time; a local origin does not keep it permanently folk culture.",
+      "practicePrompt": "A local game gains shared rules, professional teams, and broadcast audiences. Why can it become popular culture?",
+      "practiceAnswer": "Its organization and communication connect it to a wider audience, beyond the local community that first played it."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        31,
+        35,
+        38
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 31, 35, 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_41#slide=id.g88141d1d4c_0_41"
+  },
+  {
+    "id": "3a-core-025",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Material culture",
+    "prompt": "Which set contains examples of material culture?",
+    "hint": "Material culture refers to physical things people make or use.",
+    "explanation": "Material culture includes physical objects such as food, clothing, and houses. Beliefs and values are nonmaterial aspects of culture, including mentifacts.",
+    "difficulty": 1,
+    "nudge": "Define the category for yourself before looking at the lists.",
+    "choices": [
+      "Food, clothing, and houses",
+      "Values, beliefs, and ideas",
+      "Stories, customs, and expectations",
+      "Knowledge, attitudes, and traditions"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "material-culture",
+      "title": "Things people use and why",
+      "rule": "Connect a physical object or design to the reasons people choose it.",
+      "example": "Clothing can respond to climate or express occupation and income. Housing can reflect resources, beliefs, or widely shared fashions.",
+      "mixUp": "One explanation is not enough for every case. Use the cause given in the question.",
+      "practicePrompt": "Two houses use the same local stone but have different sacred layouts. Can both environment and culture matter?",
+      "practiceAnswer": "Yes. Available stone affects materials, while beliefs affect layout."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        10,
+        39
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 10, 39",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g140e48798a_0_5#slide=id.g140e48798a_0_5"
+  },
+  {
+    "id": "3a-core-026",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Folk clothing",
+    "prompt": "Traditional clothing uses local fibers and suits the local climate. Which influence is most evident?",
+    "hint": "The clues are local materials and climate.",
+    "explanation": "Climate and available materials connect clothing to the physical environment. Culture also influences dress, but the evidence here points most directly to environmental conditions.",
+    "difficulty": 2,
+    "nudge": "Match the evidence in the sentence to the kind of influence being asked about.",
+    "choices": [
+      "Occupation and household income",
+      "The physical environment",
+      "Commercial fashion networks",
+      "Religious rules about dress"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "material-culture",
+      "title": "Things people use and why",
+      "rule": "Connect a physical object or design to the reasons people choose it.",
+      "example": "Clothing can respond to climate or express occupation and income. Housing can reflect resources, beliefs, or widely shared fashions.",
+      "mixUp": "One explanation is not enough for every case. Use the cause given in the question.",
+      "practicePrompt": "Two houses use the same local stone but have different sacred layouts. Can both environment and culture matter?",
+      "practiceAnswer": "Yes. Available stone affects materials, while beliefs affect layout."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        40,
+        44
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 40, 44",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p50#slide=id.p50"
+  },
+  {
+    "id": "3a-core-027",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Popular clothing",
+    "prompt": "A work uniform reflects a person’s job, while a costly designer brand reflects spending power. Which influences are shown?",
+    "hint": "Connect the work uniform to a job and the expensive brand to spending power.",
+    "explanation": "Occupation can shape what people wear at work, and income affects which products they can afford. These help explain variation in popular clothing beyond local climate.",
+    "difficulty": 2,
+    "nudge": "Account for both examples instead of drawing a conclusion from just one.",
+    "choices": [
+      "Climate and local materials",
+      "Religion and inherited customs",
+      "Occupation and income",
+      "Isolation and oral tradition"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "material-culture",
+      "title": "Things people use and why",
+      "rule": "Connect a physical object or design to the reasons people choose it.",
+      "example": "Clothing can respond to climate or express occupation and income. Housing can reflect resources, beliefs, or widely shared fashions.",
+      "mixUp": "One explanation is not enough for every case. Use the cause given in the question.",
+      "practicePrompt": "Two houses use the same local stone but have different sacred layouts. Can both environment and culture matter?",
+      "practiceAnswer": "Yes. Available stone affects materials, while beliefs affect layout."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        40,
+        43
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 40, 43",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p50#slide=id.p50"
+  },
+  {
+    "id": "3a-core-028",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Terroir",
+    "prompt": "What does terroir connect?",
+    "hint": "Think about how the place of production affects a food.",
+    "explanation": "Terroir connects food with the environment where it is produced. A taboo restricts what people eat; glocalization changes a global product for a local market.",
+    "difficulty": 1,
+    "nudge": "Recall the relationship the term names, not just its association with food.",
+    "choices": [
+      "Global products and local menu changes",
+      "Food restrictions and religious beliefs",
+      "Local identity and renewed regional shopping",
+      "Food characteristics and local growing conditions"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "food-place",
+      "title": "Growing conditions or cultural rules?",
+      "rule": "Separate the environment producing a food from a cultural rule about eating it.",
+      "example": "Local growing conditions connect to terroir. A religious restriction on a food is a taboo.",
+      "mixUp": "A food being unavailable or expensive does not by itself make it a taboo.",
+      "practicePrompt": "A community can grow a certain food but avoids it for religious reasons. Which concept explains the avoidance?",
+      "practiceAnswer": "A food taboo. The reason is a cultural restriction, not a growing condition."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        49,
+        50,
+        56
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 49, 50, 56",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_6#slide=id.g1ee2918e5a_0_6"
+  },
+  {
+    "id": "3a-core-029",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Food taboo",
+    "prompt": "Which situation is a food taboo?",
+    "hint": "Look for a cultural restriction, rather than a supply or price problem.",
+    "explanation": "A food taboo is a restriction rooted in social, cultural, or religious beliefs. Environmental limits can affect food choices too, but scarcity alone is not a taboo.",
+    "difficulty": 2,
+    "nudge": "Distinguish the reason for the food practice from the practice itself.",
+    "choices": [
+      "A religious custom forbids a certain food.",
+      "A dry climate limits a crop’s harvest.",
+      "High shipping costs raise a food’s price.",
+      "A restaurant adjusts a dish to local tastes."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "food-place",
+      "title": "Growing conditions or cultural rules?",
+      "rule": "Separate the environment producing a food from a cultural rule about eating it.",
+      "example": "Local growing conditions connect to terroir. A religious restriction on a food is a taboo.",
+      "mixUp": "A food being unavailable or expensive does not by itself make it a taboo.",
+      "practicePrompt": "A community can grow a certain food but avoids it for religious reasons. Which concept explains the avoidance?",
+      "practiceAnswer": "A food taboo. The reason is a cultural restriction, not a growing condition."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        54,
+        56
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 54, 56",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p55#slide=id.p55"
+  },
+  {
+    "id": "3a-core-030",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Glocalization",
+    "prompt": "A global restaurant changes its menu for local tastes. What is this called?",
+    "hint": "The product stays global, but its local form changes.",
+    "explanation": "Glocalization adapts a global product to local culture. Neolocalism instead emphasizes renewed interest in local identity and local producers.",
+    "difficulty": 2,
+    "nudge": "Describe the relationship between the organization and its setting in your own words.",
+    "choices": [
+      "Neolocalism",
+      "Glocalization",
+      "Placelessness",
+      "Assimilation"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "stimulus",
+      "title": "The idea travels; the form changes",
+      "rule": "Ask whether a new place copies the exact form or adapts the underlying idea.",
+      "example": "A global restaurant can adapt its menu to local preferences. That is glocalization; adapting an idea as it spreads also illustrates stimulus diffusion.",
+      "mixUp": "Glocalization names the global–local adaptation. Stimulus describes the diffusion mechanism.",
+      "practicePrompt": "A community adopts a game’s basic idea but changes the rules for local customs. What feature suggests stimulus diffusion?",
+      "practiceAnswer": "The underlying idea spreads while its specific form changes."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        49,
+        57,
+        58
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 49, 57, 58",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_6#slide=id.g1ee2918e5a_0_6"
+  },
+  {
+    "id": "3a-core-031",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Neolocalism",
+    "prompt": "Residents support local food producers to strengthen their region’s identity. Which concept fits?",
+    "hint": "Look for renewed attachment to local products and identity.",
+    "explanation": "Neolocalism is renewed interest in local identity and local products. Glocalization instead describes a global product adapted to a local market.",
+    "difficulty": 2,
+    "nudge": "Examine the purpose of the residents’ actions before labeling the pattern.",
+    "choices": [
+      "Glocalization",
+      "Placelessness",
+      "Neolocalism",
+      "Assimilation"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "local-global",
+      "title": "Three ways to read local identity",
+      "rule": "Look for renewed local interest, a global product adapted locally, or growing uniformity.",
+      "example": "Local producers can express neolocalism. A global menu adapted locally shows glocalization. Identical commercial areas can create placelessness.",
+      "mixUp": "These can occur in the same town. Identify the particular change the question describes.",
+      "practicePrompt": "A town promotes regional food makers to strengthen its identity. Which of the three ideas is most direct?",
+      "practiceAnswer": "Neolocalism: renewed attachment to local products and identity."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        45,
+        57
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 45, 57",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g173a2cc9e2b_0_7#slide=id.g173a2cc9e2b_0_7"
+  },
+  {
+    "id": "3a-core-032",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Placelessness",
+    "prompt": "Distant towns have the same chain stores and building designs. Which concept best describes their growing similarity?",
+    "hint": "What is happening to the towns’ distinctive local appearance?",
+    "explanation": "Placelessness occurs when standardized landscapes weaken a place’s distinctive identity. The repeated appearance of chain businesses can produce this effect.",
+    "difficulty": 2,
+    "nudge": "Compare the places as a set rather than analyzing only one town.",
+    "choices": [
+      "Neolocalism",
+      "Terroir",
+      "Acculturation",
+      "Placelessness"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "local-global",
+      "title": "Three ways to read local identity",
+      "rule": "Look for renewed local interest, a global product adapted locally, or growing uniformity.",
+      "example": "Local producers can express neolocalism. A global menu adapted locally shows glocalization. Identical commercial areas can create placelessness.",
+      "mixUp": "These can occur in the same town. Identify the particular change the question describes.",
+      "practicePrompt": "A town promotes regional food makers to strengthen its identity. Which of the three ideas is most direct?",
+      "practiceAnswer": "Neolocalism: renewed attachment to local products and identity."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        49,
+        57,
+        121
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 49, 57, 121",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_6#slide=id.g1ee2918e5a_0_6"
+  },
+  {
+    "id": "3a-core-033",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Folk housing influences",
+    "prompt": "What do the two house features in this table show?",
+    "hint": "Match each feature to the influence described in its row.",
+    "explanation": "The physical environment can influence materials and construction. Cultural beliefs can influence orientation and the use of space. A house may reflect both physical and cultural conditions.",
+    "visual": {
+      "type": "table",
+      "caption": "Evidence from two house designs",
+      "headers": [
+        "Feature",
+        "Reason for the feature"
+      ],
+      "rows": [
+        [
+          "Locally available building material",
+          "Available resources"
+        ],
+        [
+          "A doorway facing a sacred direction",
+          "Religious custom"
+        ]
+      ]
+    },
+    "difficulty": 3,
+    "nudge": "Explain each row first, then look for a conclusion that covers the whole table.",
+    "choices": [
+      "Housing reflects environment and cultural beliefs.",
+      "Housing in both cases mainly reflects climate.",
+      "Housing in both cases mainly reflects income.",
+      "Housing mainly reflects shared commercial fashions."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "material-culture",
+      "title": "Things people use and why",
+      "rule": "Connect a physical object or design to the reasons people choose it.",
+      "example": "Clothing can respond to climate or express occupation and income. Housing can reflect resources, beliefs, or widely shared fashions.",
+      "mixUp": "One explanation is not enough for every case. Use the cause given in the question.",
+      "practicePrompt": "Two houses use the same local stone but have different sacred layouts. Can both environment and culture matter?",
+      "practiceAnswer": "Yes. Available stone affects materials, while beliefs affect layout."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        60,
+        62
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 60, 62",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p63#slide=id.p63"
+  },
+  {
+    "id": "3a-core-036",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Popular housing and time",
+    "prompt": "Why can popular house styles look similar across regions but change between decades?",
+    "hint": "Separate a style’s distribution across places from its change over time.",
+    "explanation": "Commercial building practices and shared tastes can spread a style widely. As fashions change, newer houses may differ from those built in an earlier decade.",
+    "difficulty": 3,
+    "nudge": "Treat the geographic comparison and the time comparison as two separate clues.",
+    "choices": [
+      "Builders follow inherited local styles passed down over time.",
+      "Builders follow shared fashions that change over time.",
+      "Local materials independently produce the same changing styles.",
+      "Regional isolation keeps builders from following wider styles."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "material-culture",
+      "title": "Things people use and why",
+      "rule": "Connect a physical object or design to the reasons people choose it.",
+      "example": "Clothing can respond to climate or express occupation and income. Housing can reflect resources, beliefs, or widely shared fashions.",
+      "mixUp": "One explanation is not enough for every case. Use the cause given in the question.",
+      "practicePrompt": "Two houses use the same local stone but have different sacred layouts. Can both environment and culture matter?",
+      "practiceAnswer": "Yes. Available stone affects materials, while beliefs affect layout."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        66,
+        67,
+        70
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 66, 67, 70",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p75#slide=id.p75"
+  },
+  {
+    "id": "3a-core-037",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Expansion diffusion patterns",
+    "prompt": "Which types of diffusion match social-media patterns A and B?",
+    "hint": "Compare an influential performer’s followers with friend-to-friend sharing.",
+    "explanation": "A trend moving from an influential person to followers shows hierarchical diffusion. Repeated sharing among peers shows contagious diffusion. Both are forms of expansion diffusion.",
+    "visual": {
+      "type": "table",
+      "caption": "How a media trend reaches new users",
+      "headers": [
+        "Pattern",
+        "Route"
+      ],
+      "rows": [
+        [
+          "A",
+          "Influential performer → followers"
+        ],
+        [
+          "B",
+          "Friend → friend → friend"
+        ]
+      ]
+    },
+    "difficulty": 2,
+    "nudge": "Classify each route on its own before pairing the labels.",
+    "choices": [
+      "A: contagious; B: hierarchical",
+      "A: relocation; B: stimulus",
+      "A: hierarchical; B: contagious",
+      "A: stimulus; B: relocation"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "hierarchy",
+      "title": "Follow influence and status",
+      "rule": "Hierarchical diffusion follows influential people or important centers.",
+      "example": "A performer introduces a fashion, followers copy it, and wider audiences adopt it.",
+      "mixUp": "Friend-to-friend sharing can be contagious diffusion. One trend can spread through both patterns.",
+      "practicePrompt": "A celebrity introduces a phrase, then friends share it among themselves. Are both patterns possible?",
+      "practiceAnswer": "Yes. The celebrity-to-follower stage is hierarchical; the later peer-to-peer sharing is contagious."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        18,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 18, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-039",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Access to popular culture",
+    "prompt": "Which pair can limit access to popular culture?",
+    "hint": "People need access to both the message and, often, the product.",
+    "explanation": "Limited income can prevent purchases, and limited media access can reduce exposure to trends. Widespread diffusion does not mean everyone has equal access.",
+    "difficulty": 1,
+    "nudge": "Imagine what each pair would mean for someone trying to participate.",
+    "choices": [
+      "High income and strong outside connections",
+      "Reliable internet and affordable products",
+      "Frequent communication and ample leisure time",
+      "Low income and limited media access"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "media-access",
+      "title": "Identify the barrier",
+      "rule": "Ask what stops people from receiving a message or using a product.",
+      "example": "Cost is economic. Missing network equipment is technological. Government blocking is political.",
+      "mixUp": "A trait can be widespread without being equally accessible. Media also carry the viewpoints of their producers.",
+      "practicePrompt": "One town lacks network towers; another has affordable service but blocked websites. Do they face the same barrier?",
+      "practiceAnswer": "No. The first has an infrastructure barrier; the second faces political restrictions."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        20,
+        78
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 20, 78",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p39#slide=id.p39"
+  },
+  {
+    "id": "3a-core-040",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Different barriers to access",
+    "prompt": "One town cannot afford internet service. Another has websites blocked by its government. What limits access in each?",
+    "hint": "Distinguish price, network availability, and government restrictions.",
+    "explanation": "Affordability is an economic barrier. Government blocking is censorship, a political barrier. Both limit access, but they call for different explanations.",
+    "difficulty": 2,
+    "nudge": "Identify the reason for each town’s situation independently.",
+    "choices": [
+      "Cost in the first; censorship in the second",
+      "Censorship in the first; cost in the second",
+      "Infrastructure in the first; cost in the second",
+      "Cost in the first; infrastructure in the second"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "media-access",
+      "title": "Identify the barrier",
+      "rule": "Ask what stops people from receiving a message or using a product.",
+      "example": "Cost is economic. Missing network equipment is technological. Government blocking is political.",
+      "mixUp": "A trait can be widespread without being equally accessible. Media also carry the viewpoints of their producers.",
+      "practicePrompt": "One town lacks network towers; another has affordable service but blocked websites. Do they face the same barrier?",
+      "practiceAnswer": "No. The first has an infrastructure barrier; the second faces political restrictions."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        78,
+        86,
+        102
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 78, 86, 102",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-041",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Media reach and adoption",
+    "prompt": "Two towns can receive the same TV signal, but many households in one cannot afford receivers. What best explains unequal viewing?",
+    "hint": "A message reaching a place does not guarantee that households can use the technology.",
+    "explanation": "Media diffusion depends on access as well as signal coverage: households must be able to obtain the needed equipment. Missing coverage is a different barrier, and the question states that both towns receive the signal.",
+    "difficulty": 2,
+    "nudge": "Check which part of the access process the evidence describes.",
+    "choices": [
+      "Different program tastes explain the gap.",
+      "Equipment costs limit actual use.",
+      "Missing broadcast coverage limits use.",
+      "Different home languages explain the gap."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "media-diffusion",
+      "title": "Distinguish reach, access, and speed",
+      "rule": "Ask whether the question concerns where a message reaches, who can use the technology, or how quickly interaction happens.",
+      "example": "A signal can reach two towns while device costs limit use in one. Online communication can also carry a trend between distant places in minutes.",
+      "mixUp": "Wide coverage does not ensure equal use, and faster communication does not remove physical distance.",
+      "practicePrompt": "Two towns receive a signal, but households in one cannot afford receivers. Is the main barrier coverage or affordability?",
+      "practiceAnswer": "Affordability is the stated barrier. Signal coverage is already available, but households still need equipment to participate."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        74,
+        78,
+        80,
+        82
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 74, 78, 80, 82",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_18#slide=id.g1ee2918e5a_0_18"
+  },
+  {
+    "id": "3a-core-042",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Time-space compression",
+    "prompt": "Online communication lets a new trend reach distant communities within minutes. Which concept describes this change in interaction?",
+    "hint": "The physical distance remains, but the time needed to connect is much shorter.",
+    "explanation": "Time-space compression means faster communication or travel reduces the time needed to connect distant places. Relocation diffusion involves people moving with a trait; rapid online communication does not require that movement.",
+    "difficulty": 2,
+    "nudge": "Identify the spatial relationship the example asks you to interpret.",
+    "choices": [
+      "Relocation diffusion",
+      "Geographic isolation",
+      "Time-space compression",
+      "Cultural divergence"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "media-diffusion",
+      "title": "Distinguish reach, access, and speed",
+      "rule": "Ask whether the question concerns where a message reaches, who can use the technology, or how quickly interaction happens.",
+      "example": "A signal can reach two towns while device costs limit use in one. Online communication can also carry a trend between distant places in minutes.",
+      "mixUp": "Wide coverage does not ensure equal use, and faster communication does not remove physical distance.",
+      "practicePrompt": "Two towns receive a signal, but households in one cannot afford receivers. Is the main barrier coverage or affordability?",
+      "practiceAnswer": "Affordability is the stated barrier. Signal coverage is already available, but households still need equipment to participate."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        84,
+        87,
+        94,
+        96,
+        138
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 84, 87, 94, 96, 138",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p88#slide=id.p88"
+  },
+  {
+    "id": "3a-core-044",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Cell phones and infrastructure",
+    "prompt": "A region has few wired phone lines but growing cell service. Which infrastructure barrier can cell phones help overcome?",
+    "hint": "Focus on the difference between a wired connection and tower-based service.",
+    "explanation": "Cell service can reach users through towers without installing a wired line to each home. It still requires a network, power, and affordable devices and service.",
+    "difficulty": 2,
+    "nudge": "Focus on which part of the communication system the question is asking about.",
+    "choices": [
+      "Users must be able to afford service.",
+      "Devices need a source of electricity.",
+      "Governments may restrict communication.",
+      "A phone line must reach each home."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "media-access",
+      "title": "Identify the barrier",
+      "rule": "Ask what stops people from receiving a message or using a product.",
+      "example": "Cost is economic. Missing network equipment is technological. Government blocking is political.",
+      "mixUp": "A trait can be widespread without being equally accessible. Media also carry the viewpoints of their producers.",
+      "practicePrompt": "One town lacks network towers; another has affordable service but blocked websites. Do they face the same barrier?",
+      "practiceAnswer": "No. The first has an infrastructure barrier; the second faces political restrictions."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        86
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 86",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g173a2cc9e2b_1_0#slide=id.g173a2cc9e2b_1_0"
+  },
+  {
+    "id": "3a-core-045",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Censorship",
+    "prompt": "A government blocks websites that criticize it. Which barrier to diffusion is this?",
+    "hint": "Who is placing the restriction on access?",
+    "explanation": "Censorship can limit the electronic information and cultural messages people encounter. This is a political restriction, distinct from affordability or infrastructure problems.",
+    "difficulty": 2,
+    "nudge": "Identify what is creating the barrier in this situation.",
+    "choices": [
+      "Political control of information",
+      "The cost of electronic devices",
+      "A shortage of network equipment",
+      "Geographic isolation of speakers"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "media-access",
+      "title": "Identify the barrier",
+      "rule": "Ask what stops people from receiving a message or using a product.",
+      "example": "Cost is economic. Missing network equipment is technological. Government blocking is political.",
+      "mixUp": "A trait can be widespread without being equally accessible. Media also carry the viewpoints of their producers.",
+      "practicePrompt": "One town lacks network towers; another has affordable service but blocked websites. Do they face the same barrier?",
+      "practiceAnswer": "No. The first has an infrastructure barrier; the second faces political restrictions."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        92,
+        102,
+        104
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 92, 102, 104",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g3a962a74d6_0_4#slide=id.g3a962a74d6_0_4"
+  },
+  {
+    "id": "3a-core-046",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Media influence",
+    "prompt": "Why might a country worry about relying on a few foreign companies for most of its entertainment?",
+    "hint": "Consider who selects the messages and cultural images audiences see.",
+    "explanation": "A small number of powerful media producers can give their values and viewpoints a large audience. This can influence local culture and whose perspectives are represented.",
+    "difficulty": 3,
+    "nudge": "Link the source of the entertainment with the concern you are being asked to explain.",
+    "choices": [
+      "Local viewpoints may gain greater media control.",
+      "Outside viewpoints may gain greater influence.",
+      "All groups may receive more equal representation.",
+      "Imported programs may favor local traditions."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "media-access",
+      "title": "Identify the barrier",
+      "rule": "Ask what stops people from receiving a message or using a product.",
+      "example": "Cost is economic. Missing network equipment is technological. Government blocking is political.",
+      "mixUp": "A trait can be widespread without being equally accessible. Media also carry the viewpoints of their producers.",
+      "practicePrompt": "One town lacks network towers; another has affordable service but blocked websites. Do they face the same barrier?",
+      "practiceAnswer": "No. The first has an infrastructure barrier; the second faces political restrictions."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        97,
+        100
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 97, 100",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p94#slide=id.p94"
+  },
+  {
+    "id": "3a-core-047",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Spatial dimensions of cyberattacks",
+    "prompt": "What makes the geography of a cyberattack different from a purely local event?",
+    "hint": "Trace the connection between the attack’s origin and its targets.",
+    "explanation": "Cyberattacks can connect an origin, networks, and targets in different places. Their effects may cross borders, so physical distance alone does not explain their reach.",
+    "difficulty": 3,
+    "nudge": "Consider how you would map the event from its beginning to its effects.",
+    "choices": [
+      "The damage is limited to the attacker’s nearby community.",
+      "A national border determines the full reach of the damage.",
+      "An attacker can affect targets across distant networks.",
+      "The target must share the attacker’s physical location."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "online-information",
+      "title": "Follow connections and evidence",
+      "rule": "Digital information moves through networks linking people and places. Check its source and evidence.",
+      "example": "A false claim can spread widely, especially when a network repeats views people already agree with.",
+      "mixUp": "Frequent sharing is evidence of diffusion, not proof that a claim is accurate.",
+      "practicePrompt": "A post is popular inside a group that mostly agrees with itself. What should you check before trusting it?",
+      "practiceAnswer": "Check the original source and reliable evidence outside the repeated claim. Popularity alone does not verify it."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        105,
+        106,
+        107,
+        110
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 105, 106, 107, 110",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_133#slide=id.g88141d1d4c_0_133"
+  },
+  {
+    "id": "3a-core-048",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Misinformation",
+    "prompt": "A widely shared post makes a surprising claim. What is the best way to check it?",
+    "hint": "Popularity and agreement are different from evidence.",
+    "explanation": "False reports can diffuse quickly through media networks. Checking sources and evidence helps evaluate accuracy instead of relying on popularity or agreement.",
+    "difficulty": 2,
+    "nudge": "Judge each method by how it could support a conclusion about the claim.",
+    "choices": [
+      "Use its number of shares as proof of accuracy.",
+      "Trust it if it agrees with your existing opinion.",
+      "Assume a familiar headline means the facts are correct.",
+      "Check its source and compare reliable evidence."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "online-information",
+      "title": "Follow connections and evidence",
+      "rule": "Digital information moves through networks linking people and places. Check its source and evidence.",
+      "example": "A false claim can spread widely, especially when a network repeats views people already agree with.",
+      "mixUp": "Frequent sharing is evidence of diffusion, not proof that a claim is accurate.",
+      "practicePrompt": "A post is popular inside a group that mostly agrees with itself. What should you check before trusting it?",
+      "practiceAnswer": "Check the original source and reliable evidence outside the repeated claim. Popularity alone does not verify it."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        108,
+        110
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 108, 110",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_166#slide=id.g88141d1d4c_0_166"
+  },
+  {
+    "id": "3a-core-049",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Echo chamber",
+    "prompt": "What is an echo chamber in media use?",
+    "hint": "The clue is reinforcement of an existing viewpoint.",
+    "explanation": "An echo chamber repeatedly reinforces a person’s existing views while limiting exposure to other perspectives. It can make weak or false claims seem widely accepted.",
+    "difficulty": 1,
+    "nudge": "Recall the pattern of exposure described by the term before choosing.",
+    "choices": [
+      "Repeated exposure mainly to views you already agree with",
+      "Regular comparison of evidence from competing viewpoints",
+      "A lack of access to reliable communication infrastructure",
+      "Government restrictions on which websites may be opened"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "online-information",
+      "title": "Follow connections and evidence",
+      "rule": "Digital information moves through networks linking people and places. Check its source and evidence.",
+      "example": "A false claim can spread widely, especially when a network repeats views people already agree with.",
+      "mixUp": "Frequent sharing is evidence of diffusion, not proof that a claim is accurate.",
+      "practicePrompt": "A post is popular inside a group that mostly agrees with itself. What should you check before trusting it?",
+      "practiceAnswer": "Check the original source and reliable evidence outside the repeated claim. Popularity alone does not verify it."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        108
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 108",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_166#slide=id.g88141d1d4c_0_166"
+  },
+  {
+    "id": "3a-core-050",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Rural and urban divergence",
+    "prompt": "Which approach best helps explain different media habits in rural and urban communities?",
+    "hint": "Use evidence about conditions and preferences rather than labels alone.",
+    "explanation": "Media habits can vary with technology access, resources, and interests. Rural and urban patterns are broad trends; individuals within either group can differ.",
+    "difficulty": 3,
+    "nudge": "Ask what kind of reasoning could explain a pattern across communities.",
+    "choices": [
+      "Apply one national viewing average to both communities.",
+      "Compare access, income, and audience preferences.",
+      "Use the rural or urban label to predict each person’s taste.",
+      "Treat widespread media as evidence of uniform preferences."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "media-access",
+      "title": "Identify the barrier",
+      "rule": "Ask what stops people from receiving a message or using a product.",
+      "example": "Cost is economic. Missing network equipment is technological. Government blocking is political.",
+      "mixUp": "A trait can be widespread without being equally accessible. Media also carry the viewpoints of their producers.",
+      "practicePrompt": "One town lacks network towers; another has affordable service but blocked websites. Do they face the same barrier?",
+      "practiceAnswer": "No. The first has an infrastructure barrier; the second faces political restrictions."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        98,
+        101,
+        113
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 98, 101, 113",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g3a962a74d6_0_120#slide=id.g3a962a74d6_0_120"
+  },
+  {
+    "id": "3a-core-051",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Cultural convergence",
+    "prompt": "Distant places increasingly adopt similar customs and commercial styles. Which process is shown?",
+    "hint": "Focus on places becoming more alike.",
+    "explanation": "Cultural convergence means cultures or places become more similar. Widely shared media, products, and commercial designs can contribute to this pattern.",
+    "difficulty": 2,
+    "nudge": "Describe the change between the places before selecting a term.",
+    "choices": [
+      "Cultural divergence",
+      "Neolocalism",
+      "Cultural convergence",
+      "Glocalization"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "convergence-divergence",
+      "title": "More alike or more distinct?",
+      "rule": "Convergence means becoming more similar. Divergence means maintaining or increasing differences.",
+      "example": "Shared chain designs can increase similarity; efforts to maintain a local language can sustain difference.",
+      "mixUp": "Global connection does not force every practice to become identical.",
+      "practicePrompt": "Communities stay connected online but strengthen their own traditions. Which direction does that evidence support?",
+      "practiceAnswer": "Cultural divergence or continued distinctiveness, even alongside global connections."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        115,
+        121,
+        122
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 115, 121, 122",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-052",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Cultural divergence",
+    "prompt": "Communities strengthen their distinct traditions despite wider global connections. Which process is this?",
+    "hint": "Look for differences being maintained or strengthened.",
+    "explanation": "Cultural divergence involves maintaining or increasing cultural differences. It can occur even while communities remain connected to wider networks.",
+    "difficulty": 2,
+    "nudge": "Compare the direction of the cultural change with the wider context.",
+    "choices": [
+      "Cultural convergence",
+      "Placelessness",
+      "Assimilation",
+      "Cultural divergence"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "convergence-divergence",
+      "title": "More alike or more distinct?",
+      "rule": "Convergence means becoming more similar. Divergence means maintaining or increasing differences.",
+      "example": "Shared chain designs can increase similarity; efforts to maintain a local language can sustain difference.",
+      "mixUp": "Global connection does not force every practice to become identical.",
+      "practicePrompt": "Communities stay connected online but strengthen their own traditions. Which direction does that evidence support?",
+      "practiceAnswer": "Cultural divergence or continued distinctiveness, even alongside global connections."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        115,
+        124,
+        128
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 115, 124, 128",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-053",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Challenges to folk culture",
+    "prompt": "Which change most directly threatens the continuation of a local tradition?",
+    "hint": "Think about whether a new generation can continue the practice.",
+    "explanation": "A tradition depends on people learning and continuing it. Outside influences can draw interest away, but using new technology or adapting a tool does not by itself mean the tradition is lost.",
+    "difficulty": 2,
+    "nudge": "Consider what each change could mean for the practice over time.",
+    "choices": [
+      "Fewer children learn and practice it.",
+      "Residents record it to help teach children.",
+      "Young people share it through new media.",
+      "Residents adapt its tools while keeping the custom."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "convergence-divergence",
+      "title": "More alike or more distinct?",
+      "rule": "Convergence means becoming more similar. Divergence means maintaining or increasing differences.",
+      "example": "Shared chain designs can increase similarity; efforts to maintain a local language can sustain difference.",
+      "mixUp": "Global connection does not force every practice to become identical.",
+      "practicePrompt": "Communities stay connected online but strengthen their own traditions. Which direction does that evidence support?",
+      "practiceAnswer": "Cultural divergence or continued distinctiveness, even alongside global connections."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        116,
+        128
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 116, 128",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p102#slide=id.p102"
+  },
+  {
+    "id": "3a-core-054",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Continuity during cultural change",
+    "prompt": "People use smartphones while continuing to wear traditional dress. What does this show?",
+    "hint": "The evidence shows a new practice alongside an older one.",
+    "explanation": "People can adopt one element of popular culture while continuing other traditions. A single change does not prove that their whole cultural identity has been replaced.",
+    "difficulty": 3,
+    "nudge": "Base your conclusion on both observations without adding assumptions.",
+    "choices": [
+      "Technology use demonstrates full assimilation.",
+      "Technology and traditions can coexist.",
+      "Traditional dress indicates little outside contact.",
+      "New technology prevents cultural adaptation."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "cultural-contact",
+      "title": "Change can happen in different ways",
+      "rule": "Look for what changes and what stays distinctive.",
+      "example": "Adopting some new practices while keeping traditions suggests acculturation. Becoming increasingly like the surrounding culture suggests assimilation.",
+      "mixUp": "A community can adopt a new technology while keeping its traditions. Adaptation emphasizes adjustment to a new cultural setting.",
+      "practicePrompt": "A community learns a new language for work but keeps its home language and celebrations. What evidence supports acculturation?",
+      "practiceAnswer": "There is both change through contact and continued cultural distinctiveness."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        116,
+        118
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 116, 118",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p102#slide=id.p102"
+  },
+  {
+    "id": "3a-core-055",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Culture and gender roles",
+    "prompt": "How can popular culture affect gender inequality?",
+    "hint": "Different messages can promote different expectations.",
+    "explanation": "Popular culture can challenge unequal treatment and expand opportunities. It can also spread stereotypes or unequal expectations. The effect depends on the messages and practices being spread.",
+    "difficulty": 3,
+    "nudge": "Consider the relationship between a cultural message and a social expectation.",
+    "choices": [
+      "Its main effect is to remove unequal gender roles.",
+      "Its main effect is to preserve older gender roles.",
+      "Some messages challenge it; others reinforce it.",
+      "Its influence is limited to clothing and entertainment."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "sustainability",
+      "title": "Connect a practice to its effects",
+      "rule": "Ask what a practice changes, what resources it uses, and what effects it leaves behind.",
+      "example": "A heavily watered course changes land and uses water. Mass production uses materials and can create waste. Cultural messages can also have different social effects.",
+      "mixUp": "A useful response such as recycling can reduce a problem without removing every impact.",
+      "practicePrompt": "A popular product gains many users. Why might its environmental impact grow even if each item stays the same?",
+      "practiceAnswer": "More items can require more total resources and create more total waste."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        115,
+        116,
+        119
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 115, 116, 119",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-056",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Environmental impacts",
+    "prompt": "Which pair describes major environmental pressures from popular consumption?",
+    "hint": "Consider changes to land and demand for materials.",
+    "explanation": "Popular consumption can change or pollute landscapes and increase demand for scarce resources. Loss of local identity is a cultural concern, whereas this question asks about effects on the physical environment.",
+    "difficulty": 1,
+    "nudge": "Identify the category being asked about before evaluating the pairs.",
+    "choices": [
+      "Landscape alteration and loss of local identity",
+      "Resource depletion and unequal media access",
+      "Unequal media access and loss of local identity",
+      "Landscape alteration and resource depletion"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "sustainability",
+      "title": "Connect a practice to its effects",
+      "rule": "Ask what a practice changes, what resources it uses, and what effects it leaves behind.",
+      "example": "A heavily watered course changes land and uses water. Mass production uses materials and can create waste. Cultural messages can also have different social effects.",
+      "mixUp": "A useful response such as recycling can reduce a problem without removing every impact.",
+      "practicePrompt": "A popular product gains many users. Why might its environmental impact grow even if each item stays the same?",
+      "practiceAnswer": "More items can require more total resources and create more total waste."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        120,
+        121,
+        128
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 120, 121, 128",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g6f4e432ec1_43_10#slide=id.g6f4e432ec1_43_10"
+  },
+  {
+    "id": "3a-core-058",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Landscape modification",
+    "prompt": "A golf course in a dry area requires heavy watering and major land changes. What does this illustrate?",
+    "hint": "Connect this activity to its land and water needs.",
+    "explanation": "Creating and maintaining a golf course can change the landscape and create substantial water demand. The example shows how a cultural preference can place pressure on the physical environment.",
+    "difficulty": 2,
+    "nudge": "Translate the example into a broader geographic claim.",
+    "choices": [
+      "Recreation can alter landscapes and strain resources.",
+      "Popular recreation is shaped mainly by media access.",
+      "Shared recreation reduces environmental differences.",
+      "Leisure demand is unrelated to local water supply."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "sustainability",
+      "title": "Connect a practice to its effects",
+      "rule": "Ask what a practice changes, what resources it uses, and what effects it leaves behind.",
+      "example": "A heavily watered course changes land and uses water. Mass production uses materials and can create waste. Cultural messages can also have different social effects.",
+      "mixUp": "A useful response such as recycling can reduce a problem without removing every impact.",
+      "practicePrompt": "A popular product gains many users. Why might its environmental impact grow even if each item stays the same?",
+      "practiceAnswer": "More items can require more total resources and create more total waste."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        121,
+        122
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 121, 122",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p103#slide=id.p103"
+  },
+  {
+    "id": "3a-core-060",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Waste and recycling",
+    "prompt": "How can recycling reduce the environmental pressure of consumption?",
+    "hint": "Think about using a material again rather than discarding it.",
+    "explanation": "Recycling returns some used materials to production. It can reduce waste and demand for new raw materials, although collection and processing still have environmental costs.",
+    "difficulty": 1,
+    "nudge": "Trace one material through the process described by the term.",
+    "choices": [
+      "Replace recycling with disposal in landfills.",
+      "Recover materials for use in new products.",
+      "Increase demand for newly extracted materials.",
+      "Focus on disposal while leaving reuse aside."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "sustainability",
+      "title": "Connect a practice to its effects",
+      "rule": "Ask what a practice changes, what resources it uses, and what effects it leaves behind.",
+      "example": "A heavily watered course changes land and uses water. Mass production uses materials and can create waste. Cultural messages can also have different social effects.",
+      "mixUp": "A useful response such as recycling can reduce a problem without removing every impact.",
+      "practicePrompt": "A popular product gains many users. Why might its environmental impact grow even if each item stays the same?",
+      "practiceAnswer": "More items can require more total resources and create more total waste."
+    },
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        115,
+        126,
+        128
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 115, 126, 128",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-062",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Literary tradition",
+    "prompt": "What does a literary tradition provide?",
+    "hint": "Think about how communication is recorded.",
+    "explanation": "A literary tradition is a system of written communication. People can communicate through a language even when it does not have a literary tradition.",
+    "difficulty": 1,
+    "nudge": "Recall the function named by the term before considering its other associations.",
+    "choices": [
+      "A country’s official government language",
+      "A common ancestor for related languages",
+      "A system of written communication",
+      "A boundary between regional dialects"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "language-use",
+      "title": "Form and function are different",
+      "rule": "Separate spoken use, written development, formal settings, and an institution’s chosen role.",
+      "example": "Children can learn a language daily even if it has little written material. Schools, governments, and organizations can also choose languages for particular functions.",
+      "mixUp": "Lack of writing does not mean a language is dying. Official status and working use are roles that can overlap with other descriptions.",
+      "practicePrompt": "Children use a language daily, but the community has no established written tradition. Does that fact alone show that the language is dying?",
+      "practiceAnswer": "No. A dying language is no longer being passed to children; strong daily use and written development are different features."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        6,
+        8,
+        9
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 6, 8, 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-063",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Institutional language",
+    "prompt": "A language is used in schools, government, work, and mass media. Which label fits?",
+    "hint": "The clues are the formal settings where the language is used.",
+    "explanation": "An institutional language is used across formal settings such as education, government, work, and mass media. This describes its functions, rather than simply its number of speakers.",
+    "difficulty": 2,
+    "nudge": "Compare the settings named in the stem before assigning a label.",
+    "choices": [
+      "Vigorous language",
+      "Threatened language",
+      "Dying language",
+      "Institutional language"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "language-use",
+      "title": "Form and function are different",
+      "rule": "Separate spoken use, written development, formal settings, and an institution’s chosen role.",
+      "example": "Children can learn a language daily even if it has little written material. Schools, governments, and organizations can also choose languages for particular functions.",
+      "mixUp": "Lack of writing does not mean a language is dying. Official status and working use are roles that can overlap with other descriptions.",
+      "practicePrompt": "Children use a language daily, but the community has no established written tradition. Does that fact alone show that the language is dying?",
+      "practiceAnswer": "No. A dying language is no longer being passed to children; strong daily use and written development are different features."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        9
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-064",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Vigorous language",
+    "prompt": "People of all ages use a language daily, but it has no literary tradition. Which description fits?",
+    "hint": "Separate how actively a language is spoken from whether it has a writing system.",
+    "explanation": "A vigorous language is actively passed on and used in daily life; the distinction here concerns a lack of established written tradition. A dying language is no longer being learned by children, so lacking writing alone does not make a language dying.",
+    "difficulty": 2,
+    "nudge": "Check the different features of language use given in the description.",
+    "choices": [
+      "Vigorous language",
+      "Dying language",
+      "Extinct language",
+      "Institutional language"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "language-use",
+      "title": "Form and function are different",
+      "rule": "Separate spoken use, written development, formal settings, and an institution’s chosen role.",
+      "example": "Children can learn a language daily even if it has little written material. Schools, governments, and organizations can also choose languages for particular functions.",
+      "mixUp": "Lack of writing does not mean a language is dying. Official status and working use are roles that can overlap with other descriptions.",
+      "practicePrompt": "Children use a language daily, but the community has no established written tradition. Does that fact alone show that the language is dying?",
+      "practiceAnswer": "No. A dying language is no longer being passed to children; strong daily use and written development are different features."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        9
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-065",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Language hierarchy",
+    "prompt": "Which order goes from the broadest ancestral category to an individual language?",
+    "hint": "Each smaller category sits within a broader one.",
+    "explanation": "A family contains related branches; a branch can contain groups and individual languages. Groups describe a more recent common origin and closer similarities than the broader family.",
+    "difficulty": 1,
+    "nudge": "Imagine a nested classification diagram and follow it from the outside inward.",
+    "choices": [
+      "Group → family → branch → language",
+      "Family → branch → group → language",
+      "Branch → group → family → language",
+      "Language → group → branch → family"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "language-family",
+      "title": "Read the family tree",
+      "rule": "Family, branch, group, and language move from broad ancestry toward closer relationships.",
+      "example": "English is West Germanic within Indo-European. Borrowing French words adds vocabulary without replacing that ancestry.",
+      "mixUp": "Sharing a country, alphabet, or borrowed word does not by itself establish a language-family relationship.",
+      "practicePrompt": "English borrows another French word. Does that make English a Romance language?",
+      "practiceAnswer": "No. Borrowing vocabulary does not replace its Germanic historical descent."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        10,
+        11
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 10, 11",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-066",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Common ancestry",
+    "prompt": "What is the main reason languages are placed in the same language family?",
+    "hint": "Classification follows historical descent.",
+    "explanation": "A language family is based on descent from a common ancestral language. Sharing an alphabet, country, or borrowed vocabulary does not by itself establish a family relationship.",
+    "difficulty": 1,
+    "nudge": "Recall the organizing principle of the classification system.",
+    "choices": [
+      "They use the same writing system.",
+      "They are spoken within the same country.",
+      "They descend from a common ancestor.",
+      "They have borrowed many words from each other."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "language-family",
+      "title": "Read the family tree",
+      "rule": "Family, branch, group, and language move from broad ancestry toward closer relationships.",
+      "example": "English is West Germanic within Indo-European. Borrowing French words adds vocabulary without replacing that ancestry.",
+      "mixUp": "Sharing a country, alphabet, or borrowed word does not by itself establish a language-family relationship.",
+      "practicePrompt": "English borrows another French word. Does that make English a Romance language?",
+      "practiceAnswer": "No. Borrowing vocabulary does not replace its Germanic historical descent."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        10,
+        11
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 10, 11",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-068",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Largest language families",
+    "prompt": "Which pair contains the two largest language families by total speakers?",
+    "hint": "Recall the two broad families emphasized in the world distribution overview.",
+    "explanation": "Indo-European and Sino-Tibetan are the two largest families in the unit’s broad comparison. Each includes multiple related languages, so a large family is not the same thing as one language with many speakers.",
+    "difficulty": 1,
+    "nudge": "Recall the broad comparison of families rather than an individual language.",
+    "choices": [
+      "Afro-Asiatic and Niger-Congo",
+      "Austronesian and Turkic",
+      "Nilo-Saharan and Austro-Asiatic",
+      "Indo-European and Sino-Tibetan"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "family-regions",
+      "title": "Broad distributions and nested categories",
+      "rule": "Recognize broad family patterns, then distinguish a family from its branches and languages.",
+      "example": "Indo-European includes languages across Europe, South Asia, and the Americas. Sino-Tibetan includes Mandarin and other languages in China and nearby parts of Asia.",
+      "mixUp": "A family is not a single language or a country. Germanic, Romance, Indo-Iranian, and Balto-Slavic are branches within Indo-European.",
+      "practicePrompt": "A map shows one language family in several distant regions. Does its family name mean everyone there speaks one identical language?",
+      "practiceAnswer": "No. The family can contain several branches and individual languages related through ancestry, even when its speakers are spread widely."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        12,
+        17,
+        27
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 12, 17, 27",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p39#slide=id.p39"
+  },
+  {
+    "id": "3a-core-069",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Sino-Tibetan distribution",
+    "prompt": "Mandarin belongs to which language family?",
+    "hint": "Recall the broad family pattern centered on China.",
+    "explanation": "Mandarin belongs to the Sino-Tibetan family. Its speakers are concentrated in China and nearby parts of Asia.",
+    "difficulty": 1,
+    "nudge": "Locate the named language in the lecture’s family map or tree in your mind.",
+    "choices": [
+      "Sino-Tibetan",
+      "Indo-European",
+      "Afro-Asiatic",
+      "Niger-Congo"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "family-regions",
+      "title": "Broad distributions and nested categories",
+      "rule": "Recognize broad family patterns, then distinguish a family from its branches and languages.",
+      "example": "Indo-European includes languages across Europe, South Asia, and the Americas. Sino-Tibetan includes Mandarin and other languages in China and nearby parts of Asia.",
+      "mixUp": "A family is not a single language or a country. Germanic, Romance, Indo-Iranian, and Balto-Slavic are branches within Indo-European.",
+      "practicePrompt": "A map shows one language family in several distant regions. Does its family name mean everyone there speaks one identical language?",
+      "practiceAnswer": "No. The family can contain several branches and individual languages related through ancestry, even when its speakers are spread widely."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        17,
+        18
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 17, 18",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p43#slide=id.p43"
+  },
+  {
+    "id": "3a-core-070",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Indo-European distribution",
+    "prompt": "Which broad distribution matches Indo-European languages?",
+    "hint": "Connect the family’s older Eurasian pattern with later migration.",
+    "explanation": "Indo-European languages are widespread in Europe, South Asia, and the Americas. Migration and colonization help explain why the family extends beyond its older Eurasian distribution.",
+    "difficulty": 1,
+    "nudge": "Picture the world distribution map rather than focusing on a single country.",
+    "choices": [
+      "China and nearby parts of eastern Asia",
+      "Europe, South Asia, and much of the Americas",
+      "North Africa and much of Southwest Asia",
+      "Much of sub-Saharan Africa"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "family-regions",
+      "title": "Broad distributions and nested categories",
+      "rule": "Recognize broad family patterns, then distinguish a family from its branches and languages.",
+      "example": "Indo-European includes languages across Europe, South Asia, and the Americas. Sino-Tibetan includes Mandarin and other languages in China and nearby parts of Asia.",
+      "mixUp": "A family is not a single language or a country. Germanic, Romance, Indo-Iranian, and Balto-Slavic are branches within Indo-European.",
+      "practicePrompt": "A map shows one language family in several distant regions. Does its family name mean everyone there speaks one identical language?",
+      "practiceAnswer": "No. The family can contain several branches and individual languages related through ancestry, even when its speakers are spread widely."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        17,
+        18
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 17, 18",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p43#slide=id.p43"
+  },
+  {
+    "id": "3a-core-071",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Afro-Asiatic distribution",
+    "prompt": "Which pairing correctly matches Arabic’s language family and a major region where it is spoken?",
+    "hint": "Think of Arabic-speaking areas across North Africa and Southwest Asia.",
+    "explanation": "Arabic belongs to Afro-Asiatic. Its broad distribution includes North Africa and Southwest Asia.",
+    "difficulty": 1,
+    "nudge": "Check the family and the region separately within each pairing.",
+    "choices": [
+      "Sino-Tibetan: China and nearby eastern Asia",
+      "Indo-European: Europe and parts of South Asia",
+      "Afro-Asiatic: North Africa and Southwest Asia",
+      "Niger-Congo: much of sub-Saharan Africa"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "family-regions",
+      "title": "Broad distributions and nested categories",
+      "rule": "Recognize broad family patterns, then distinguish a family from its branches and languages.",
+      "example": "Indo-European includes languages across Europe, South Asia, and the Americas. Sino-Tibetan includes Mandarin and other languages in China and nearby parts of Asia.",
+      "mixUp": "A family is not a single language or a country. Germanic, Romance, Indo-Iranian, and Balto-Slavic are branches within Indo-European.",
+      "practicePrompt": "A map shows one language family in several distant regions. Does its family name mean everyone there speaks one identical language?",
+      "practiceAnswer": "No. The family can contain several branches and individual languages related through ancestry, even when its speakers are spread widely."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        21,
+        24
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 21, 24",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p49#slide=id.p49"
+  },
+  {
+    "id": "3a-core-072",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Niger-Congo distribution",
+    "prompt": "Which language family includes Swahili and is widespread in sub-Saharan Africa?",
+    "hint": "Distinguish the main sub-Saharan pattern from North Africa’s pattern.",
+    "explanation": "Niger-Congo includes many related languages across sub-Saharan Africa. Swahili belongs to this broad family; a language family is larger than any one language.",
+    "difficulty": 1,
+    "nudge": "Use the language example and the broad region as two checks on the same classification.",
+    "choices": [
+      "Sino-Tibetan",
+      "Indo-European",
+      "Austro-Asiatic",
+      "Niger-Congo"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "family-regions",
+      "title": "Broad distributions and nested categories",
+      "rule": "Recognize broad family patterns, then distinguish a family from its branches and languages.",
+      "example": "Indo-European includes languages across Europe, South Asia, and the Americas. Sino-Tibetan includes Mandarin and other languages in China and nearby parts of Asia.",
+      "mixUp": "A family is not a single language or a country. Germanic, Romance, Indo-Iranian, and Balto-Slavic are branches within Indo-European.",
+      "practicePrompt": "A map shows one language family in several distant regions. Does its family name mean everyone there speaks one identical language?",
+      "practiceAnswer": "No. The family can contain several branches and individual languages related through ancestry, even when its speakers are spread widely."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        23,
+        24
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 23, 24",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p51#slide=id.p51"
+  },
+  {
+    "id": "3a-core-073",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Geographic separation and language change",
+    "prompt": "Related language communities settle on distant islands and rarely interact. Why might their languages grow more different?",
+    "hint": "Consider whether new speech patterns regularly reach the other community.",
+    "explanation": "Limited contact allows changes in vocabulary and pronunciation to develop separately. This can increase differences without erasing the languages’ shared ancestry.",
+    "difficulty": 2,
+    "nudge": "Trace how the relationship between the communities could affect change over time.",
+    "choices": [
+      "Changes develop separately in each community.",
+      "Separation gives the languages a new common ancestor.",
+      "Reduced contact increases shared everyday language use.",
+      "Distance makes new vocabulary spread more quickly."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "separation-contact",
+      "title": "Contact changes patterns over time",
+      "rule": "Less regular interaction can allow speech changes to develop separately; more interaction can spread some features.",
+      "example": "Related communities on distant islands may develop different words and pronunciations. Media contact can make some regional vocabulary more widely shared.",
+      "mixUp": "Growing differences do not erase common ancestry, and increased contact does not make every speaker identical.",
+      "practicePrompt": "Two related speech communities rarely interact for generations. What could happen without changing their shared ancestry?",
+      "practiceAnswer": "Their speech can grow more different because changes develop separately, while their historical relationship remains."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        19,
+        20,
+        26
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 19, 20, 26",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p47#slide=id.p47"
+  },
+  {
+    "id": "3a-core-074",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Turkic distribution",
+    "prompt": "Which broad region is most associated with the Turkic language family?",
+    "hint": "Recall the broad world map of major families.",
+    "explanation": "Turkic languages are associated with Turkey and parts of Central Asia. This is a broad family distribution, distinct from the Sino-Tibetan concentration in China and nearby eastern regions.",
+    "difficulty": 1,
+    "nudge": "Picture the family’s broad distribution on the world map.",
+    "choices": [
+      "China and nearby eastern regions",
+      "Turkey and parts of Central Asia",
+      "Latin America and southwestern Europe",
+      "Much of sub-Saharan Africa"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "family-regions",
+      "title": "Broad distributions and nested categories",
+      "rule": "Recognize broad family patterns, then distinguish a family from its branches and languages.",
+      "example": "Indo-European includes languages across Europe, South Asia, and the Americas. Sino-Tibetan includes Mandarin and other languages in China and nearby parts of Asia.",
+      "mixUp": "A family is not a single language or a country. Germanic, Romance, Indo-Iranian, and Balto-Slavic are branches within Indo-European.",
+      "practicePrompt": "A map shows one language family in several distant regions. Does its family name mean everyone there speaks one identical language?",
+      "practiceAnswer": "No. The family can contain several branches and individual languages related through ancestry, even when its speakers are spread widely."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        21,
+        22
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 21, 22",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p49#slide=id.p49"
+  },
+  {
+    "id": "3a-core-077",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "English classification",
+    "prompt": "Which family and Germanic group include English?",
+    "hint": "Use the nested levels: family, branch, group, and language.",
+    "explanation": "English belongs to the Indo-European family, Germanic branch, and West Germanic group. North Germanic is a different group within the Germanic branch, so sharing the family does not make the groups interchangeable.",
+    "difficulty": 1,
+    "nudge": "Check each level of the classification separately.",
+    "choices": [
+      "Indo-European family; North Germanic group",
+      "Sino-Tibetan family; West Germanic group",
+      "Indo-European family; West Germanic group",
+      "Afro-Asiatic family; North Germanic group"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "language-family",
+      "title": "Read the family tree",
+      "rule": "Family, branch, group, and language move from broad ancestry toward closer relationships.",
+      "example": "English is West Germanic within Indo-European. Borrowing French words adds vocabulary without replacing that ancestry.",
+      "mixUp": "Sharing a country, alphabet, or borrowed word does not by itself establish a language-family relationship.",
+      "practicePrompt": "English borrows another French word. Does that make English a Romance language?",
+      "practiceAnswer": "No. Borrowing vocabulary does not replace its Germanic historical descent."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        34,
+        37,
+        149
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 34, 37, 149",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p55#slide=id.p55"
+  },
+  {
+    "id": "3a-core-078",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Romance languages",
+    "prompt": "Why are Spanish, French, Portuguese, and Italian classified as Romance languages?",
+    "hint": "Think about historical descent rather than the modern alphabet.",
+    "explanation": "The Romance languages developed from Latin. Their common ancestry determines the branch, even though later contact added words from other languages.",
+    "difficulty": 1,
+    "nudge": "Separate the reason for branch membership from a language’s modern uses.",
+    "choices": [
+      "They developed from early Germanic speech.",
+      "They spread mainly through Arabic-speaking trade.",
+      "They are grouped by a shared writing system.",
+      "They developed from Latin."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "language-family",
+      "title": "Read the family tree",
+      "rule": "Family, branch, group, and language move from broad ancestry toward closer relationships.",
+      "example": "English is West Germanic within Indo-European. Borrowing French words adds vocabulary without replacing that ancestry.",
+      "mixUp": "Sharing a country, alphabet, or borrowed word does not by itself establish a language-family relationship.",
+      "practicePrompt": "English borrows another French word. Does that make English a Romance language?",
+      "practiceAnswer": "No. Borrowing vocabulary does not replace its Germanic historical descent."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        33,
+        40,
+        44
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 33, 40, 44",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-079",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Indo-Iranian branch",
+    "prompt": "Which Indo-European branch includes Hindi, Urdu, and Persian?",
+    "hint": "Connect the examples with South Asia and nearby western Asia.",
+    "explanation": "The Indo-Iranian branch includes languages such as Hindi, Urdu, and Persian. Its broad South and Southwest Asian distribution is the key regional pattern.",
+    "difficulty": 1,
+    "nudge": "Recall where the examples sit in the lecture’s branching diagram.",
+    "choices": [
+      "Indo-Iranian",
+      "Germanic",
+      "Romance",
+      "Balto-Slavic"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "family-regions",
+      "title": "Broad distributions and nested categories",
+      "rule": "Recognize broad family patterns, then distinguish a family from its branches and languages.",
+      "example": "Indo-European includes languages across Europe, South Asia, and the Americas. Sino-Tibetan includes Mandarin and other languages in China and nearby parts of Asia.",
+      "mixUp": "A family is not a single language or a country. Germanic, Romance, Indo-Iranian, and Balto-Slavic are branches within Indo-European.",
+      "practicePrompt": "A map shows one language family in several distant regions. Does its family name mean everyone there speaks one identical language?",
+      "practiceAnswer": "No. The family can contain several branches and individual languages related through ancestry, even when its speakers are spread widely."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        33,
+        34,
+        35
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 33, 34, 35",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-080",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Major Indo-European branches",
+    "prompt": "Germanic, Romance, Indo-Iranian, and Balto-Slavic are major subdivisions within Indo-European. What classification level are they?",
+    "hint": "Find the category between a broad family and its closer subgroups.",
+    "explanation": "These are branches within the Indo-European family, each containing more closely related languages. A branch is a subdivision of a family, rather than a separate family or one individual language.",
+    "difficulty": 1,
+    "nudge": "Place the subdivisions within the larger classification structure.",
+    "choices": [
+      "Individual languages",
+      "Language branches",
+      "Separate language families",
+      "Regional dialects"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "language-family",
+      "title": "Read the family tree",
+      "rule": "Family, branch, group, and language move from broad ancestry toward closer relationships.",
+      "example": "English is West Germanic within Indo-European. Borrowing French words adds vocabulary without replacing that ancestry.",
+      "mixUp": "Sharing a country, alphabet, or borrowed word does not by itself establish a language-family relationship.",
+      "practicePrompt": "English borrows another French word. Does that make English a Romance language?",
+      "practiceAnswer": "No. Borrowing vocabulary does not replace its Germanic historical descent."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        31,
+        33,
+        34,
+        35,
+        39,
+        40
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 31, 33, 34, 35, 39, 40",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g216cd305f1_0_6#slide=id.g216cd305f1_0_6"
+  },
+  {
+    "id": "3a-core-082",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Reconstructed ancestral language",
+    "prompt": "What does a proposed proto-language represent in a language family?",
+    "hint": "Think about what links the branches in a historical family tree.",
+    "explanation": "A proto-language is a proposed common ancestor of related languages, such as Proto-Indo-European for the Indo-European family. A lingua franca describes a language’s bridging use between people today, rather than its place in ancestral descent.",
+    "difficulty": 1,
+    "nudge": "Identify the kind of relationship the term is asking you to describe.",
+    "choices": [
+      "A shared language chosen for trade between groups",
+      "A standard variety selected for formal institutions",
+      "A common ancestor from which languages developed",
+      "A contact language learned only for limited exchanges"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "english-contact",
+      "title": "A shared ancestor links the branches",
+      "rule": "A proposed ancestral language explains a historical relationship among descendant languages.",
+      "example": "Proto-Indo-European represents the proposed common ancestor behind the Indo-European branches.",
+      "mixUp": "An ancestral language is different from a lingua franca: ancestry concerns historical descent, while a lingua franca concerns communication between groups.",
+      "practicePrompt": "What does proposing a common ancestor explain about several related branches?",
+      "practiceAnswer": "It explains why the branches belong to one historical family. It does not require their modern speakers to use one shared language today."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        10,
+        31,
+        54,
+        59
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 10, 31, 54, 59",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-084",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Borrowing versus ancestry",
+    "prompt": "English has borrowed many French words. Why does it remain classified as Germanic?",
+    "hint": "Separate the origin of particular words from the language’s historical foundation.",
+    "explanation": "A language can borrow vocabulary while retaining its ancestral relationship to other languages. Shared words alone do not move English into the Romance branch, because classification follows historical descent.",
+    "difficulty": 2,
+    "nudge": "Separate the change in the example from the basis of the classification.",
+    "choices": [
+      "A shared alphabet determines the oldest family.",
+      "Current government use determines language ancestry.",
+      "The newest borrowed words determine the branch.",
+      "Borrowing does not replace historical descent."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "language-family",
+      "title": "Read the family tree",
+      "rule": "Family, branch, group, and language move from broad ancestry toward closer relationships.",
+      "example": "English is West Germanic within Indo-European. Borrowing French words adds vocabulary without replacing that ancestry.",
+      "mixUp": "Sharing a country, alphabet, or borrowed word does not by itself establish a language-family relationship.",
+      "practicePrompt": "English borrows another French word. Does that make English a Romance language?",
+      "practiceAnswer": "No. Borrowing vocabulary does not replace its Germanic historical descent."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        46,
+        47,
+        50,
+        59
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 46, 47, 50, 59",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p67#slide=id.p67"
+  },
+  {
+    "id": "3a-core-085",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Colonial diffusion of English",
+    "prompt": "English-speaking settlers take their language overseas. Which diffusion process is shown?",
+    "hint": "The speakers themselves move to another place.",
+    "explanation": "Settlers carry their language when they move, so the direct mechanism is relocation diffusion. Colonial institutions can then encourage further adoption by other people.",
+    "difficulty": 2,
+    "nudge": "Follow the sequence of people, places, and language use in the scenario.",
+    "choices": [
+      "Relocation diffusion",
+      "Stimulus diffusion",
+      "Contagious diffusion",
+      "Cultural divergence"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "relocation",
+      "title": "Follow the people",
+      "rule": "If people move and take a cultural trait with them, identify relocation diffusion.",
+      "example": "Migrants can bring celebrations, house designs, or speech patterns to a new home.",
+      "mixUp": "When existing residents adopt an idea without moving, expansion diffusion may be the better explanation.",
+      "practicePrompt": "A family moves to another region and continues speaking its home language there. What moved with the people?",
+      "practiceAnswer": "The language did. This is relocation diffusion, even if it later spreads to their neighbors through expansion diffusion."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        51,
+        53,
+        59
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 51, 53, 59",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p71#slide=id.p71"
+  },
+  {
+    "id": "3a-core-086",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Expansion of English",
+    "prompt": "People learn English for work while staying in their home region. Which process is shown?",
+    "hint": "The language gains users without requiring them to migrate.",
+    "explanation": "A language can spread through expansion diffusion when existing residents adopt it. This differs from settlers carrying their language through relocation diffusion.",
+    "difficulty": 2,
+    "nudge": "Describe the change in who uses the language before naming the process.",
+    "choices": [
+      "Relocation diffusion",
+      "Expansion diffusion",
+      "Language extinction",
+      "Geographic isolation"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "expansion",
+      "title": "More users without moving",
+      "rule": "A trait can gain users while continuing at its source.",
+      "example": "People learn a language through work or media while remaining in their home region.",
+      "mixUp": "Relocation focuses on moving people. Expansion focuses on a trait gaining additional users.",
+      "practicePrompt": "Residents learn a new language for online work, without migrating. Why is relocation not the main clue?",
+      "practiceAnswer": "The residents did not move. The language expanded to additional users."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        51,
+        99,
+        107
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 51, 99, 107",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p71#slide=id.p71"
+  },
+  {
+    "id": "3a-core-087",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Kurgan warrior hypothesis",
+    "prompt": "Which spread mechanism does the Kurgan hypothesis emphasize for early Indo-European languages?",
+    "hint": "Compare the two proposed early diffusion mechanisms.",
+    "explanation": "The Kurgan hypothesis emphasizes movement and conquest by nomadic groups. The Anatolian hypothesis instead links language spread to agricultural expansion; these are competing explanations, rather than two proven stages of one process.",
+    "difficulty": 1,
+    "nudge": "Recall the proposed mechanism associated with the model.",
+    "choices": [
+      "Settlement linked to the spread of agriculture",
+      "Schooling introduced by modern colonial states",
+      "Movement and conquest by nomadic groups",
+      "Communication through global digital media"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "origin-hypotheses",
+      "title": "Compare mechanisms of language diffusion",
+      "rule": "The Kurgan and Anatolian models propose different ways an ancestral language could have spread.",
+      "example": "The Kurgan model emphasizes movement and conquest by nomadic groups. The Anatolian model links language spread to agricultural expansion.",
+      "mixUp": "These are competing hypotheses, rather than two proven stages that every language follows.",
+      "practicePrompt": "One model emphasizes conquest; another emphasizes farming. What should you compare when explaining their difference?",
+      "practiceAnswer": "Compare how each model connects people’s activities with language diffusion: conquest in one, agricultural expansion in the other."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        54,
+        55,
+        61
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 54, 55, 61",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p73#slide=id.p73"
+  },
+  {
+    "id": "3a-core-088",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Anatolian farmer hypothesis",
+    "prompt": "Which spread mechanism does the Anatolian hypothesis emphasize for early Indo-European languages?",
+    "hint": "Think about the connection between language and changes in food production.",
+    "explanation": "The Anatolian hypothesis links language diffusion to the spread of farming and agricultural innovations. The Kurgan hypothesis emphasizes movement and conquest, so the key difference is the proposed mechanism, rather than an exact date or country list.",
+    "difficulty": 1,
+    "nudge": "Compare the mechanisms before deciding which fits the named model.",
+    "choices": [
+      "Movement and conquest by nomadic groups",
+      "Schooling introduced by modern colonial states",
+      "Communication through global digital media",
+      "Settlement linked to the spread of agriculture"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "origin-hypotheses",
+      "title": "Compare mechanisms of language diffusion",
+      "rule": "The Kurgan and Anatolian models propose different ways an ancestral language could have spread.",
+      "example": "The Kurgan model emphasizes movement and conquest by nomadic groups. The Anatolian model links language spread to agricultural expansion.",
+      "mixUp": "These are competing hypotheses, rather than two proven stages that every language follows.",
+      "practicePrompt": "One model emphasizes conquest; another emphasizes farming. What should you compare when explaining their difference?",
+      "practiceAnswer": "Compare how each model connects people’s activities with language diffusion: conquest in one, agricultural expansion in the other."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        54,
+        56,
+        61
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 54, 56, 61",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p73#slide=id.p73"
+  },
+  {
+    "id": "3a-core-089",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Official language",
+    "prompt": "A government designates a language for laws and public documents. What role is most directly shown?",
+    "hint": "Focus on the government’s formal designation.",
+    "explanation": "An official language is designated for government public business, such as legislation and documents. A language can also have other roles, but official status is the role shown here.",
+    "difficulty": 2,
+    "nudge": "Identify who is making the decision and the setting in which it applies.",
+    "choices": [
+      "Official language",
+      "Working language of an organization",
+      "Regional dialect",
+      "International lingua franca"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "language-use",
+      "title": "Form and function are different",
+      "rule": "Separate spoken use, written development, formal settings, and an institution’s chosen role.",
+      "example": "Children can learn a language daily even if it has little written material. Schools, governments, and organizations can also choose languages for particular functions.",
+      "mixUp": "Lack of writing does not mean a language is dying. Official status and working use are roles that can overlap with other descriptions.",
+      "practicePrompt": "Children use a language daily, but the community has no established written tradition. Does that fact alone show that the language is dying?",
+      "practiceAnswer": "No. A dying language is no longer being passed to children; strong daily use and written development are different features."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        6,
+        65,
+        70
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 6, 65, 70",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-090",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Working language",
+    "prompt": "An international organization selects a language for meetings and daily emails. Which role is most directly shown?",
+    "hint": "The organization is choosing its language for everyday operations.",
+    "explanation": "A working language is used for an organization’s regular correspondence and conversation. That choice does not by itself make it a country’s official language.",
+    "difficulty": 2,
+    "nudge": "Focus on the setting and purpose of the language choice.",
+    "choices": [
+      "National official language",
+      "Working language",
+      "Regional standard dialect",
+      "Common ancestral language"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "language-use",
+      "title": "Form and function are different",
+      "rule": "Separate spoken use, written development, formal settings, and an institution’s chosen role.",
+      "example": "Children can learn a language daily even if it has little written material. Schools, governments, and organizations can also choose languages for particular functions.",
+      "mixUp": "Lack of writing does not mean a language is dying. Official status and working use are roles that can overlap with other descriptions.",
+      "practicePrompt": "Children use a language daily, but the community has no established written tradition. Does that fact alone show that the language is dying?",
+      "practiceAnswer": "No. A dying language is no longer being passed to children; strong daily use and written development are different features."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        65,
+        70
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 65, 70",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g936fbba92b_1_0#slide=id.g936fbba92b_1_0"
+  },
+  {
+    "id": "3a-core-092",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Dialect",
+    "prompt": "Two regions speak the same language but use different words and pronunciations. What are these regional varieties called?",
+    "hint": "Look for regional variation within a language.",
+    "explanation": "A dialect is a regional variety of a language. Differences may involve vocabulary, spelling, and pronunciation; they do not automatically make it a separate language.",
+    "difficulty": 2,
+    "nudge": "Classify the relationship between the speech varieties described.",
+    "choices": [
+      "Language families",
+      "Literary traditions",
+      "Dialects",
+      "Creoles"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "dialect-maps",
+      "title": "Map the feature, not a political border",
+      "rule": "A dialect is a variety; an isogloss maps the boundary of one linguistic feature.",
+      "example": "Different words for a drink can show dialect variation. The boundary of that word choice is an isogloss.",
+      "mixUp": "A word boundary need not match a national border or a whole language boundary.",
+      "practicePrompt": "Two areas use different words for the same object. Does that alone prove they speak unrelated languages?",
+      "practiceAnswer": "No. It may be dialect variation within one language."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        71,
+        81
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 71, 81",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-093",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Isogloss",
+    "prompt": "A map line marks where the usual word for a soft drink changes from “pop” to “soda.” What does the line represent?",
+    "hint": "The line marks a particular difference in language use.",
+    "explanation": "An isogloss is a boundary for a linguistic feature, such as a word or pronunciation. It does not necessarily mark a whole language, an ancestral family, or a political border.",
+    "difficulty": 2,
+    "nudge": "Read what the map line represents before choosing its label.",
+    "choices": [
+      "A language-family boundary",
+      "A country’s official border",
+      "A historical migration route",
+      "An isogloss"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "dialect-maps",
+      "title": "Map the feature, not a political border",
+      "rule": "A dialect is a variety; an isogloss maps the boundary of one linguistic feature.",
+      "example": "Different words for a drink can show dialect variation. The boundary of that word choice is an isogloss.",
+      "mixUp": "A word boundary need not match a national border or a whole language boundary.",
+      "practicePrompt": "Two areas use different words for the same object. Does that alone prove they speak unrelated languages?",
+      "practiceAnswer": "No. It may be dialect variation within one language."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        71,
+        73,
+        78,
+        81
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 71, 73, 78, 81",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-095",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Migration and dialect patterns",
+    "prompt": "Why can regional dialect patterns follow earlier settlement and migration routes?",
+    "hint": "Consider what migrants bring with them beyond physical possessions.",
+    "explanation": "Migrants carry vocabulary and pronunciations into new settlements, helping shape later dialect regions. Political borders can influence language use, but they do not by themselves explain a pattern that follows earlier migration.",
+    "difficulty": 2,
+    "nudge": "Connect the historical movement with the later spatial pattern.",
+    "choices": [
+      "Migrants carry speech patterns to new settlements.",
+      "Climate creates vocabulary along migration routes.",
+      "New borders assign each settlement its pronunciation.",
+      "National media creates the earliest local dialects."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "relocation",
+      "title": "Follow the people",
+      "rule": "If people move and take a cultural trait with them, identify relocation diffusion.",
+      "example": "Migrants can bring celebrations, house designs, or speech patterns to a new home.",
+      "mixUp": "When existing residents adopt an idea without moving, expansion diffusion may be the better explanation.",
+      "practicePrompt": "A family moves to another region and continues speaking its home language there. What moved with the people?",
+      "practiceAnswer": "The language did. This is relocation diffusion, even if it later spreads to their neighbors through expansion diffusion."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        74,
+        75,
+        76
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 74, 75, 76",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p81#slide=id.p81"
+  },
+  {
+    "id": "3a-core-096",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Media and dialect differences",
+    "prompt": "How can regular exposure to other regions through media affect dialects?",
+    "hint": "Media can increase contact between people who hear different ways of speaking.",
+    "explanation": "Hearing words used elsewhere can reduce some regional vocabulary differences. This is a form of convergence, but it does not mean all dialects disappear.",
+    "difficulty": 3,
+    "nudge": "Consider how repeated exposure could affect everyday language choices.",
+    "choices": [
+      "Regional differences grow as outside contact decreases.",
+      "Some regional word differences may become smaller.",
+      "Regional vocabulary stays fixed despite outside contact.",
+      "Regional words acquire official government status."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "separation-contact",
+      "title": "Contact changes patterns over time",
+      "rule": "Less regular interaction can allow speech changes to develop separately; more interaction can spread some features.",
+      "example": "Related communities on distant islands may develop different words and pronunciations. Media contact can make some regional vocabulary more widely shared.",
+      "mixUp": "Growing differences do not erase common ancestry, and increased contact does not make every speaker identical.",
+      "practicePrompt": "Two related speech communities rarely interact for generations. What could happen without changing their shared ancestry?",
+      "practiceAnswer": "Their speech can grow more different because changes develop separately, while their historical relationship remains."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        77,
+        84
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 77, 84",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p83#slide=id.p83"
+  },
+  {
+    "id": "3a-core-097",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Features of dialects",
+    "prompt": "Which features can differ between regional dialects of the same language?",
+    "hint": "Focus on how speakers use the language, rather than its oldest ancestry.",
+    "explanation": "Dialects can differ in vocabulary, spelling, and pronunciation while remaining varieties of the same language. A different ancestral family is a broader historical distinction, rather than a normal feature of regional dialect variation.",
+    "difficulty": 1,
+    "nudge": "Recall which features are compared when describing regional variation.",
+    "choices": [
+      "Language family, branch, and earliest ancestor",
+      "Writing versus the complete absence of speech",
+      "Vocabulary, spelling, and pronunciation",
+      "First-language use versus use only in trade"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "dialect-maps",
+      "title": "Map the feature, not a political border",
+      "rule": "A dialect is a variety; an isogloss maps the boundary of one linguistic feature.",
+      "example": "Different words for a drink can show dialect variation. The boundary of that word choice is an isogloss.",
+      "mixUp": "A word boundary need not match a national border or a whole language boundary.",
+      "practicePrompt": "Two areas use different words for the same object. Does that alone prove they speak unrelated languages?",
+      "practiceAnswer": "No. It may be dialect variation within one language."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        71,
+        81,
+        84
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 71, 81, 84",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-098",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Separation and pronunciation",
+    "prompt": "Two communities speak the same language but have little contact for generations. Why might their pronunciations grow apart?",
+    "hint": "Think about whether speakers regularly hear changes occurring elsewhere.",
+    "explanation": "With limited interaction, pronunciation changes can develop separately in each community. Sharing a common ancestor does not require speakers to keep identical pronunciations over time.",
+    "difficulty": 2,
+    "nudge": "Trace the relationship between the situation and the change being explained.",
+    "choices": [
+      "Shared ancestry requires identical changes.",
+      "Written standards control everyday pronunciation.",
+      "Limited contact makes speech spread more evenly.",
+      "Speech changes can develop separately."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "separation-contact",
+      "title": "Contact changes patterns over time",
+      "rule": "Less regular interaction can allow speech changes to develop separately; more interaction can spread some features.",
+      "example": "Related communities on distant islands may develop different words and pronunciations. Media contact can make some regional vocabulary more widely shared.",
+      "mixUp": "Growing differences do not erase common ancestry, and increased contact does not make every speaker identical.",
+      "practicePrompt": "Two related speech communities rarely interact for generations. What could happen without changing their shared ancestry?",
+      "practiceAnswer": "Their speech can grow more different because changes develop separately, while their historical relationship remains."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        84
+      ]
+    },
+    "sourceLabel": "Language lecture · slide 84",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p93#slide=id.p93"
+  },
+  {
+    "id": "3a-core-099",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Standard language",
+    "prompt": "What makes a language variety a standard variety?",
+    "hint": "Think about government, business, education, and media use.",
+    "explanation": "A standard variety is accepted for formal settings such as education and government. That social role does not make other dialects inferior or stop their speakers from communicating effectively.",
+    "difficulty": 1,
+    "nudge": "Distinguish the variety’s role from other facts someone might know about it.",
+    "choices": [
+      "It is widely accepted for formal communication.",
+      "It is the oldest variety in its language family.",
+      "It is the variety with the fewest borrowed words.",
+      "It is the only variety that counts as a dialect."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "language-use",
+      "title": "Form and function are different",
+      "rule": "Separate spoken use, written development, formal settings, and an institution’s chosen role.",
+      "example": "Children can learn a language daily even if it has little written material. Schools, governments, and organizations can also choose languages for particular functions.",
+      "mixUp": "Lack of writing does not mean a language is dying. Official status and working use are roles that can overlap with other descriptions.",
+      "practicePrompt": "Children use a language daily, but the community has no established written tradition. Does that fact alone show that the language is dying?",
+      "practiceAnswer": "No. A dying language is no longer being passed to children; strong daily use and written development are different features."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        82
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 82",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-100",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Language or dialect",
+    "prompt": "Why can deciding whether a speech variety is a language or a dialect be difficult?",
+    "hint": "Speech differences interact with community identity and public recognition.",
+    "explanation": "Classification involves linguistic relationships, but identity and political recognition also matter. Neither a national border nor a shared alphabet alone settles every case.",
+    "difficulty": 3,
+    "nudge": "Think about what different communities and researchers might mean by the same label.",
+    "choices": [
+      "A political border is enough to settle every classification.",
+      "Linguistic differences interact with identity and recognition.",
+      "A common writing system establishes one shared language.",
+      "A name chosen by speakers alone determines ancestry."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "dialect-maps",
+      "title": "Map the feature, not a political border",
+      "rule": "A dialect is a variety; an isogloss maps the boundary of one linguistic feature.",
+      "example": "Different words for a drink can show dialect variation. The boundary of that word choice is an isogloss.",
+      "mixUp": "A word boundary need not match a national border or a whole language boundary.",
+      "practicePrompt": "Two areas use different words for the same object. Does that alone prove they speak unrelated languages?",
+      "practiceAnswer": "No. It may be dialect variation within one language."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        85,
+        86
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 85, 86",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p95#slide=id.p95"
+  },
+  {
+    "id": "3a-core-101",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Lingua franca",
+    "prompt": "People with different native languages use one shared language to communicate. What is its role?",
+    "hint": "Focus on the language’s bridging function.",
+    "explanation": "A lingua franca is a shared language used by people with different native languages, often for trade or other wider communication. It can be regional or international.",
+    "difficulty": 1,
+    "nudge": "Recall the role described by the definition before assigning a term.",
+    "choices": [
+      "A common ancestral language",
+      "An isogloss",
+      "A lingua franca",
+      "A literary tradition"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "lingua-franca",
+      "title": "A shared bridge between speakers",
+      "rule": "A lingua franca helps people with different native languages communicate.",
+      "example": "People can use a shared language for trade and keep a different home language for family and local traditions.",
+      "mixUp": "The role depends on use, not on everyone having the same first language. Its importance can change with networks and influence.",
+      "practicePrompt": "Traders use one common language but return to different home languages. What role does their shared language serve?",
+      "practiceAnswer": "It is a lingua franca for their wider communication."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        92,
+        94,
+        103
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 92, 94, 103",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g19065eb7f3_0_0#slide=id.g19065eb7f3_0_0"
+  },
+  {
+    "id": "3a-core-102",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Regional lingua franca",
+    "prompt": "Traders with different home languages use Swahili together. Why is Swahili a lingua franca in this setting?",
+    "hint": "Its role between groups matters more than where each person first learned it.",
+    "explanation": "A lingua franca bridges speakers of different languages. Traders can use Swahili together while continuing to use other languages at home.",
+    "difficulty": 2,
+    "nudge": "Translate the example into the role the language plays in that interaction.",
+    "choices": [
+      "It is the ancestor of their home languages.",
+      "It is each trader’s first language at home.",
+      "It is required to be their country’s official language.",
+      "It provides a shared means of communication."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "lingua-franca",
+      "title": "A shared bridge between speakers",
+      "rule": "A lingua franca helps people with different native languages communicate.",
+      "example": "People can use a shared language for trade and keep a different home language for family and local traditions.",
+      "mixUp": "The role depends on use, not on everyone having the same first language. Its importance can change with networks and influence.",
+      "practicePrompt": "Traders use one common language but return to different home languages. What role does their shared language serve?",
+      "practiceAnswer": "It is a lingua franca for their wider communication."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        94,
+        103
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 94, 103",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p111#slide=id.p111"
+  },
+  {
+    "id": "3a-core-103",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Global role of English",
+    "prompt": "Which combination helps explain the wide international use of English?",
+    "hint": "Connect earlier overseas spread with later reasons people learn the language.",
+    "explanation": "Colonial expansion spread English to many places. Trade, education, business, and media later strengthened its use as a shared language, including among people who did not migrate.",
+    "difficulty": 3,
+    "nudge": "Think across more than one period and more than one kind of connection.",
+    "choices": [
+      "Colonial history and later economic and media networks",
+      "A common alphabet and the absence of regional dialects",
+      "Recent native-speaker migration and geographic isolation",
+      "Independent local origins and limited overseas contact"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "lingua-franca",
+      "title": "A shared bridge between speakers",
+      "rule": "A lingua franca helps people with different native languages communicate.",
+      "example": "People can use a shared language for trade and keep a different home language for family and local traditions.",
+      "mixUp": "The role depends on use, not on everyone having the same first language. Its importance can change with networks and influence.",
+      "practicePrompt": "Traders use one common language but return to different home languages. What role does their shared language serve?",
+      "practiceAnswer": "It is a lingua franca for their wider communication."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        94,
+        99,
+        103,
+        107
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 94, 99, 103, 107",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p111#slide=id.p111"
+  },
+  {
+    "id": "3a-core-104",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Changing lingua-franca patterns",
+    "prompt": "New trade and education links connect two regions. Why might a shared language gain importance there?",
+    "hint": "Consider how the need for communication changes with new connections.",
+    "explanation": "A language’s role as a lingua franca can grow or shrink as trade, education, and communication networks change. This role is about use between groups, rather than ancestral classification.",
+    "difficulty": 3,
+    "nudge": "Trace what the new relationships change for the people involved.",
+    "choices": [
+      "The new links give the languages a different ancestor.",
+      "More people need communication across language groups.",
+      "The regions must first adopt the same native language.",
+      "A language’s family permanently fixes its trade role."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "lingua-franca",
+      "title": "A shared bridge between speakers",
+      "rule": "A lingua franca helps people with different native languages communicate.",
+      "example": "People can use a shared language for trade and keep a different home language for family and local traditions.",
+      "mixUp": "The role depends on use, not on everyone having the same first language. Its importance can change with networks and influence.",
+      "practicePrompt": "Traders use one common language but return to different home languages. What role does their shared language serve?",
+      "practiceAnswer": "It is a lingua franca for their wider communication."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        92,
+        97,
+        98,
+        103
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 92, 97, 98, 103",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g19065eb7f3_0_0#slide=id.g19065eb7f3_0_0"
+  },
+  {
+    "id": "3a-core-105",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Pidgin",
+    "prompt": "Groups without a shared language develop a simplified contact language that is not anyone’s first language. Which term fits?",
+    "hint": "Compare a contact language with a community’s first language.",
+    "explanation": "A pidgin develops for contact between groups without a shared language and initially has no native speakers. Mixing a few words in conversation is not enough to classify speech as a pidgin.",
+    "difficulty": 1,
+    "nudge": "Check all the details in the description before matching it to a definition.",
+    "choices": [
+      "Creole",
+      "Regional dialect",
+      "Pidgin",
+      "Standard variety"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "pidgin-creole",
+      "title": "Look for a native-language community",
+      "rule": "A pidgin is a simplified contact language. Some become creoles when communities acquire them as first languages.",
+      "example": "Adults may develop a contact language for communication; a new generation can grow up speaking it as a native language.",
+      "mixUp": "A creole is a full language. Becoming official is not what makes it a creole.",
+      "practicePrompt": "Children grow up speaking a former contact language at home. What change is central?",
+      "practiceAnswer": "It has become a community’s native language, the key distinction emphasized for creoles."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        104,
+        106,
+        108
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 104, 106, 108",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18a7b6d10a_0_1239#slide=id.g18a7b6d10a_0_1239"
+  },
+  {
+    "id": "3a-core-106",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Creole",
+    "prompt": "Children grow up speaking a former contact language as their first language. What has developed?",
+    "hint": "Compare a language used mainly for contact with one learned natively in a community.",
+    "explanation": "A creole is a community’s native language and can develop from an earlier contact language. A pidgin initially has no native speakers, so the crucial change in this example is children acquiring the language as their first language.",
+    "difficulty": 2,
+    "nudge": "Compare the earlier situation with how the next generation uses the language.",
+    "choices": [
+      "Pidgin",
+      "Regional dialect",
+      "Standard variety",
+      "Creole"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "pidgin-creole",
+      "title": "Look for a native-language community",
+      "rule": "A pidgin is a simplified contact language. Some become creoles when communities acquire them as first languages.",
+      "example": "Adults may develop a contact language for communication; a new generation can grow up speaking it as a native language.",
+      "mixUp": "A creole is a full language. Becoming official is not what makes it a creole.",
+      "practicePrompt": "Children grow up speaking a former contact language at home. What change is central?",
+      "practiceAnswer": "It has become a community’s native language, the key distinction emphasized for creoles."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        104,
+        106,
+        108
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 104, 106, 108",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18a7b6d10a_0_1239#slide=id.g18a7b6d10a_0_1239"
+  },
+  {
+    "id": "3a-core-107",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Threatened versus dying language",
+    "prompt": "Language A is losing users, but children still learn it. In B, older people use the language but children no longer learn it. Which labels fit?",
+    "hint": "Check whether the language is being passed to children.",
+    "explanation": "A threatened language still has everyday use but is losing users, as in A. A dying language is no longer being passed to children, as in B; neither example describes a language with no continuing users.",
+    "difficulty": 2,
+    "nudge": "Evaluate each situation separately before selecting a pair of labels.",
+    "choices": [
+      "A: threatened; B: dying",
+      "A: dying; B: threatened",
+      "A: extinct; B: vigorous",
+      "A: institutional; B: developing"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "language-vitality",
+      "title": "Follow the next generation",
+      "rule": "Ask whether the language has everyday users and whether children are learning it.",
+      "example": "A threatened language loses users. A dying language is not being passed to children. Revival builds or restores active use.",
+      "mixUp": "Having written records is different from having a continuing community of daily speakers.",
+      "practicePrompt": "Older people speak a language, but children no longer learn it. What is the most useful warning sign?",
+      "practiceAnswer": "A break in transmission to children suggests the language is dying. Teaching and daily use can help address that loss."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        9
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-109",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Extinct language",
+    "prompt": "What distinguishes an extinct language from a dying language?",
+    "hint": "A dying language still has speakers, even when children are no longer learning it.",
+    "explanation": "An extinct language no longer has a continuing community using it in daily life. A dying language still has users, often older people, and surviving records alone do not show that everyday community use continues.",
+    "difficulty": 1,
+    "nudge": "Compare both categories along the same measure of language use.",
+    "choices": [
+      "Its everyday use is mainly among older people.",
+      "It no longer has a community of everyday users.",
+      "Its everyday use continues without a writing system.",
+      "Its everyday use mainly connects different language groups."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "language-vitality",
+      "title": "Follow the next generation",
+      "rule": "Ask whether the language has everyday users and whether children are learning it.",
+      "example": "A threatened language loses users. A dying language is not being passed to children. Revival builds or restores active use.",
+      "mixUp": "Having written records is different from having a continuing community of daily speakers.",
+      "practicePrompt": "Older people speak a language, but children no longer learn it. What is the most useful warning sign?",
+      "practiceAnswer": "A break in transmission to children suggests the language is dying. Teaching and daily use can help address that loss."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        135
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 135",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-110",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Isolated language",
+    "prompt": "What makes a language a language isolate?",
+    "hint": "This is about ancestry, not remoteness or speaker numbers.",
+    "explanation": "A language isolate has no established genealogical relationship to other languages. Being geographically remote, endangered, or unwritten does not by itself make a language an isolate.",
+    "difficulty": 1,
+    "nudge": "Recall the criterion used to define the term before considering its everyday associations.",
+    "choices": [
+      "A small number of current speakers",
+      "No established writing system",
+      "No established family relationship to another language",
+      "A remote geographic location"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "language-isolate",
+      "title": "Ancestry is not remoteness",
+      "rule": "A language isolate has no established genealogical relationship to another language. Geographic isolation concerns limited contact.",
+      "example": "A remote group can still speak a language with known relatives.",
+      "mixUp": "Small speaker numbers, remoteness, and lack of writing do not by themselves make a language an isolate.",
+      "practicePrompt": "A mountain community speaks a language with known relatives elsewhere. Is remoteness enough to call it a language isolate?",
+      "practiceAnswer": "No. Its established relatives mean it is not an isolate, even if its speakers are geographically separated."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        133
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 133",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-112",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Linguistic fragmentation",
+    "prompt": "What does linguistic fragmentation describe within a region?",
+    "hint": "Focus on the number and distribution of language communities.",
+    "explanation": "Linguistic fragmentation means a region contains many language communities. It describes diversity; whether groups cooperate or experience conflict depends on institutions and relationships.",
+    "difficulty": 1,
+    "nudge": "Identify the scale at which the term describes a pattern.",
+    "choices": [
+      "The use of one standard variety in formal settings",
+      "The lack of relatives for one particular language",
+      "The use of a shared language for regional trade",
+      "The presence of many language communities"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "language-identity",
+      "title": "Identity, access, and political voice",
+      "rule": "Language can express identity and affect access to services and representation; institutions can respond in different ways.",
+      "example": "Using only one community’s language in public services can leave another group feeling excluded. Multilingual services and local decision-making can recognize different needs.",
+      "mixUp": "Having several language communities does not by itself determine whether people cooperate or conflict. Recognition and participation matter.",
+      "practicePrompt": "Two language groups share a region. What could give both access to services and a voice without requiring either to abandon its language?",
+      "practiceAnswer": "Institutions can offer services in more than one language and include the communities in relevant decisions. That accommodates diversity rather than requiring cultural assimilation."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        131,
+        132
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 131, 132",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-113",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Language and cultural identity",
+    "prompt": "Why might a community preserve its local language while also using a lingua franca?",
+    "hint": "A language can do more than help strangers conduct business.",
+    "explanation": "A local language carries stories, knowledge, and a sense of belonging. A lingua franca can support wider communication while the local language continues these community roles.",
+    "difficulty": 3,
+    "nudge": "Consider the different purposes language can serve within the same community.",
+    "choices": [
+      "It carries identity, history, and cultural knowledge.",
+      "It must replace the shared language in trade.",
+      "It is valuable only if used in government documents.",
+      "It prevents people from learning another language."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "language-identity",
+      "title": "Identity, access, and political voice",
+      "rule": "Language can express identity and affect access to services and representation; institutions can respond in different ways.",
+      "example": "Using only one community’s language in public services can leave another group feeling excluded. Multilingual services and local decision-making can recognize different needs.",
+      "mixUp": "Having several language communities does not by itself determine whether people cooperate or conflict. Recognition and participation matter.",
+      "practicePrompt": "Two language groups share a region. What could give both access to services and a voice without requiring either to abandon its language?",
+      "practiceAnswer": "Institutions can offer services in more than one language and include the communities in relevant decisions. That accommodates diversity rather than requiring cultural assimilation."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        140,
+        150
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 140, 150",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p109#slide=id.p109"
+  },
+  {
+    "id": "3a-core-114",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Language shift and power",
+    "prompt": "Families begin using a dominant language more because it offers access to education and jobs. Which factor best explains the shift?",
+    "hint": "Connect language choices with opportunities available to speakers.",
+    "explanation": "Political and economic advantages can encourage people to shift toward a dominant language. Greater support for the smaller language would instead make continued use easier, especially if children can learn and use it.",
+    "difficulty": 2,
+    "nudge": "Relate the families’ choices to the conditions described in the question.",
+    "choices": [
+      "A growing need to speak only within the family",
+      "Advantages linked to political and economic power",
+      "Greater isolation from outside language communities",
+      "Increased public support for the smaller language"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "language-vitality",
+      "title": "Follow the next generation",
+      "rule": "Ask whether the language has everyday users and whether children are learning it.",
+      "example": "A threatened language loses users. A dying language is not being passed to children. Revival builds or restores active use.",
+      "mixUp": "Having written records is different from having a continuing community of daily speakers.",
+      "practicePrompt": "Older people speak a language, but children no longer learn it. What is the most useful warning sign?",
+      "practiceAnswer": "A break in transmission to children suggests the language is dying. Teaching and daily use can help address that loss."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        140
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 140",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-115",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Language preservation",
+    "prompt": "Which action most directly helps a lesser-used language continue into the next generation?",
+    "hint": "Look for both new speakers and opportunities to use the language.",
+    "explanation": "Teaching children and using a language at home, school, or in media supports transmission. Dictionaries and recordings help, but they are most effective when people can learn and use the language.",
+    "difficulty": 2,
+    "nudge": "Follow the likely effect of each action into the next generation.",
+    "choices": [
+      "Archive older recordings without supporting daily use.",
+      "Put the language on signs without teaching new speakers.",
+      "Teach children and create chances for daily use.",
+      "Study its ancestry while shifting home use to another language."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "language-vitality",
+      "title": "Follow the next generation",
+      "rule": "Ask whether the language has everyday users and whether children are learning it.",
+      "example": "A threatened language loses users. A dying language is not being passed to children. Revival builds or restores active use.",
+      "mixUp": "Having written records is different from having a continuing community of daily speakers.",
+      "practicePrompt": "Older people speak a language, but children no longer learn it. What is the most useful warning sign?",
+      "practiceAnswer": "A break in transmission to children suggests the language is dying. Teaching and daily use can help address that loss."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        140,
+        141,
+        142
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 140, 141, 142",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p109#slide=id.p109"
+  },
+  {
+    "id": "3a-core-116",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Language revival",
+    "prompt": "A community uses older records to teach new speakers, and children begin using the language in daily life again. What process is occurring?",
+    "hint": "Focus on active language use being rebuilt.",
+    "explanation": "Language revival rebuilds active use through learning, teaching, and opportunities to communicate. Records support that effort, but new speakers and everyday use distinguish revival from simply archiving a language.",
+    "difficulty": 2,
+    "nudge": "Describe the direction of change before assigning a term.",
+    "choices": [
+      "Language extinction",
+      "Dialect divergence",
+      "Linguistic fragmentation",
+      "Language revival"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "language-vitality",
+      "title": "Follow the next generation",
+      "rule": "Ask whether the language has everyday users and whether children are learning it.",
+      "example": "A threatened language loses users. A dying language is not being passed to children. Revival builds or restores active use.",
+      "mixUp": "Having written records is different from having a continuing community of daily speakers.",
+      "practicePrompt": "Older people speak a language, but children no longer learn it. What is the most useful warning sign?",
+      "practiceAnswer": "A break in transmission to children suggests the language is dying. Teaching and daily use can help address that loss."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        135,
+        142
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 135, 142",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p107#slide=id.p107"
+  },
+  {
+    "id": "3a-core-117",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Language identity and political conflict",
+    "prompt": "Public services use only one language, and another language community feels excluded. Why can this become a political issue?",
+    "hint": "Consider how language rules affect people’s participation in public life.",
+    "explanation": "Language can be tied to identity and to access to services and political representation. The issue is unequal recognition in public institutions, rather than necessarily an inability to communicate or a disagreement about spelling.",
+    "difficulty": 2,
+    "nudge": "Connect the public policy in the example with its effects on the communities.",
+    "choices": [
+      "Language recognition affects access and representation.",
+      "The groups disagree mainly about standard spelling.",
+      "The groups necessarily lack a shared way to communicate.",
+      "A dialect boundary fixes which group has political power."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "language-identity",
+      "title": "Identity, access, and political voice",
+      "rule": "Language can express identity and affect access to services and representation; institutions can respond in different ways.",
+      "example": "Using only one community’s language in public services can leave another group feeling excluded. Multilingual services and local decision-making can recognize different needs.",
+      "mixUp": "Having several language communities does not by itself determine whether people cooperate or conflict. Recognition and participation matter.",
+      "practicePrompt": "Two language groups share a region. What could give both access to services and a voice without requiring either to abandon its language?",
+      "practiceAnswer": "Institutions can offer services in more than one language and include the communities in relevant decisions. That accommodates diversity rather than requiring cultural assimilation."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        120,
+        126,
+        147,
+        150
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 120, 126, 147, 150",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-118",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Local voice in multilingual societies",
+    "prompt": "Language communities want a say in local school and public-service decisions. Which policy most directly gives them that voice?",
+    "hint": "Think about who participates in decisions that affect a community.",
+    "explanation": "Local decision-making can give different language communities a voice in how services operate. A uniform policy imposed without their participation may provide consistency, but it does not address the question’s goal of local political voice.",
+    "difficulty": 2,
+    "nudge": "Match each policy to the stated goal before judging its effects.",
+    "choices": [
+      "Apply one national language rule to all local services.",
+      "Let communities help decide local language policies.",
+      "Choose each region’s language by its family-tree position.",
+      "Leave local decisions entirely to the largest community."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "language-identity",
+      "title": "Identity, access, and political voice",
+      "rule": "Language can express identity and affect access to services and representation; institutions can respond in different ways.",
+      "example": "Using only one community’s language in public services can leave another group feeling excluded. Multilingual services and local decision-making can recognize different needs.",
+      "mixUp": "Having several language communities does not by itself determine whether people cooperate or conflict. Recognition and participation matter.",
+      "practicePrompt": "Two language groups share a region. What could give both access to services and a voice without requiring either to abandon its language?",
+      "practiceAnswer": "Institutions can offer services in more than one language and include the communities in relevant decisions. That accommodates diversity rather than requiring cultural assimilation."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        127,
+        128,
+        147
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 127, 128, 147",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-119",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Multilingual public services",
+    "prompt": "A government provides public documents in two widely used languages so both communities can access them. What does this policy illustrate?",
+    "hint": "Distinguish the existence of language diversity from a policy responding to it.",
+    "explanation": "Multilingual accommodation means institutions make room for more than one language community. Linguistic fragmentation describes the presence of multiple language communities, while accommodation describes a way institutions respond to that diversity.",
+    "difficulty": 2,
+    "nudge": "Identify what the institution is doing before choosing a broader description.",
+    "choices": [
+      "Cultural assimilation",
+      "Linguistic fragmentation",
+      "Multilingual accommodation",
+      "Language extinction"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "language-identity",
+      "title": "Identity, access, and political voice",
+      "rule": "Language can express identity and affect access to services and representation; institutions can respond in different ways.",
+      "example": "Using only one community’s language in public services can leave another group feeling excluded. Multilingual services and local decision-making can recognize different needs.",
+      "mixUp": "Having several language communities does not by itself determine whether people cooperate or conflict. Recognition and participation matter.",
+      "practicePrompt": "Two language groups share a region. What could give both access to services and a voice without requiring either to abandon its language?",
+      "practiceAnswer": "Institutions can offer services in more than one language and include the communities in relevant decisions. That accommodates diversity rather than requiring cultural assimilation."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        123,
+        126,
+        147
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 123, 126, 147",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-120",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Global communication and local identity",
+    "prompt": "Which strategy supports wider communication and continued use of a local language?",
+    "hint": "Look for a way to support both communication across groups and new local speakers.",
+    "explanation": "Multilingualism can serve both goals: a shared language connects people more widely, while learning and everyday use keep the local language active. Adopting a lingua franca does not require abandoning local identity.",
+    "difficulty": 3,
+    "nudge": "Evaluate each strategy against both goals stated in the question.",
+    "choices": [
+      "Use only the shared language at home, school, and work.",
+      "Archive the local language while ending its everyday use.",
+      "Keep the local language at home but stop teaching children.",
+      "Use a shared language when needed and teach the local language."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "lingua-franca",
+      "title": "A shared bridge between speakers",
+      "rule": "A lingua franca helps people with different native languages communicate.",
+      "example": "People can use a shared language for trade and keep a different home language for family and local traditions.",
+      "mixUp": "The role depends on use, not on everyone having the same first language. Its importance can change with networks and influence.",
+      "practicePrompt": "Traders use one common language but return to different home languages. What role does their shared language serve?",
+      "practiceAnswer": "It is a lingua franca for their wider communication."
+    },
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        94,
+        119,
+        140,
+        150
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 94, 119, 140, 150",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p111#slide=id.p111"
+  }
+]

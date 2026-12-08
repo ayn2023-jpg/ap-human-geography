@@ -1,0 +1,131 @@
+{
+  "revision": "class-v19",
+  "title": "Unit 1: Thinking Geographically",
+  "questionCount": 100,
+  "lessonCount": 27,
+  "provenance": "class-slides",
+  "summary": "100 questions covering the key terms, map skills, spatial relationships, and environmental concepts in your Unit 1 class slides.",
+  "sources": [
+    {
+      "key": "geography",
+      "id": "1JFgLzYK6su943TcoPuWltUrQjau3iLUfVZf7kIvGo9U",
+      "title": "Geographic Skills",
+      "slideCount": 229,
+      "url": "https://docs.google.com/presentation/d/1JFgLzYK6su943TcoPuWltUrQjau3iLUfVZf7kIvGo9U/edit",
+      "sourceSha256": "a9ed2c1b687cf959331487042d54d86d74852a313c7611ef158789afa10e11ed"
+    }
+  ],
+  "sections": [
+    {
+      "id": "maps",
+      "title": "Maps, scale, and the geographic grid",
+      "deck": "geography",
+      "objectiveSlide": 87,
+      "takeaway": "Use maps to explain where things are, choose a useful display, and recognize the limits of a flat map.",
+      "concepts": [
+        "Human and physical geography; cartography",
+        "Reference, thematic, choropleth, dot, isoline, topographic, and cartogram maps",
+        "Map scale and projection distortion",
+        "Latitude, longitude, reference time, and the date line"
+      ],
+      "sourceLabel": "Geographic Skills · slide 87",
+      "sourceUrl": "https://docs.google.com/presentation/d/1JFgLzYK6su943TcoPuWltUrQjau3iLUfVZf7kIvGo9U/edit?slide=id.g25f08324f6_0_6#slide=id.g25f08324f6_0_6",
+      "questionCount": 21
+    },
+    {
+      "id": "geographic-data",
+      "title": "Collect geographic information",
+      "deck": "geography",
+      "objectiveSlide": 59,
+      "takeaway": "Choose a method that supplies the evidence you need and distinguish tools that locate, observe, and analyze.",
+      "concepts": [
+        "Observations, interviews, and landscape analysis",
+        "Qualitative and quantitative evidence; census data",
+        "GIS, GPS, remote sensing, photogrammetry, and volunteered geographic information"
+      ],
+      "sourceLabel": "Geographic Skills · slide 59",
+      "sourceUrl": "https://docs.google.com/presentation/d/1JFgLzYK6su943TcoPuWltUrQjau3iLUfVZf7kIvGo9U/edit?slide=id.g1ee6da69bf_0_6#slide=id.g1ee6da69bf_0_6",
+      "questionCount": 12
+    },
+    {
+      "id": "power-data",
+      "title": "Use spatial evidence and understand people",
+      "deck": "geography",
+      "objectiveSlide": 155,
+      "takeaway": "Apply geographic evidence to real decisions and consider how people experience the same places differently.",
+      "concepts": [
+        "Personal, business, and government decisions",
+        "Spatial association and the limits of a mapped pattern",
+        "Cultural identity, access, and unequal experiences of space",
+        "Behavioral, humanistic, and poststructuralist perspectives"
+      ],
+      "sourceLabel": "Geographic Skills · slide 155",
+      "sourceUrl": "https://docs.google.com/presentation/d/1JFgLzYK6su943TcoPuWltUrQjau3iLUfVZf7kIvGo9U/edit?slide=id.g1ee6da69bf_0_20#slide=id.g1ee6da69bf_0_20",
+      "questionCount": 11
+    },
+    {
+      "id": "spatial-concepts",
+      "title": "Places, patterns, and connections",
+      "deck": "geography",
+      "objectiveSlide": 155,
+      "takeaway": "Describe places and distributions, then explain how ideas, people, and global connections change them.",
+      "concepts": [
+        "Absolute and relative location; site and situation",
+        "Density, concentration, and pattern",
+        "Distance decay, networks, time-space compression, and unequal development",
+        "Relocation and expansion diffusion",
+        "Globalization, glocalization, neolocalism, and placelessness"
+      ],
+      "sourceLabel": "Geographic Skills · slide 155",
+      "sourceUrl": "https://docs.google.com/presentation/d/1JFgLzYK6su943TcoPuWltUrQjau3iLUfVZf7kIvGo9U/edit?slide=id.g1ee6da69bf_0_20#slide=id.g1ee6da69bf_0_20",
+      "questionCount": 28
+    },
+    {
+      "id": "human-environment",
+      "title": "People, environments, and sustainability",
+      "deck": "geography",
+      "objectiveSlide": 204,
+      "takeaway": "Explain environmental limits, human choices, and the long-term effects of using and modifying resources.",
+      "concepts": [
+        "Environmental determinism and possibilism",
+        "Resources, depletion, and environmental modification",
+        "Environment, economy, and society as sustainability pillars",
+        "Abiotic systems, the biosphere, and their interactions"
+      ],
+      "sourceLabel": "Geographic Skills · slide 204",
+      "sourceUrl": "https://docs.google.com/presentation/d/1JFgLzYK6su943TcoPuWltUrQjau3iLUfVZf7kIvGo9U/edit?slide=id.g1ee6da69bf_0_36#slide=id.g1ee6da69bf_0_36",
+      "questionCount": 14
+    },
+    {
+      "id": "scale-analysis",
+      "title": "Compare patterns at different scales",
+      "deck": "geography",
+      "objectiveSlide": 155,
+      "takeaway": "Choose a useful level of analysis and explain why broad summaries can hide local differences.",
+      "concepts": [
+        "Global, national, regional, and local analysis",
+        "Map scale versus scale of analysis",
+        "Aggregation, internal variation, and changing density patterns"
+      ],
+      "sourceLabel": "Geographic Skills · slide 155",
+      "sourceUrl": "https://docs.google.com/presentation/d/1JFgLzYK6su943TcoPuWltUrQjau3iLUfVZf7kIvGo9U/edit?slide=id.g1ee6da69bf_0_20#slide=id.g1ee6da69bf_0_20",
+      "questionCount": 6
+    },
+    {
+      "id": "regional-analysis",
+      "title": "Regions and cultural landscapes",
+      "deck": "geography",
+      "objectiveSlide": 125,
+      "takeaway": "Define regions using shared traits, connections, or perceptions, and recognize how culture shapes landscapes.",
+      "concepts": [
+        "Formal, functional, and perceptual regions",
+        "Nodes, overlapping regions, and changing boundaries",
+        "Culture: beliefs, material traits, and social forms",
+        "Human modification and the cultural landscape"
+      ],
+      "sourceLabel": "Geographic Skills · slide 125",
+      "sourceUrl": "https://docs.google.com/presentation/d/1JFgLzYK6su943TcoPuWltUrQjau3iLUfVZf7kIvGo9U/edit?slide=id.g1ee6da69bf_0_12#slide=id.g1ee6da69bf_0_12",
+      "questionCount": 8
+    }
+  ]
+}

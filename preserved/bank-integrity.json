@@ -1,0 +1,16 @@
+{
+  "unit3aSourceCommit": "2446625844a6d25f7b69430f910561e699531dd3",
+  "unit3aDifficulty": "Before the separate questions-advanced.js overlay",
+  "unit2SourceCommit": "124e5514c845847fd5767f2ac9326003814f0fbc",
+  "hashes": {
+    "unit3a/questions.js": "071ef83d743b15b45e305e1728b20020629934c6de6632fa18954cb6484552cb",
+    "unit3a/questions-extra.js": "91c30f5ecf7b55ae11b1d9ce69d97d5960f3222129b832ce0261f4d37d18d9d3",
+    "unit3a/questions-language-extra.js": "1531935de3df81291e0bbabcdcecce3bff7cce3bd16413662deca3ac4876ef3a",
+    "unit2/questions.js": "80e8ccce786e27ace0c796ef00f0f14ef4d048421d02427e85e46c06e249cb67",
+    "unit2/learning.js": "0244738c8d0c5bc670f225c7c33b8794d818314d42a13a8cccd2e6464a281553"
+  },
+  "counts": {
+    "unit3a": 300,
+    "unit2": 300
+  }
+}

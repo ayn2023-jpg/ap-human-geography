@@ -1,0 +1,1202 @@
+{
+  "1-core-001": {
+    "difficulty": 1,
+    "nudge": "Decide whether you need locations or one selected pattern."
+  },
+  "1-core-003": {
+    "difficulty": 1,
+    "nudge": "Notice whether the symbol fills a whole area or marks a specific point."
+  },
+  "1-core-004": {
+    "difficulty": 2,
+    "nudge": "Focus on what each repeated symbol stands for."
+  },
+  "1-core-005": {
+    "difficulty": 2,
+    "nudge": "Look at the relationship between places joined by the same line."
+  },
+  "1-core-006": {
+    "difficulty": 1,
+    "nudge": "Choose the map that helps show high ground, low ground, and slopes."
+  },
+  "1-core-007": {
+    "difficulty": 2,
+    "nudge": "Ask what variable controls the shapes you see."
+  },
+  "1-core-008": {
+    "difficulty": 1,
+    "nudge": "Look for people, human activities, and their spatial patterns."
+  },
+  "1-core-009": {
+    "difficulty": 1,
+    "nudge": "Focus on the work involved in creating a map."
+  },
+  "1-core-010": {
+    "difficulty": 1,
+    "nudge": "Picture how much ground each map includes."
+  },
+  "1-core-011": {
+    "difficulty": 2,
+    "nudge": "A larger fraction has the smaller denominator; no distance calculation is needed."
+  },
+  "1-core-012": {
+    "difficulty": 1,
+    "nudge": "Choose three forms of the map-to-ground distance relationship."
+  },
+  "1-core-013": {
+    "difficulty": 1,
+    "nudge": "Compare the shape of the original surface with the display surface."
+  },
+  "1-core-014": {
+    "difficulty": 1,
+    "nudge": "Separate the properties a projection can preserve."
+  },
+  "1-core-015": {
+    "difficulty": 3,
+    "nudge": "Think about whether shapes keep the same relative size everywhere."
+  },
+  "1-core-016": {
+    "difficulty": 1,
+    "nudge": "Look for a position that can be specified independently of nearby landmarks."
+  },
+  "1-core-017": {
+    "difficulty": 2,
+    "nudge": "Distinguish the measurement of separation from the experience of the trip."
+  },
+  "1-core-018": {
+    "difficulty": 3,
+    "nudge": "Identify whether the question compares counts or shares across areas."
+  },
+  "1-core-019": {
+    "difficulty": 2,
+    "nudge": "Ask how the information was gathered firsthand."
+  },
+  "1-core-020": {
+    "difficulty": 2,
+    "nudge": "Consider what kind of evidence can capture personal reasons."
+  },
+  "1-core-021": {
+    "difficulty": 1,
+    "nudge": "Compare descriptions with numerical measurements."
+  },
+  "1-core-022": {
+    "difficulty": 1,
+    "nudge": "Look for an observation expressed as a measurable quantity."
+  },
+  "1-core-023": {
+    "difficulty": 2,
+    "nudge": "Separate collecting an image from locating a receiver or analyzing layers."
+  },
+  "1-core-024": {
+    "difficulty": 1,
+    "nudge": "Ask which tool measures position rather than comparing patterns."
+  },
+  "1-core-025": {
+    "difficulty": 2,
+    "nudge": "Focus on what the planner does with several kinds of information together."
+  },
+  "1-core-026": {
+    "difficulty": 3,
+    "nudge": "Identify the job performed at each step separately."
+  },
+  "1-core-027": {
+    "difficulty": 1,
+    "nudge": "Think about which source systematically counts a population."
+  },
+  "1-core-028": {
+    "difficulty": 2,
+    "nudge": "Notice who contributes the information and whether participation is voluntary."
+  },
+  "1-core-029": {
+    "difficulty": 2,
+    "nudge": "Look for measurements or mapping derived from photographs."
+  },
+  "1-core-031": {
+    "difficulty": 2,
+    "nudge": "Focus on what visible evidence is being interpreted."
+  },
+  "1-core-033": {
+    "difficulty": 3,
+    "nudge": "Connect the planning goal with the evidence needed to locate a useful site."
+  },
+  "1-core-034": {
+    "difficulty": 2,
+    "nudge": "Think about which relationships could influence a location decision."
+  },
+  "1-core-035": {
+    "difficulty": 2,
+    "nudge": "Distinguish current geographic information from a map’s fixed appearance."
+  },
+  "1-core-036": {
+    "difficulty": 3,
+    "nudge": "Work backward from what people need to leave the affected area safely."
+  },
+  "1-core-037": {
+    "difficulty": 3,
+    "nudge": "Compare straight-line distance with how the actual trip works."
+  },
+  "1-core-038": {
+    "difficulty": 3,
+    "nudge": "Separate a shared spatial pattern from a tested explanation for it."
+  },
+  "1-core-039": {
+    "difficulty": 2,
+    "nudge": "Separate the field of study from one positioning device or one map."
+  },
+  "1-core-040": {
+    "difficulty": 2,
+    "nudge": "Look for an explanation that allows both social patterns and individual differences."
+  },
+  "1-core-042": {
+    "difficulty": 2,
+    "nudge": "Focus on the personal meanings people attach to their surroundings."
+  },
+  "1-core-043": {
+    "difficulty": 1,
+    "nudge": "Ask whether the location depends on another place for its description."
+  },
+  "1-core-044": {
+    "difficulty": 2,
+    "nudge": "Ask whether the clue describes the place itself or a connection beyond it."
+  },
+  "1-core-045": {
+    "difficulty": 1,
+    "nudge": "Think about the characteristics that give one location its identity."
+  },
+  "1-core-046": {
+    "difficulty": 1,
+    "nudge": "Focus on the arrangement being studied."
+  },
+  "1-core-047": {
+    "difficulty": 2,
+    "nudge": "Describe the spacing of the points before choosing a label."
+  },
+  "1-core-048": {
+    "difficulty": 2,
+    "nudge": "Picture the spacing between the locations."
+  },
+  "1-core-049": {
+    "difficulty": 2,
+    "nudge": "Sketch the arrangement described by the corridor."
+  },
+  "1-core-050": {
+    "difficulty": 3,
+    "nudge": "Distinguish describing a pattern from explaining why it formed."
+  },
+  "1-core-051": {
+    "difficulty": 1,
+    "nudge": "Distinguish a place’s name from its physical traits and connections."
+  },
+  "1-core-052": {
+    "difficulty": 1,
+    "nudge": "Consider the relationship between connection points and links."
+  },
+  "1-core-053": {
+    "difficulty": 2,
+    "nudge": "Focus on how interaction changes as separation grows."
+  },
+  "1-core-054": {
+    "difficulty": 1,
+    "nudge": "Choose the definition that needs both a count and an area."
+  },
+  "1-core-055": {
+    "difficulty": 2,
+    "nudge": "Compare how much time distance adds to the interaction."
+  },
+  "1-core-056": {
+    "difficulty": 3,
+    "nudge": "Check what stays constant before deciding which measure changes."
+  },
+  "1-core-057": {
+    "difficulty": 3,
+    "nudge": "Think about access to a connection as well as distance."
+  },
+  "1-core-058": {
+    "difficulty": 2,
+    "nudge": "Identify whether the people carrying the trait move or whether it spreads to new adopters in place."
+  },
+  "1-core-061": {
+    "difficulty": 1,
+    "nudge": "Identify how much choice the claim allows human societies."
+  },
+  "1-core-062": {
+    "difficulty": 1,
+    "nudge": "Compare environmental limits with the choices people can make."
+  },
+  "1-core-063": {
+    "difficulty": 3,
+    "nudge": "Notice what is held similar and what differs between the two places."
+  },
+  "1-core-065": {
+    "difficulty": 2,
+    "nudge": "Think about how knowledge and needs affect the usefulness of a material."
+  },
+  "1-core-066": {
+    "difficulty": 2,
+    "nudge": "Ask whether the returning supply is still usable."
+  },
+  "1-core-067": {
+    "difficulty": 1,
+    "nudge": "Consider the time needed for the resource to form again."
+  },
+  "1-core-068": {
+    "difficulty": 2,
+    "nudge": "Connect social needs and cultural consumption choices."
+  },
+  "1-core-069": {
+    "difficulty": 2,
+    "nudge": "Focus on the deliberate physical alteration of the landscape."
+  },
+  "1-core-070": {
+    "difficulty": 1,
+    "nudge": "Use living versus nonliving as the dividing idea."
+  },
+  "1-core-071": {
+    "difficulty": 1,
+    "nudge": "Include both present needs and the effects on later generations."
+  },
+  "1-core-072": {
+    "difficulty": 1,
+    "nudge": "Consider the different kinds of consequences named in the project review."
+  },
+  "1-core-073": {
+    "difficulty": 2,
+    "nudge": "Follow how the decision treats costs and prices."
+  },
+  "1-core-074": {
+    "difficulty": 2,
+    "nudge": "Name the system containing the river and the system containing the fish."
+  },
+  "1-core-075": {
+    "difficulty": 1,
+    "nudge": "Identify the geographic extent of the study."
+  },
+  "1-core-076": {
+    "difficulty": 2,
+    "nudge": "Choose a process connecting places across the world."
+  },
+  "1-core-077": {
+    "difficulty": 2,
+    "nudge": "Identify the units being compared, rather than the topic alone."
+  },
+  "1-core-078": {
+    "difficulty": 2,
+    "nudge": "Look for the combination of global reach and local adjustment."
+  },
+  "1-core-079": {
+    "difficulty": 3,
+    "nudge": "Compare a group summary with what is known about each member."
+  },
+  "1-core-080": {
+    "difficulty": 3,
+    "nudge": "Ask what a closer view could show that a larger-area summary hides."
+  },
+  "1-core-081": {
+    "difficulty": 3,
+    "nudge": "Distinguish a map’s display ratio from the units used in a study."
+  },
+  "1-core-083": {
+    "difficulty": 3,
+    "nudge": "Consider what gets included when the area of analysis expands."
+  },
+  "1-core-084": {
+    "difficulty": 3,
+    "nudge": "Separate the underlying idea from the exact product that first carried it."
+  },
+  "1-core-085": {
+    "difficulty": 1,
+    "nudge": "Identify the origin rather than a later destination."
+  },
+  "1-core-087": {
+    "difficulty": 1,
+    "nudge": "Identify the basis used to draw the region."
+  },
+  "1-core-088": {
+    "difficulty": 2,
+    "nudge": "Look for what connects the surrounding area to its center."
+  },
+  "1-core-089": {
+    "difficulty": 2,
+    "nudge": "Ask what kind of evidence makes the boundary meaningful to people."
+  },
+  "1-core-090": {
+    "difficulty": 2,
+    "nudge": "Connect visible human changes with the natural setting."
+  },
+  "1-core-092": {
+    "difficulty": 2,
+    "nudge": "Include ideas, social life, and material needs in the definition."
+  },
+  "1-core-093": {
+    "difficulty": 2,
+    "nudge": "Notice that the trait remains at its origin while reaching more adopters."
+  },
+  "1-core-094": {
+    "difficulty": 2,
+    "nudge": "Consider whether a place must belong to only one kind of region."
+  },
+  "1-core-095": {
+    "difficulty": 2,
+    "nudge": "Picture how a gradual change would appear on a map."
+  },
+  "1-core-096": {
+    "difficulty": 2,
+    "nudge": "Follow the person-to-person chain rather than looking for a leader."
+  },
+  "1-core-097": {
+    "difficulty": 3,
+    "nudge": "Trace how a new connection could change the area linked to the center."
+  },
+  "1-core-098": {
+    "difficulty": 2,
+    "nudge": "Focus on the similarity of landscapes rather than the number of people."
+  },
+  "1-core-099": {
+    "difficulty": 1,
+    "nudge": "Look for business operations in more than one country."
+  },
+  "1-core-100": {
+    "difficulty": 2,
+    "nudge": "Trace whether influence and status guide the order of adoption."
+  },
+  "2-core-001": {
+    "difficulty": 1,
+    "nudge": "Picture the pattern of dots on a population map."
+  },
+  "2-core-002": {
+    "difficulty": 1,
+    "nudge": "Recall how this term is used when describing where people live."
+  },
+  "2-core-003": {
+    "difficulty": 2,
+    "nudge": "Think about the everyday needs a permanent settlement must meet."
+  },
+  "2-core-004": {
+    "difficulty": 2,
+    "nudge": "Look at what the soil and climate details are describing."
+  },
+  "2-core-005": {
+    "difficulty": 2,
+    "nudge": "Try sketching the town and the connections mentioned."
+  },
+  "2-core-006": {
+    "difficulty": 3,
+    "nudge": "Compare what the average summarizes with what the local example describes."
+  },
+  "2-core-007": {
+    "difficulty": 1,
+    "nudge": "Check what the map has resized before interpreting its shapes."
+  },
+  "2-core-008": {
+    "difficulty": 1,
+    "nudge": "Check the numerator and denominator in the wording."
+  },
+  "2-core-009": {
+    "difficulty": 2,
+    "nudge": "Ask which denominator fits the pressure being studied."
+  },
+  "2-core-010": {
+    "difficulty": 1,
+    "nudge": "Identify the group represented in the numerator."
+  },
+  "2-core-011": {
+    "difficulty": 3,
+    "nudge": "List what stays the same and what changes before comparing the measures."
+  },
+  "2-core-012": {
+    "difficulty": 2,
+    "nudge": "Write the two quantities with their units before working."
+  },
+  "2-core-013": {
+    "difficulty": 1,
+    "nudge": "Separate the event being counted from the population used as its base."
+  },
+  "2-core-014": {
+    "difficulty": 1,
+    "nudge": "Pay attention to both the event and the rate's reference group."
+  },
+  "2-core-015": {
+    "difficulty": 1,
+    "nudge": "Sort the processes in the choices by how they change a population."
+  },
+  "2-core-016": {
+    "difficulty": 2,
+    "nudge": "Translate the comparison of the two rates into a plain-language statement."
+  },
+  "2-core-017": {
+    "difficulty": 2,
+    "nudge": "Keep track of the rate units requested at the end."
+  },
+  "2-core-018": {
+    "difficulty": 1,
+    "nudge": "Notice the unit in which each measure is expressed."
+  },
+  "2-core-019": {
+    "difficulty": 1,
+    "nudge": "Check the reference group rather than just the event in the rate's name."
+  },
+  "2-core-020": {
+    "difficulty": 2,
+    "nudge": "Imagine two populations beginning at the same size."
+  },
+  "2-core-021": {
+    "difficulty": 2,
+    "nudge": "Trace the generation as it moves through the age groups."
+  },
+  "2-core-022": {
+    "difficulty": 3,
+    "nudge": "Ask what else, besides medical care, could affect an overall population rate."
+  },
+  "2-core-023": {
+    "difficulty": 1,
+    "nudge": "Picture the labels on the graph's axes."
+  },
+  "2-core-024": {
+    "difficulty": 2,
+    "nudge": "Check which ages the lowest part of the graph represents."
+  },
+  "2-core-025": {
+    "difficulty": 3,
+    "nudge": "Separate what the bars show from possible explanations for their shape."
+  },
+  "2-core-026": {
+    "difficulty": 2,
+    "nudge": "Picture which services this age mix would use over the next few years."
+  },
+  "2-core-027": {
+    "difficulty": 2,
+    "nudge": "Match the services to the life stage emphasized in the prompt."
+  },
+  "2-core-028": {
+    "difficulty": 2,
+    "nudge": "Compare the sizes of the three broad age groups, not just one group."
+  },
+  "2-core-029": {
+    "difficulty": 3,
+    "nudge": "Look beyond the total ratio and consider who makes up each population."
+  },
+  "2-core-030": {
+    "difficulty": 2,
+    "nudge": "Describe the bar's size before guessing what caused it."
+  },
+  "2-core-031": {
+    "difficulty": 2,
+    "nudge": "Write the ratio in words before interpreting it."
+  },
+  "2-core-032": {
+    "difficulty": 2,
+    "nudge": "Connect the town's main function with the age group in the question."
+  },
+  "2-core-033": {
+    "difficulty": 1,
+    "nudge": "Recall the main variables shown on this model's graph."
+  },
+  "2-core-034": {
+    "difficulty": 1,
+    "nudge": "Picture the model near the beginning of its timeline."
+  },
+  "2-core-035": {
+    "difficulty": 1,
+    "nudge": "Place the two rate trends on a rough sketch of the model."
+  },
+  "2-core-036": {
+    "difficulty": 2,
+    "nudge": "Trace which demographic change the proposed improvement affects first."
+  },
+  "2-core-037": {
+    "difficulty": 1,
+    "nudge": "Track both rates instead of using the word growth alone."
+  },
+  "2-core-038": {
+    "difficulty": 2,
+    "nudge": "Think through how each change might affect decisions about having children."
+  },
+  "2-core-039": {
+    "difficulty": 1,
+    "nudge": "Picture the model near the later part of its timeline."
+  },
+  "2-core-040": {
+    "difficulty": 1,
+    "nudge": "Read the relationship between the two rates carefully."
+  },
+  "2-core-041": {
+    "difficulty": 3,
+    "nudge": "Compare the levels of the rates as well as the size of the gap."
+  },
+  "2-core-042": {
+    "difficulty": 3,
+    "nudge": "Separate the rate's direction of change from its sign."
+  },
+  "2-core-043": {
+    "difficulty": 3,
+    "nudge": "Examine the assumption the student adds to the model."
+  },
+  "2-core-044": {
+    "difficulty": 2,
+    "nudge": "Read the two rate columns together for each row."
+  },
+  "2-core-045": {
+    "difficulty": 2,
+    "nudge": "Identify the policy's intended outcome before classifying it."
+  },
+  "2-core-046": {
+    "difficulty": 2,
+    "nudge": "Start with the program's goal rather than the method it uses."
+  },
+  "2-core-047": {
+    "difficulty": 2,
+    "nudge": "Think about which decisions the changes make possible."
+  },
+  "2-core-048": {
+    "difficulty": 3,
+    "nudge": "Place each policy's likely effects on a timeline."
+  },
+  "2-core-049": {
+    "difficulty": 1,
+    "nudge": "Recall the two trends being compared in the original argument."
+  },
+  "2-core-050": {
+    "difficulty": 1,
+    "nudge": "Compare the scope of this view with the earlier argument."
+  },
+  "2-core-051": {
+    "difficulty": 1,
+    "nudge": "Recall the kind of response this argument emphasizes."
+  },
+  "2-core-052": {
+    "difficulty": 3,
+    "nudge": "Think about what a fair comparison of a population's situation would require."
+  },
+  "2-core-053": {
+    "difficulty": 1,
+    "nudge": "Recall which kinds of change are central to this model."
+  },
+  "2-core-054": {
+    "difficulty": 1,
+    "nudge": "Picture the earliest part of the sequence."
+  },
+  "2-core-055": {
+    "difficulty": 2,
+    "nudge": "Trace how changes in living conditions could affect exposure and survival."
+  },
+  "2-core-056": {
+    "difficulty": 2,
+    "nudge": "Think about how the mix of health needs changes across a lifetime."
+  },
+  "2-core-057": {
+    "difficulty": 1,
+    "nudge": "Focus on what is being delayed in the phrase."
+  },
+  "2-core-058": {
+    "difficulty": 2,
+    "nudge": "Consider how a health threat could return or spread after earlier progress."
+  },
+  "2-core-059": {
+    "difficulty": 2,
+    "nudge": "Separate a clue from a complete explanation."
+  },
+  "2-core-060": {
+    "difficulty": 2,
+    "nudge": "Focus on the difficulty actually described."
+  },
+  "2-core-061": {
+    "difficulty": 2,
+    "nudge": "Follow the person's movement through a full day."
+  },
+  "2-core-062": {
+    "difficulty": 2,
+    "nudge": "Describe the move once from each country's viewpoint."
+  },
+  "2-core-063": {
+    "difficulty": 2,
+    "nudge": "Compare the two flows before naming the overall balance."
+  },
+  "2-core-064": {
+    "difficulty": 1,
+    "nudge": "Think about whose viewpoint the concept uses."
+  },
+  "2-core-065": {
+    "difficulty": 2,
+    "nudge": "Identify the geographic boundary relevant to the move."
+  },
+  "2-core-066": {
+    "difficulty": 2,
+    "nudge": "Label each factor separately before combining the pair."
+  },
+  "2-core-067": {
+    "difficulty": 2,
+    "nudge": "Track the reason for leaving and where the person goes."
+  },
+  "2-core-068": {
+    "difficulty": 2,
+    "nudge": "Follow the route relative to the country's boundaries."
+  },
+  "2-core-069": {
+    "difficulty": 2,
+    "nudge": "Locate the person within the protection process."
+  },
+  "2-core-070": {
+    "difficulty": 2,
+    "nudge": "Consider how much choice each person has about leaving."
+  },
+  "2-core-071": {
+    "difficulty": 1,
+    "nudge": "Recall the broad pattern rather than an exception."
+  },
+  "2-core-072": {
+    "difficulty": 1,
+    "nudge": "Recall the broad pattern rather than an exception."
+  },
+  "2-core-073": {
+    "difficulty": 2,
+    "nudge": "Keep the distance fixed while considering the changed city sizes."
+  },
+  "2-core-074": {
+    "difficulty": 2,
+    "nudge": "Identify which model variable differs between the destinations."
+  },
+  "2-core-075": {
+    "difficulty": 2,
+    "nudge": "Consider the journey as well as the destination."
+  },
+  "2-core-076": {
+    "difficulty": 2,
+    "nudge": "Track how the person's plan changes before arrival."
+  },
+  "2-core-077": {
+    "difficulty": 2,
+    "nudge": "Follow the sequence of moves rather than looking only at the final city."
+  },
+  "2-core-078": {
+    "difficulty": 2,
+    "nudge": "Look at what connects the earlier and later movers."
+  },
+  "2-core-079": {
+    "difficulty": 3,
+    "nudge": "Line up the two models at the stage named."
+  },
+  "2-core-080": {
+    "difficulty": 3,
+    "nudge": "Compare the model's earlier and later patterns."
+  },
+  "2-core-081": {
+    "difficulty": 2,
+    "nudge": "Identify the scale of the move within the country's geography."
+  },
+  "2-core-082": {
+    "difficulty": 2,
+    "nudge": "Check how the origin and destination fit within the larger region."
+  },
+  "2-core-083": {
+    "difficulty": 2,
+    "nudge": "Examine each factor from the perspective of the destination."
+  },
+  "2-core-084": {
+    "difficulty": 1,
+    "nudge": "Picture where residents start and where they end up."
+  },
+  "2-core-085": {
+    "difficulty": 2,
+    "nudge": "Place both endpoints on a simple urban-rural sketch."
+  },
+  "2-core-086": {
+    "difficulty": 2,
+    "nudge": "Track which side gains residents and which side loses them."
+  },
+  "2-core-087": {
+    "difficulty": 2,
+    "nudge": "Connect the changing locations of opportunity with the likely direction of movement."
+  },
+  "2-core-088": {
+    "difficulty": 2,
+    "nudge": "Follow who sends the payment and who receives it."
+  },
+  "2-core-089": {
+    "difficulty": 2,
+    "nudge": "Notice the skills of the people leaving as well as the direction of movement."
+  },
+  "2-core-090": {
+    "difficulty": 1,
+    "nudge": "Consider the need the host country is trying to meet."
+  },
+  "2-core-091": {
+    "difficulty": 2,
+    "nudge": "Track what happens to the original travel plan."
+  },
+  "2-core-092": {
+    "difficulty": 3,
+    "nudge": "Classify each factor by the role it plays at that point in the journey."
+  },
+  "2-core-093": {
+    "difficulty": 2,
+    "nudge": "Look for the principle the government uses to choose among applicants."
+  },
+  "2-core-094": {
+    "difficulty": 1,
+    "nudge": "Focus on the selection rule rather than a numerical limit."
+  },
+  "2-core-095": {
+    "difficulty": 1,
+    "nudge": "Compare what changed in the selection system."
+  },
+  "2-core-096": {
+    "difficulty": 1,
+    "nudge": "Recall the two parts of the policy package."
+  },
+  "2-core-097": {
+    "difficulty": 3,
+    "nudge": "Trace how the rule and the social network can work together."
+  },
+  "2-core-098": {
+    "difficulty": 2,
+    "nudge": "Read the status of the stay as carefully as the movement itself."
+  },
+  "2-core-099": {
+    "difficulty": 3,
+    "nudge": "Consider the different effects together before judging the overall situation."
+  },
+  "2-core-100": {
+    "difficulty": 3,
+    "nudge": "Compare the region's role at the two points in time."
+  },
+  "3a-core-001": {
+    "difficulty": 2,
+    "nudge": "Identify the unit of behavior described before matching it to a term."
+  },
+  "3a-core-002": {
+    "difficulty": 1,
+    "nudge": "Compare the scope of the definitions rather than relying on the familiar wording."
+  },
+  "3a-core-003": {
+    "difficulty": 2,
+    "nudge": "Separate the question’s main emphasis from other things the celebration might also do."
+  },
+  "3a-core-004": {
+    "difficulty": 2,
+    "nudge": "Sort the examples into kinds before matching them to the definition."
+  },
+  "3a-core-005": {
+    "difficulty": 2,
+    "nudge": "Apply the definition to one landscape feature at a time."
+  },
+  "3a-core-006": {
+    "difficulty": 2,
+    "nudge": "Separate the place being named from the movement described around it."
+  },
+  "3a-core-007": {
+    "difficulty": 1,
+    "nudge": "Compare how each practice is maintained and reaches people."
+  },
+  "3a-core-008": {
+    "difficulty": 1,
+    "nudge": "Consider the scale and channels of circulation in each pattern."
+  },
+  "3a-core-009": {
+    "difficulty": 2,
+    "nudge": "Describe each example on its own before comparing them."
+  },
+  "3a-core-010": {
+    "difficulty": 1,
+    "nudge": "Picture how each distribution would appear on a map."
+  },
+  "3a-core-011": {
+    "difficulty": 2,
+    "nudge": "Trace the sequence from the first location to the second."
+  },
+  "3a-core-012": {
+    "difficulty": 2,
+    "nudge": "Sketch the order in which the trend reaches its users."
+  },
+  "3a-core-013": {
+    "difficulty": 2,
+    "nudge": "Follow the sequence of interactions rather than the video’s content."
+  },
+  "3a-core-014": {
+    "difficulty": 2,
+    "nudge": "Track the idea from its earlier use to its later use."
+  },
+  "3a-core-016": {
+    "difficulty": 2,
+    "nudge": "Work out each case independently before matching a paired answer."
+  },
+  "3a-core-017": {
+    "difficulty": 2,
+    "nudge": "Compare the group at the beginning and end of the change."
+  },
+  "3a-core-018": {
+    "difficulty": 2,
+    "nudge": "Consider the community’s earlier practices alongside its newer ones."
+  },
+  "3a-core-019": {
+    "difficulty": 1,
+    "nudge": "Identify the process described by each definition before choosing."
+  },
+  "3a-core-022": {
+    "difficulty": 2,
+    "nudge": "Compare the activity before and after the changes described."
+  },
+  "3a-core-023": {
+    "difficulty": 3,
+    "nudge": "Keep the two observations in the stem separate before drawing a conclusion."
+  },
+  "3a-core-025": {
+    "difficulty": 1,
+    "nudge": "Define the category for yourself before looking at the lists."
+  },
+  "3a-core-026": {
+    "difficulty": 2,
+    "nudge": "Match the evidence in the sentence to the kind of influence being asked about."
+  },
+  "3a-core-027": {
+    "difficulty": 2,
+    "nudge": "Account for both examples instead of drawing a conclusion from just one."
+  },
+  "3a-core-028": {
+    "difficulty": 1,
+    "nudge": "Recall the relationship the term names, not just its association with food."
+  },
+  "3a-core-029": {
+    "difficulty": 2,
+    "nudge": "Distinguish the reason for the food practice from the practice itself."
+  },
+  "3a-core-030": {
+    "difficulty": 2,
+    "nudge": "Describe the relationship between the organization and its setting in your own words."
+  },
+  "3a-core-031": {
+    "difficulty": 2,
+    "nudge": "Examine the purpose of the residents’ actions before labeling the pattern."
+  },
+  "3a-core-032": {
+    "difficulty": 2,
+    "nudge": "Compare the places as a set rather than analyzing only one town."
+  },
+  "3a-core-033": {
+    "difficulty": 3,
+    "nudge": "Explain each row first, then look for a conclusion that covers the whole table."
+  },
+  "3a-core-036": {
+    "difficulty": 3,
+    "nudge": "Treat the geographic comparison and the time comparison as two separate clues."
+  },
+  "3a-core-037": {
+    "difficulty": 2,
+    "nudge": "Classify each route on its own before pairing the labels."
+  },
+  "3a-core-039": {
+    "difficulty": 1,
+    "nudge": "Imagine what each pair would mean for someone trying to participate."
+  },
+  "3a-core-040": {
+    "difficulty": 2,
+    "nudge": "Identify the reason for each town’s situation independently."
+  },
+  "3a-core-041": {
+    "difficulty": 2,
+    "nudge": "Check which part of the access process the evidence describes."
+  },
+  "3a-core-042": {
+    "difficulty": 2,
+    "nudge": "Identify the spatial relationship the example asks you to interpret."
+  },
+  "3a-core-044": {
+    "difficulty": 2,
+    "nudge": "Focus on which part of the communication system the question is asking about."
+  },
+  "3a-core-045": {
+    "difficulty": 2,
+    "nudge": "Identify what is creating the barrier in this situation."
+  },
+  "3a-core-046": {
+    "difficulty": 3,
+    "nudge": "Link the source of the entertainment with the concern you are being asked to explain."
+  },
+  "3a-core-047": {
+    "difficulty": 3,
+    "nudge": "Consider how you would map the event from its beginning to its effects."
+  },
+  "3a-core-048": {
+    "difficulty": 2,
+    "nudge": "Judge each method by how it could support a conclusion about the claim."
+  },
+  "3a-core-049": {
+    "difficulty": 1,
+    "nudge": "Recall the pattern of exposure described by the term before choosing."
+  },
+  "3a-core-050": {
+    "difficulty": 3,
+    "nudge": "Ask what kind of reasoning could explain a pattern across communities."
+  },
+  "3a-core-051": {
+    "difficulty": 2,
+    "nudge": "Describe the change between the places before selecting a term."
+  },
+  "3a-core-052": {
+    "difficulty": 2,
+    "nudge": "Compare the direction of the cultural change with the wider context."
+  },
+  "3a-core-053": {
+    "difficulty": 2,
+    "nudge": "Consider what each change could mean for the practice over time."
+  },
+  "3a-core-054": {
+    "difficulty": 3,
+    "nudge": "Base your conclusion on both observations without adding assumptions."
+  },
+  "3a-core-055": {
+    "difficulty": 3,
+    "nudge": "Consider the relationship between a cultural message and a social expectation."
+  },
+  "3a-core-056": {
+    "difficulty": 1,
+    "nudge": "Identify the category being asked about before evaluating the pairs."
+  },
+  "3a-core-058": {
+    "difficulty": 2,
+    "nudge": "Translate the example into a broader geographic claim."
+  },
+  "3a-core-060": {
+    "difficulty": 1,
+    "nudge": "Trace one material through the process described by the term."
+  },
+  "3a-core-062": {
+    "difficulty": 1,
+    "nudge": "Recall the function named by the term before considering its other associations."
+  },
+  "3a-core-063": {
+    "difficulty": 2,
+    "nudge": "Compare the settings named in the stem before assigning a label."
+  },
+  "3a-core-064": {
+    "difficulty": 2,
+    "nudge": "Check the different features of language use given in the description."
+  },
+  "3a-core-065": {
+    "difficulty": 1,
+    "nudge": "Imagine a nested classification diagram and follow it from the outside inward."
+  },
+  "3a-core-066": {
+    "difficulty": 1,
+    "nudge": "Recall the organizing principle of the classification system."
+  },
+  "3a-core-068": {
+    "difficulty": 1,
+    "nudge": "Recall the broad comparison of families rather than an individual language."
+  },
+  "3a-core-069": {
+    "difficulty": 1,
+    "nudge": "Locate the named language in the lecture’s family map or tree in your mind."
+  },
+  "3a-core-070": {
+    "difficulty": 1,
+    "nudge": "Picture the world distribution map rather than focusing on a single country."
+  },
+  "3a-core-071": {
+    "difficulty": 1,
+    "nudge": "Check the family and the region separately within each pairing."
+  },
+  "3a-core-072": {
+    "difficulty": 1,
+    "nudge": "Use the language example and the broad region as two checks on the same classification."
+  },
+  "3a-core-073": {
+    "difficulty": 2,
+    "nudge": "Trace how the relationship between the communities could affect change over time."
+  },
+  "3a-core-074": {
+    "difficulty": 1,
+    "nudge": "Picture the family’s broad distribution on the world map."
+  },
+  "3a-core-077": {
+    "difficulty": 1,
+    "nudge": "Check each level of the classification separately."
+  },
+  "3a-core-078": {
+    "difficulty": 1,
+    "nudge": "Separate the reason for branch membership from a language’s modern uses."
+  },
+  "3a-core-079": {
+    "difficulty": 1,
+    "nudge": "Recall where the examples sit in the lecture’s branching diagram."
+  },
+  "3a-core-080": {
+    "difficulty": 1,
+    "nudge": "Place the subdivisions within the larger classification structure."
+  },
+  "3a-core-082": {
+    "difficulty": 1,
+    "nudge": "Identify the kind of relationship the term is asking you to describe."
+  },
+  "3a-core-084": {
+    "difficulty": 2,
+    "nudge": "Separate the change in the example from the basis of the classification."
+  },
+  "3a-core-085": {
+    "difficulty": 2,
+    "nudge": "Follow the sequence of people, places, and language use in the scenario."
+  },
+  "3a-core-086": {
+    "difficulty": 2,
+    "nudge": "Describe the change in who uses the language before naming the process."
+  },
+  "3a-core-087": {
+    "difficulty": 1,
+    "nudge": "Recall the proposed mechanism associated with the model."
+  },
+  "3a-core-088": {
+    "difficulty": 1,
+    "nudge": "Compare the mechanisms before deciding which fits the named model."
+  },
+  "3a-core-089": {
+    "difficulty": 2,
+    "nudge": "Identify who is making the decision and the setting in which it applies."
+  },
+  "3a-core-090": {
+    "difficulty": 2,
+    "nudge": "Focus on the setting and purpose of the language choice."
+  },
+  "3a-core-092": {
+    "difficulty": 2,
+    "nudge": "Classify the relationship between the speech varieties described."
+  },
+  "3a-core-093": {
+    "difficulty": 2,
+    "nudge": "Read what the map line represents before choosing its label."
+  },
+  "3a-core-095": {
+    "difficulty": 2,
+    "nudge": "Connect the historical movement with the later spatial pattern."
+  },
+  "3a-core-096": {
+    "difficulty": 3,
+    "nudge": "Consider how repeated exposure could affect everyday language choices."
+  },
+  "3a-core-097": {
+    "difficulty": 1,
+    "nudge": "Recall which features are compared when describing regional variation."
+  },
+  "3a-core-098": {
+    "difficulty": 2,
+    "nudge": "Trace the relationship between the situation and the change being explained."
+  },
+  "3a-core-099": {
+    "difficulty": 1,
+    "nudge": "Distinguish the variety’s role from other facts someone might know about it."
+  },
+  "3a-core-100": {
+    "difficulty": 3,
+    "nudge": "Think about what different communities and researchers might mean by the same label."
+  },
+  "3a-core-101": {
+    "difficulty": 1,
+    "nudge": "Recall the role described by the definition before assigning a term."
+  },
+  "3a-core-102": {
+    "difficulty": 2,
+    "nudge": "Translate the example into the role the language plays in that interaction."
+  },
+  "3a-core-103": {
+    "difficulty": 3,
+    "nudge": "Think across more than one period and more than one kind of connection."
+  },
+  "3a-core-104": {
+    "difficulty": 3,
+    "nudge": "Trace what the new relationships change for the people involved."
+  },
+  "3a-core-105": {
+    "difficulty": 1,
+    "nudge": "Check all the details in the description before matching it to a definition."
+  },
+  "3a-core-106": {
+    "difficulty": 2,
+    "nudge": "Compare the earlier situation with how the next generation uses the language."
+  },
+  "3a-core-107": {
+    "difficulty": 2,
+    "nudge": "Evaluate each situation separately before selecting a pair of labels."
+  },
+  "3a-core-109": {
+    "difficulty": 1,
+    "nudge": "Compare both categories along the same measure of language use."
+  },
+  "3a-core-110": {
+    "difficulty": 1,
+    "nudge": "Recall the criterion used to define the term before considering its everyday associations."
+  },
+  "3a-core-112": {
+    "difficulty": 1,
+    "nudge": "Identify the scale at which the term describes a pattern."
+  },
+  "3a-core-113": {
+    "difficulty": 3,
+    "nudge": "Consider the different purposes language can serve within the same community."
+  },
+  "3a-core-114": {
+    "difficulty": 2,
+    "nudge": "Relate the families’ choices to the conditions described in the question."
+  },
+  "3a-core-115": {
+    "difficulty": 2,
+    "nudge": "Follow the likely effect of each action into the next generation."
+  },
+  "3a-core-116": {
+    "difficulty": 2,
+    "nudge": "Describe the direction of change before assigning a term."
+  },
+  "3a-core-117": {
+    "difficulty": 2,
+    "nudge": "Connect the public policy in the example with its effects on the communities."
+  },
+  "3a-core-118": {
+    "difficulty": 2,
+    "nudge": "Match each policy to the stated goal before judging its effects."
+  },
+  "3a-core-119": {
+    "difficulty": 2,
+    "nudge": "Identify what the institution is doing before choosing a broader description."
+  },
+  "3a-core-120": {
+    "difficulty": 3,
+    "nudge": "Evaluate each strategy against both goals stated in the question."
+  },
+  "1-core-101": {
+    "difficulty": 1,
+    "nudge": "Separate human activities from natural processes."
+  },
+  "1-core-102": {
+    "difficulty": 2,
+    "nudge": "Compare navigation with the communication of geographic information."
+  },
+  "1-core-103": {
+    "difficulty": 2,
+    "nudge": "Separate the direction a line runs from the direction its coordinate measures."
+  },
+  "1-core-104": {
+    "difficulty": 1,
+    "nudge": "Think about a reference time rather than identical clocks."
+  },
+  "1-core-105": {
+    "difficulty": 2,
+    "nudge": "The same crossing reverses its calendar effect when the direction reverses."
+  },
+  "1-core-106": {
+    "difficulty": 2,
+    "nudge": "Look for the psychological basis of an action."
+  },
+  "1-core-107": {
+    "difficulty": 2,
+    "nudge": "Look for an effort to understand multiple perspectives on space."
+  },
+  "1-core-108": {
+    "difficulty": 2,
+    "nudge": "Look for a renewed effort to preserve or rebuild local distinctiveness."
+  },
+  "1-core-109": {
+    "difficulty": 2,
+    "nudge": "The order of adoption moves upward through the usual hierarchy."
+  },
+  "1-core-110": {
+    "difficulty": 1,
+    "nudge": "Abiotic systems contain nonliving matter."
+  }
+}

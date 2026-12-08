@@ -1,0 +1,3278 @@
+[
+  {
+    "id": "3a-core-001",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Habit",
+    "prompt": "A student repeats the same personal routine before studying. Which term describes this individual behavior?",
+    "hint": "Start with the scale: one person or a group?",
+    "explanation": "A habit is a repeated act by an individual. A custom is a repeated practice shared by a group.",
+    "choices": [
+      "Habit",
+      "Custom",
+      "Tradition",
+      "Mentifact"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        9,
+        15
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 9, 15",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p34#slide=id.p34"
+  },
+  {
+    "id": "3a-core-002",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Custom",
+    "prompt": "A group regularly follows the same shared practice. What makes this a custom rather than a habit?",
+    "hint": "The distinction is about who repeats the behavior.",
+    "explanation": "A custom is repeated by a group. It does not have to spread through media or have a known origin.",
+    "choices": [
+      "The practice began at a known hearth.",
+      "The practice is shared by a group.",
+      "The practice spreads through mass media.",
+      "The practice changes with each generation."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        9,
+        15
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 9, 15",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p34#slide=id.p34"
+  },
+  {
+    "id": "3a-core-003",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Tradition",
+    "prompt": "Which feature most clearly makes a practice a tradition?",
+    "hint": "Think about how the practice continues over time.",
+    "explanation": "A tradition is passed across generations. Group size alone does not make a new trend a tradition.",
+    "choices": [
+      "It is repeated by one person during a day.",
+      "It is promoted to a mass market for profit.",
+      "It is passed from one generation to another.",
+      "It is adopted recently by a large audience."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        15,
+        27
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 15, 27",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g2905d07accb_0_15#slide=id.g2905d07accb_0_15"
+  },
+  {
+    "id": "3a-core-004",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Mentifact",
+    "prompt": "Which is a mentifact?",
+    "hint": "Look for an idea rather than a physical object.",
+    "explanation": "Mentifacts are a culture’s ideas, values, knowledge, and beliefs. A building or tool is a physical expression of culture.",
+    "choices": [
+      "A building used for public ceremonies",
+      "A tool made from locally available wood",
+      "A road connecting two cultural hearths",
+      "A shared belief about proper behavior"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        9
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p34#slide=id.p34"
+  },
+  {
+    "id": "3a-core-005",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Cultural landscape",
+    "prompt": "Which observation gives the clearest evidence of a cultural landscape?",
+    "hint": "Look for visible human changes to the environment.",
+    "explanation": "The cultural landscape is the visible imprint of human activity on the physical environment. Housing, farms, signs, and roads can all reveal cultural choices.",
+    "choices": [
+      "Buildings and fields shaped by human activity",
+      "Rainfall patterns across a mountain range",
+      "Seasonal changes in an untouched wetland",
+      "The natural course of an unmodified river"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        10,
+        15
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 10, 15",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g140e48798a_0_5#slide=id.g140e48798a_0_5"
+  },
+  {
+    "id": "3a-core-006",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Cultural hearth",
+    "prompt": "In cultural geography, what is a hearth?",
+    "hint": "Trace a cultural trait back to its starting point.",
+    "explanation": "A hearth is a center of cultural origin or innovation. Diffusion describes the trait’s spread outward from that center.",
+    "choices": [
+      "An area where a language is disappearing",
+      "A place where an innovation originates",
+      "A boundary between two regional dialects",
+      "A region with identical housing materials"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        11
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 11",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-007",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Folk culture",
+    "prompt": "Which combination best describes the general pattern of folk culture in your slides?",
+    "hint": "Consider continuity, local connections, and scale.",
+    "explanation": "Folk culture tends to develop within smaller communities, reflect local conditions, and change gradually. These are general patterns rather than rules about every person in a community.",
+    "choices": [
+      "Commercial products, wide distribution, rapid change",
+      "Known corporations, mass audiences, frequent new trends",
+      "Local traditions, limited distribution, gradual change",
+      "Global networks, standardized products, fast communication"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        11,
+        16,
+        20
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 11, 16, 20",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-008",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Popular culture",
+    "prompt": "Which combination best describes popular culture?",
+    "hint": "Think about the audience and the way new trends spread.",
+    "explanation": "Popular culture reaches large audiences and often spreads quickly through commercial networks and electronic media. It can still show regional differences.",
+    "choices": [
+      "Small communities, oral traditions, strong geographic isolation",
+      "Local materials, anonymous origins, gradual transmission",
+      "Limited contact, regional customs, long-term continuity",
+      "Broad distribution, commercial production, rapid diffusion"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        11,
+        16,
+        20
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 11, 16, 20",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-009",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Origins of folk and popular culture",
+    "prompt": "How do the typical origins of folk and popular music differ?",
+    "hint": "Compare oral tradition with music created for sale.",
+    "explanation": "Folk songs often have anonymous origins and change as people pass them on. Popular music is commonly written by identifiable people and produced for a commercial audience.",
+    "choices": [
+      "Folk origins may be anonymous; popular authors are often known.",
+      "Folk authors are usually named; popular origins are usually anonymous.",
+      "Both usually begin as products of international corporations.",
+      "Both require a written record identifying their first performer."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        11,
+        27,
+        28
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 11, 27, 28",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-010",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Spatial patterns",
+    "prompt": "Which comparison best matches the spatial patterns described in the slides?",
+    "hint": "Distinguish diversity among local communities from wide distribution.",
+    "explanation": "Folk culture often has distinctive local clusters. Popular culture is distributed widely and can make distant places more similar, although preferences still vary.",
+    "choices": [
+      "Folk culture is globally uniform; popular culture is locally isolated.",
+      "Folk culture is locally clustered; popular culture is widely dispersed.",
+      "Both have the same traits in every place and at every time.",
+      "Both spread only where the physical environments are identical."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        20,
+        49
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 20, 49",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p39#slide=id.p39"
+  },
+  {
+    "id": "3a-core-011",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Relocation diffusion",
+    "prompt": "Families move to another country and continue their traditional celebrations there. Which process spread the custom?",
+    "hint": "Did the people carrying the custom move?",
+    "explanation": "Relocation diffusion occurs when people move and bring cultural traits with them. The key evidence is migration of the people practicing the custom.",
+    "choices": [
+      "Hierarchical diffusion",
+      "Contagious diffusion",
+      "Relocation diffusion",
+      "Stimulus diffusion"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        19
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 19",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-012",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Hierarchical diffusion",
+    "prompt": "A trend spreads from celebrities to their followers and then to a wider audience. Which diffusion pattern fits best?",
+    "hint": "Pay attention to influence and position in a social network.",
+    "explanation": "Hierarchical diffusion spreads through influential people or important centers. Friend-to-friend spread without that status hierarchy would be contagious diffusion.",
+    "choices": [
+      "Relocation diffusion",
+      "Stimulus diffusion",
+      "Contagious diffusion",
+      "Hierarchical diffusion"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        17,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 17, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-013",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Contagious diffusion",
+    "prompt": "Students share a video with friends, who share it with their friends. Which diffusion pattern does this illustrate?",
+    "hint": "The trait spreads through direct contacts without people moving.",
+    "explanation": "Contagious diffusion spreads through contact from person to person. Social media can support both contagious sharing and hierarchical spread from influential accounts.",
+    "choices": [
+      "Contagious diffusion",
+      "Relocation diffusion",
+      "Hierarchical diffusion",
+      "Stimulus diffusion"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        18,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 18, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_16#slide=id.g88141d1d4c_0_16"
+  },
+  {
+    "id": "3a-core-014",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Stimulus diffusion",
+    "prompt": "A community adopts the idea behind a cultural practice but changes its form to fit local customs. Which type of diffusion is this?",
+    "hint": "Look for an underlying idea spreading in a modified form.",
+    "explanation": "Stimulus diffusion spreads the underlying idea while the specific practice changes. The change in form is the clue, rather than the movement of its original users.",
+    "choices": [
+      "Relocation diffusion",
+      "Stimulus diffusion",
+      "Hierarchical diffusion",
+      "Contagious diffusion"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        57
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 57",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-015",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Expansion diffusion",
+    "prompt": "What distinguishes expansion diffusion from relocation diffusion?",
+    "hint": "Compare an idea gaining users with its users changing location.",
+    "explanation": "Expansion diffusion enlarges the area or population using a trait while it remains at its source. Relocation diffusion carries the trait with migrating people.",
+    "choices": [
+      "The original users carry the trait by moving to a new location.",
+      "A natural barrier separates the trait from its cultural hearth.",
+      "The trait spreads to more people while continuing at its origin.",
+      "A local group prevents the trait from reaching outside audiences."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        23,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 23, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-016",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Recognizing diffusion evidence",
+    "prompt": "Which comparison correctly identifies the two patterns in this table?",
+    "hint": "One case involves moving people. The other involves repeated contact.",
+    "explanation": "In A, migrants carry their custom to a new place, so the process is relocation diffusion. In B, a practice spreads through direct contacts, so it is contagious diffusion.",
+    "visual": {
+      "type": "table",
+      "caption": "Two ways a custom spreads",
+      "headers": [
+        "Case",
+        "Evidence"
+      ],
+      "rows": [
+        [
+          "A",
+          "Families move and practice their custom in a new home."
+        ],
+        [
+          "B",
+          "Neighbors adopt a practice after sharing it with one another."
+        ]
+      ]
+    },
+    "choices": [
+      "A: contagious; B: relocation",
+      "A: hierarchical; B: stimulus",
+      "A: stimulus; B: hierarchical",
+      "A: relocation; B: contagious"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        19,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 19, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-017",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Assimilation",
+    "prompt": "Which change most clearly illustrates cultural assimilation?",
+    "hint": "Focus on a group’s cultural resemblance to another group.",
+    "explanation": "Assimilation is the process of becoming more like another culture, often the dominant surrounding culture. Acculturation allows distinctive cultural features to remain while change occurs.",
+    "choices": [
+      "A group becomes increasingly similar to the surrounding culture.",
+      "A group adapts a global product to its own local preferences.",
+      "A group passes an inherited custom to its youngest members.",
+      "A group carries a traditional practice to a new destination."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        24,
+        38
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 24, 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g4269ea0d7d_0_0#slide=id.g4269ea0d7d_0_0"
+  },
+  {
+    "id": "3a-core-018",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Acculturation",
+    "prompt": "A community adopts some practices from another culture while retaining distinctive traditions. Which term fits best?",
+    "hint": "Notice that cultural change and continued distinctiveness occur together.",
+    "explanation": "Acculturation involves changes through contact while groups retain distinctive cultural features. The continuing traditions are the important evidence.",
+    "choices": [
+      "Assimilation",
+      "Acculturation",
+      "Relocation diffusion",
+      "Placelessness"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        24,
+        38
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 24, 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g4269ea0d7d_0_0#slide=id.g4269ea0d7d_0_0"
+  },
+  {
+    "id": "3a-core-019",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Adaptation",
+    "prompt": "In the culture-transmission slides, adaptation emphasizes which response to a new cultural setting?",
+    "hint": "Think about learning to function in a new cultural environment.",
+    "explanation": "The slides use adaptation for accepting and adjusting to a new culture as part of daily life. Focus on that process rather than memorizing a fixed number of generations.",
+    "choices": [
+      "Carrying an unchanged practice to a distant destination",
+      "Passing an inherited practice to the next generation",
+      "Adjusting to and accepting practices in the new setting",
+      "Identifying the original hearth of a cultural practice"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        24,
+        25
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 24, 25",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g4269ea0d7d_0_0#slide=id.g4269ea0d7d_0_0"
+  },
+  {
+    "id": "3a-core-020",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Folk music",
+    "prompt": "Which feature is most characteristic of folk music?",
+    "hint": "Consider how the music is passed on and what its lyrics describe.",
+    "explanation": "Folk music is often passed on orally and concerns daily life, life-cycle events, or the local environment. Its content can change as communities pass it between generations.",
+    "choices": [
+      "Commercial production of recordings for a large paying audience",
+      "Rapid promotion of new releases through global media networks",
+      "Standardized marketing of music by an identifiable corporation",
+      "Oral transmission of songs about familiar community experiences"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        27
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 27",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p43#slide=id.p43"
+  },
+  {
+    "id": "3a-core-021",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Popular music",
+    "prompt": "Why is commercial distribution important to the spread of popular music?",
+    "hint": "Connect the intended audience to production and promotion.",
+    "explanation": "Popular music is commonly created for sale or performance to paying audiences. Recording, marketing, and media networks help it reach people far beyond its hearth.",
+    "choices": [
+      "It connects identifiable performers with large paying audiences.",
+      "It keeps songs within one community through oral transmission.",
+      "It makes the music’s original authors difficult to identify.",
+      "It limits performances to events in the local agricultural cycle."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        28
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 28",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p44#slide=id.p44"
+  },
+  {
+    "id": "3a-core-022",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "From folk sport to popular sport",
+    "prompt": "What change best explains soccer’s transition from a folk custom to a popular sport?",
+    "hint": "Look for features that let the activity reach a mass audience.",
+    "explanation": "The soccer example shows how standardized rules, organized clubs, professional players, and wider communication can turn a local activity into popular culture. The process matters more than an exact date.",
+    "choices": [
+      "Unknown origins, local variations, and limited outside contact",
+      "Standardized rules, professional clubs, and wider communication",
+      "Local environmental ties, oral history, and geographic isolation",
+      "Small audiences, inherited customs, and resistance to new rules"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        32,
+        38
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 32, 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p45#slide=id.p45"
+  },
+  {
+    "id": "3a-core-023",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Regionalism",
+    "prompt": "A globally known sport is much more popular in some regions than in others. What does this show about popular culture?",
+    "hint": "Being widespread does not require being equally popular in every place.",
+    "explanation": "Regionalism means preferences vary across regions. A sport, food, or musical style can be popular culture and still have stronger support in particular places.",
+    "choices": [
+      "A popular activity must be equally common everywhere.",
+      "Regional variation proves that no diffusion has occurred.",
+      "Wide diffusion can coexist with regional preferences.",
+      "Only folk activities can develop geographic patterns."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        31,
+        35,
+        38
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 31, 35, 38",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_41#slide=id.g88141d1d4c_0_41"
+  },
+  {
+    "id": "3a-core-024",
+    "sectionId": "culture-foundations",
+    "topic": "Culture basics & diffusion",
+    "focus": "Change over time",
+    "prompt": "Which comparison best describes how folk and popular culture tend to change over time?",
+    "hint": "Think about inherited continuity compared with fads.",
+    "explanation": "Folk culture often emphasizes inherited practices and gradual change. Popular culture commonly changes rapidly as new fashions, products, and media trends replace earlier ones.",
+    "choices": [
+      "Folk practices turn over quickly; popular trends usually remain fixed.",
+      "Both depend on the same customs remaining unchanged for centuries.",
+      "Both change only when their original users migrate somewhere else.",
+      "Folk practices often persist; popular trends often turn over quickly."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        39,
+        45
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 39, 45",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-025",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Material culture",
+    "prompt": "Which set consists of the main forms of material culture emphasized in the slides?",
+    "hint": "Material culture concerns the physical things people use.",
+    "explanation": "Food, clothing, and shelter are everyday material needs whose forms vary culturally. Values and beliefs are mentifacts rather than physical objects.",
+    "choices": [
+      "Food, clothing, and shelter",
+      "Values, knowledge, and beliefs",
+      "Families, branches, and groups",
+      "Vocabulary, spelling, and pronunciation"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        10,
+        39
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 10, 39",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g140e48798a_0_5#slide=id.g140e48798a_0_5"
+  },
+  {
+    "id": "3a-core-026",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Folk clothing",
+    "prompt": "A traditional clothing style uses local materials and suits the local climate. Which influence does this best illustrate?",
+    "hint": "Connect the materials and design to local conditions.",
+    "explanation": "Folk clothing often reflects climate, available materials, and local work. The slides contrast this with popular clothing that often signals income and occupation.",
+    "choices": [
+      "Occupation is the only influence on clothing.",
+      "The physical environment shapes folk clothing.",
+      "Mass media creates all traditional clothing styles.",
+      "Global fashion removes differences in local dress."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        40,
+        44
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 40, 44",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p50#slide=id.p50"
+  },
+  {
+    "id": "3a-core-027",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Popular clothing",
+    "prompt": "Which factor most directly explains the popular-clothing examples of business suits and designer brands?",
+    "hint": "Consider what the clothing communicates about its wearer.",
+    "explanation": "The slides use suits and designer clothing to show the influence of occupation and income. Local climate still matters, but it is not the main explanation in these examples.",
+    "choices": [
+      "Local rainfall and soils",
+      "Household religious orientation",
+      "Occupation and income",
+      "Inherited oral music traditions"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        40,
+        43
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 40, 43",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p50#slide=id.p50"
+  },
+  {
+    "id": "3a-core-028",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Terroir",
+    "prompt": "What idea does terroir express in the food-preference slides?",
+    "hint": "Think about the connection between a food and the place that produces it.",
+    "explanation": "Terroir connects food to its local environment, including growing conditions and locally available resources. A taboo is a cultural restriction, while glocalization adapts a global product.",
+    "choices": [
+      "A global company changes its menu for local cultural preferences.",
+      "A social custom prohibits eating a particular plant or animal.",
+      "A local group abandons regional foods for standardized products.",
+      "Local environmental conditions help shape food characteristics."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        49,
+        50,
+        56
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 49, 50, 56",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_6#slide=id.g1ee2918e5a_0_6"
+  },
+  {
+    "id": "3a-core-029",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Food taboo",
+    "prompt": "Which situation best illustrates a food taboo?",
+    "hint": "Look for a cultural prohibition rather than a supply problem.",
+    "explanation": "A food taboo is a restriction rooted in social, cultural, or religious beliefs. Environmental limits can affect food choices too, but scarcity alone is not a taboo.",
+    "choices": [
+      "A religious custom restricts the consumption of a certain food.",
+      "A dry climate limits the amount of a crop that can be grown.",
+      "A store stops selling a food because its transport costs rise.",
+      "A restaurant changes a dish after local customers request it."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        54,
+        56
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 54, 56",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p55#slide=id.p55"
+  },
+  {
+    "id": "3a-core-030",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Glocalization",
+    "prompt": "A global restaurant changes its menu to fit local cultural preferences. Which term describes this?",
+    "hint": "A global product remains, but its local form changes.",
+    "explanation": "Glocalization adapts a global product or practice to local conditions. The business remains part of a global network while responding to local tastes or beliefs.",
+    "choices": [
+      "Neolocalism",
+      "Glocalization",
+      "Placelessness",
+      "Assimilation"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        49,
+        57,
+        58
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 49, 57, 58",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_6#slide=id.g1ee2918e5a_0_6"
+  },
+  {
+    "id": "3a-core-031",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Neolocalism",
+    "prompt": "Residents increasingly support regional foods and local producers to strengthen a distinctive local identity. Which term fits?",
+    "hint": "Look for renewed interest in the local or regional.",
+    "explanation": "Neolocalism is renewed interest in local identity and local products. Glocalization instead describes a global product adapted to a local market.",
+    "choices": [
+      "Glocalization",
+      "Placelessness",
+      "Neolocalism",
+      "Assimilation"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        45,
+        57
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 45, 57",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g173a2cc9e2b_0_7#slide=id.g173a2cc9e2b_0_7"
+  },
+  {
+    "id": "3a-core-032",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Placelessness",
+    "prompt": "The same chain stores and building designs make distant commercial areas look alike. Which concept best describes the result?",
+    "hint": "Ask what happens to the area’s distinctive local identity.",
+    "explanation": "Placelessness occurs when standardized landscapes weaken a place’s distinctive identity. The repeated appearance of chain businesses can produce this effect.",
+    "choices": [
+      "Neolocalism",
+      "Terroir",
+      "Acculturation",
+      "Placelessness"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        49,
+        57,
+        121
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 49, 57, 121",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_6#slide=id.g1ee2918e5a_0_6"
+  },
+  {
+    "id": "3a-core-033",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Folk housing influences",
+    "prompt": "Which conclusion is best supported by the housing evidence in this table?",
+    "hint": "There is evidence of more than one type of influence.",
+    "explanation": "The slides connect folk housing to local materials, climate, topography, and cultural beliefs. An explanation based only on climate or only on fashion leaves out part of the evidence.",
+    "visual": {
+      "type": "table",
+      "caption": "Evidence from two house designs",
+      "headers": [
+        "Feature",
+        "Reason for the feature"
+      ],
+      "rows": [
+        [
+          "Locally available building material",
+          "Available resources"
+        ],
+        [
+          "A doorway facing a sacred direction",
+          "Religious custom"
+        ]
+      ]
+    },
+    "choices": [
+      "Folk housing reflects both physical conditions and cultural beliefs.",
+      "Folk housing follows only the latest widely advertised building style.",
+      "Every house in the same climate must have an identical design.",
+      "Religious beliefs affect house design only after global media arrives."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        60,
+        62
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 60, 62",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p63#slide=id.p63"
+  },
+  {
+    "id": "3a-core-034",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Sacred spaces in houses",
+    "prompt": "A house’s orientation follows a community’s religious beliefs. What does this reveal about the cultural landscape?",
+    "hint": "Connect an intangible cultural idea to a visible design choice.",
+    "explanation": "A belief can shape a physical feature such as a doorway, room, or house orientation. This is a connection between mentifacts and the cultural landscape.",
+    "choices": [
+      "Building design depends only on climate and terrain.",
+      "Beliefs can influence the layout of physical structures.",
+      "Religious customs spread only through commercial media.",
+      "All communities assign the same meaning to directions."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        62,
+        63
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 62, 63",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p67#slide=id.p67"
+  },
+  {
+    "id": "3a-core-035",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Diffusion of folk housing",
+    "prompt": "Migrants carry their familiar house designs westward from earlier settlement areas. Which explanation fits this pattern?",
+    "hint": "The builders move and bring a design tradition with them.",
+    "explanation": "The slides connect the spread of U.S. folk house forms to migration routes. The central idea is relocation diffusion, rather than memorizing the layout of every named house type.",
+    "choices": [
+      "Housing styles arise only through contagious online sharing.",
+      "Housing styles require all regions to use identical materials.",
+      "Housing styles spread through relocation diffusion.",
+      "Housing styles spread only after their original hearth disappears."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        64,
+        65
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 64, 65",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p71#slide=id.p71"
+  },
+  {
+    "id": "3a-core-036",
+    "sectionId": "material-culture",
+    "topic": "Food, clothing & housing",
+    "focus": "Popular housing and time",
+    "prompt": "Popular housing styles can look similar across regions but change between decades. What best explains this?",
+    "hint": "Compare similarity across space with variation through time.",
+    "explanation": "Popular housing often reflects styles mass-produced by construction companies. Shared fashions can produce similar homes in distant regions, while the favored style changes over time.",
+    "choices": [
+      "Builders preserve one regional folk style without alteration.",
+      "Local climate changes to match each new architectural trend.",
+      "Every house design develops independently in an isolated village.",
+      "Builders follow widely shared styles that change over time."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        66,
+        67,
+        70
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 66, 67, 70",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p75#slide=id.p75"
+  },
+  {
+    "id": "3a-core-037",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Expansion diffusion patterns",
+    "prompt": "Which pair correctly matches both social-media patterns?",
+    "hint": "Compare a status-based network with direct peer contacts.",
+    "explanation": "A trend moving from an influential person to followers shows hierarchical diffusion. Repeated sharing among peers shows contagious diffusion. Both are forms of expansion diffusion.",
+    "visual": {
+      "type": "table",
+      "caption": "How a media trend reaches new users",
+      "headers": [
+        "Pattern",
+        "Route"
+      ],
+      "rows": [
+        [
+          "A",
+          "Influential performer → followers"
+        ],
+        [
+          "B",
+          "Friend → friend → friend"
+        ]
+      ]
+    },
+    "choices": [
+      "A: hierarchical; B: contagious",
+      "A: contagious; B: hierarchical",
+      "A: relocation; B: stimulus",
+      "A: stimulus; B: relocation"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        16,
+        18,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 16, 18, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-038",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Communication and diffusion speed",
+    "prompt": "Why do modern communications allow popular culture to spread more rapidly?",
+    "hint": "Consider the time needed for information to travel.",
+    "explanation": "Electronic communication shortens the time needed to share ideas over distance. It speeds diffusion without requiring the original users to migrate.",
+    "choices": [
+      "People must move to each place before others can adopt an idea.",
+      "People can share ideas across long distances with little delay.",
+      "Physical distance has become the only barrier to adopting a trait.",
+      "Each local group now develops its media practices without contact."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        84,
+        94,
+        96,
+        138
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 84, 94, 96, 138",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p88#slide=id.p88"
+  },
+  {
+    "id": "3a-core-039",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Access to popular culture",
+    "prompt": "Which combination is a major obstacle to accessing popular culture in the slides?",
+    "hint": "Access depends on being able to obtain both the message and the product.",
+    "explanation": "Limited income can prevent purchases, and limited media access can reduce exposure to trends. Widespread diffusion does not mean everyone has equal access.",
+    "choices": [
+      "High income and frequent contact with other regions",
+      "Reliable communications and widely available products",
+      "Low income and limited access to electronic media",
+      "International connections and plentiful leisure resources"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        20,
+        78
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 20, 78",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p39#slide=id.p39"
+  },
+  {
+    "id": "3a-core-040",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Different barriers to access",
+    "prompt": "One community cannot afford reliable internet service; another has websites blocked by its government. What is the best comparison?",
+    "hint": "Separate an economic obstacle from a political restriction.",
+    "explanation": "Popular culture can face economic, technological, and political barriers. Affordability and government censorship restrict access through different mechanisms.",
+    "choices": [
+      "Both cases show only a lack of interest in popular culture.",
+      "Both cases prove that physical distance prevents communication.",
+      "Both have unrestricted access once a cultural trait reaches a hearth.",
+      "Both have access barriers, but the causes are different."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        78,
+        86,
+        102
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 78, 86, 102",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-041",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Television diffusion",
+    "prompt": "What broad geographic pattern of television diffusion is emphasized in the lecture?",
+    "hint": "Focus on the direction of change, without memorizing years or ownership totals.",
+    "explanation": "The lecture shows television spreading from early centers in developed regions to wider global use. The concept is diffusion and changing access, rather than an exact historical count.",
+    "choices": [
+      "Early concentration in developed regions followed by wider adoption",
+      "Early concentration in isolated villages followed by urban rejection",
+      "Equal ownership across all world regions from the beginning",
+      "A fixed distribution that never changed after its initial invention"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        80,
+        82
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 80, 82",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p82#slide=id.p82"
+  },
+  {
+    "id": "3a-core-042",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Comparing communication technologies",
+    "prompt": "How does the diffusion of the internet and social media compare with television in the slides?",
+    "hint": "Compare the pace of diffusion as communication technology improves.",
+    "explanation": "The slides present newer electronic media as diffusing more quickly than television. Faster communication helps cultural traits reach new audiences sooner.",
+    "choices": [
+      "Newer media remained confined to their original cultural hearths.",
+      "Similar broad diffusion patterns occurred over shorter time spans.",
+      "Newer media spread only through the movement of their first users.",
+      "Television required no communication networks while newer media do."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        84,
+        87,
+        94
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 84, 87, 94",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p88#slide=id.p88"
+  },
+  {
+    "id": "3a-core-043",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Number versus global share",
+    "prompt": "What best explains the pattern in this table?",
+    "hint": "A place’s total can rise while its share of a growing world total falls.",
+    "explanation": "A region can gain users but account for a smaller share of all users if other regions grow faster. No calculation or exact national statistic is needed to understand that relationship.",
+    "visual": {
+      "type": "table",
+      "caption": "A qualitative pattern of media adoption",
+      "headers": [
+        "Measure for Region A",
+        "Change"
+      ],
+      "rows": [
+        [
+          "Number of users",
+          "Increasing"
+        ],
+        [
+          "Share of the world’s users",
+          "Decreasing"
+        ]
+      ]
+    },
+    "choices": [
+      "Region A must have fewer users than it had before.",
+      "No new users are joining the technology outside Region A.",
+      "Use elsewhere is growing faster than use in Region A.",
+      "Region A must have stopped all international communication."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        83,
+        85,
+        90
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 83, 85, 90",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p86#slide=id.p86"
+  },
+  {
+    "id": "3a-core-044",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Cell phones and infrastructure",
+    "prompt": "Why can cell phones expand communication access in places with limited wired infrastructure?",
+    "hint": "Compare the infrastructure needed to reach each household.",
+    "explanation": "Cellular networks can reach users without installing a wired telephone line to every home. Service, equipment, power, and affordability still affect access.",
+    "choices": [
+      "They can operate without any communication network being available.",
+      "They remove the need for income, electricity, and service access.",
+      "They guarantee that every government permits unrestricted media use.",
+      "They can connect through towers rather than household telephone lines."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        86
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 86",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g173a2cc9e2b_1_0#slide=id.g173a2cc9e2b_1_0"
+  },
+  {
+    "id": "3a-core-045",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Censorship",
+    "prompt": "A government blocks websites that criticize its policies. Which barrier to cultural diffusion does this illustrate?",
+    "hint": "The restriction is imposed on the message people can receive.",
+    "explanation": "Censorship can limit the electronic information and cultural messages people encounter. This is a political restriction, distinct from affordability or infrastructure problems.",
+    "choices": [
+      "Political control of access to information",
+      "A shortage of local building materials",
+      "A difference in regional food preferences",
+      "A lack of intergenerational language transmission"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        92,
+        102,
+        104
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 92, 102, 104",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g3a962a74d6_0_4#slide=id.g3a962a74d6_0_4"
+  },
+  {
+    "id": "3a-core-046",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Media influence",
+    "prompt": "Why might a country be concerned when most of its entertainment media comes from a few outside producers?",
+    "hint": "Think about who creates the messages and whose culture they reflect.",
+    "explanation": "The lecture raises concerns about outside media producers shaping values and portrayals. This can pressure local cultural traditions and influence how audiences understand other places.",
+    "choices": [
+      "Outside programs always preserve every local custom without change.",
+      "Outside values and viewpoints may become disproportionately influential.",
+      "Media ownership prevents cultural ideas from crossing any borders.",
+      "Imported programs remove all regional differences in viewers’ preferences."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        97,
+        100
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 97, 100",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p94#slide=id.p94"
+  },
+  {
+    "id": "3a-core-047",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Spatial dimensions of cyberattacks",
+    "prompt": "Why do cyberattacks have a geographic dimension even when no one physically crosses a border?",
+    "hint": "Consider the locations connected by a digital network.",
+    "explanation": "Digital networks connect attackers and affected systems in different places. Geography still matters to origins, targets, connections, and impacts even when information moves electronically.",
+    "choices": [
+      "An attack must affect only the neighborhood where its author lives.",
+      "An attack requires its author to relocate with every piece of data.",
+      "An attack can originate in one place and affect systems elsewhere.",
+      "An attack’s effects are determined only by the victim’s local climate."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        105,
+        106,
+        107,
+        110
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 105, 106, 107, 110",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_133#slide=id.g88141d1d4c_0_133"
+  },
+  {
+    "id": "3a-core-048",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Misinformation",
+    "prompt": "Which response best addresses the misinformation concern raised in the media slides?",
+    "hint": "Popularity and familiarity are different from evidence.",
+    "explanation": "False reports can diffuse quickly through media networks. Checking sources and evidence helps evaluate accuracy instead of relying on popularity or agreement.",
+    "choices": [
+      "Treat the number of shares as proof that a report is accurate.",
+      "Trust a report whenever its claims match the reader’s opinion.",
+      "Assume a familiar-looking headline confirms the report’s facts.",
+      "Check the source and compare its claims with reliable evidence."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        108,
+        110
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 108, 110",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_166#slide=id.g88141d1d4c_0_166"
+  },
+  {
+    "id": "3a-core-049",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Echo chamber",
+    "prompt": "What is an echo chamber in the social-media discussion?",
+    "hint": "Consider what happens when people mainly hear their own side.",
+    "explanation": "An echo chamber repeatedly reinforces existing views while limiting exposure to competing evidence. It can help misinformation continue circulating within a network.",
+    "choices": [
+      "Repeated exposure to viewpoints that reinforce existing beliefs",
+      "Regular contact with a balanced range of conflicting evidence",
+      "A cultural hearth where several unrelated languages originated",
+      "A boundary marking a regional difference in pronunciation"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        108
+      ]
+    },
+    "sourceLabel": "Culture lecture · slide 108",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g88141d1d4c_0_166#slide=id.g88141d1d4c_0_166"
+  },
+  {
+    "id": "3a-core-050",
+    "sectionId": "media-access",
+    "topic": "Media, access & connection",
+    "focus": "Rural and urban divergence",
+    "prompt": "Which explanation best accounts for the rural–urban media differences discussed in class?",
+    "hint": "Connect cultural preferences with differences in resources and technology.",
+    "explanation": "The lecture connects rural–urban differences to access, income, and viewing habits. These are regional patterns, not rules about every individual in either setting.",
+    "choices": [
+      "Every rural community chooses the same programs for the same reason.",
+      "Unequal access and different preferences can sustain regional differences.",
+      "Electronic communication prevents any regional cultural variation.",
+      "All urban and rural communities have identical resources and interests."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        98,
+        101,
+        113
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 98, 101, 113",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g3a962a74d6_0_120#slide=id.g3a962a74d6_0_120"
+  },
+  {
+    "id": "3a-core-051",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Cultural convergence",
+    "prompt": "Which change is an example of cultural convergence?",
+    "hint": "Convergence involves becoming more alike.",
+    "explanation": "Cultural convergence occurs when places or groups become more similar. Shared popular customs and uniform commercial landscapes can produce this pattern.",
+    "choices": [
+      "Nearby communities increasingly emphasize different traditions.",
+      "A minority language gains new speakers through local teaching.",
+      "Distant places increasingly adopt similar customs and landscapes.",
+      "Regional food producers replace identical national chain products."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        115,
+        121,
+        122
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 115, 121, 122",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-052",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Cultural divergence",
+    "prompt": "Which change most clearly illustrates cultural divergence?",
+    "hint": "Divergence emphasizes differences rather than increasing similarity.",
+    "explanation": "Cultural divergence involves maintaining or increasing cultural differences. It can occur even while communities remain connected to wider networks.",
+    "choices": [
+      "Distant towns replace local businesses with the same chains.",
+      "Media audiences everywhere adopt the same entertainment trend.",
+      "Regional housing designs are replaced by one national design.",
+      "Communities maintain or strengthen distinct cultural practices."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        115,
+        124,
+        128
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 115, 124, 128",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-053",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Challenges to folk culture",
+    "prompt": "Why can the rapid spread of popular culture threaten folk traditions?",
+    "hint": "Think about whether younger generations continue learning local practices.",
+    "explanation": "Folk traditions depend on people continuing to practice and transmit them. Popular culture can compete for attention, income, language use, and cultural identity.",
+    "choices": [
+      "New customs can displace the transmission of inherited local practices.",
+      "Greater communication guarantees that every tradition will be preserved.",
+      "Commercial products can spread only within isolated local communities.",
+      "Folk traditions can continue only when they have a known corporate author."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        116,
+        128
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 116, 128",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p102#slide=id.p102"
+  },
+  {
+    "id": "3a-core-054",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Continuity during cultural change",
+    "prompt": "People use smartphones while continuing to wear traditional clothing. What is the best interpretation?",
+    "hint": "A person can adopt one cultural feature without replacing every other feature.",
+    "explanation": "The class example shows cultural change and continuity together. Adopting new technology does not by itself prove complete assimilation or the disappearance of folk customs.",
+    "choices": [
+      "Using a smartphone proves that all earlier customs have disappeared.",
+      "Adopting a popular technology can coexist with cultural continuity.",
+      "Traditional clothing proves that no outside cultural contact occurs.",
+      "Popular technology can spread only after a community stops migrating."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        116,
+        118
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 116, 118",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p102#slide=id.p102"
+  },
+  {
+    "id": "3a-core-055",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Culture and gender roles",
+    "prompt": "Which conclusion best reflects the slides’ discussion of popular culture and gender?",
+    "hint": "Avoid assuming that all cultural change has the same social effect.",
+    "explanation": "The lecture discusses both challenges to traditional inequalities and inequalities promoted through popular culture. The effect depends on the particular messages and practices involved.",
+    "choices": [
+      "Popular culture always eliminates every form of gender inequality.",
+      "Folk practices have identical gender expectations in every community.",
+      "Cultural messages may challenge some inequalities while reinforcing others.",
+      "Changes in media access have no connection to ideas about gender roles."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        115,
+        116,
+        119
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 115, 116, 119",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-056",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Environmental impacts",
+    "prompt": "Which pair identifies the two main environmental challenges emphasized for popular culture?",
+    "hint": "Think about what consumption leaves behind and what it uses up.",
+    "explanation": "The slides emphasize pollution or alteration of landscapes and depletion of scarce natural resources. Mass consumption can increase both kinds of pressure.",
+    "choices": [
+      "Language revival and development of regional dialects",
+      "Anonymous hearths and transmission through oral traditions",
+      "Local food preferences and preservation of sacred spaces",
+      "Landscape pollution and depletion of scarce resources"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        121,
+        128
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 121, 128",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p103#slide=id.p103"
+  },
+  {
+    "id": "3a-core-057",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Uniform commercial landscapes",
+    "prompt": "Why do businesses often use similar designs for outlets in many places?",
+    "hint": "Consider why a customer might recognize a business far from home.",
+    "explanation": "Repeated designs help customers recognize a product or business. The same strategy can also create uniform landscapes and contribute to placelessness.",
+    "choices": [
+      "A recognizable design supports product and brand recognition.",
+      "A recognizable design guarantees the use of local folk materials.",
+      "A recognizable design preserves the unique identity of every town.",
+      "A recognizable design prevents customers from recognizing the brand."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        57,
+        121
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 57, 121",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g59d25cf0aa_0_0#slide=id.g59d25cf0aa_0_0"
+  },
+  {
+    "id": "3a-core-058",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Landscape modification",
+    "prompt": "A golf course in a dry area requires major land changes and substantial watering. Which issue does it best illustrate?",
+    "hint": "Connect a leisure preference to its land and water requirements.",
+    "explanation": "The golf-course example connects popular recreation to landscape modification and water demand. Understanding the resource pressure matters more than memorizing the course’s location.",
+    "choices": [
+      "Popular leisure activities are always independent of physical conditions.",
+      "Popular leisure activities can modify landscapes and strain resources.",
+      "Folk customs necessarily consume more water than popular activities.",
+      "Electronic diffusion eliminates the environmental costs of recreation."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        121,
+        122
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 121, 122",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p103#slide=id.p103"
+  },
+  {
+    "id": "3a-core-059",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Mass consumption",
+    "prompt": "How can the diffusion of resource-intensive popular customs increase environmental pressure?",
+    "hint": "Consider what happens to total demand when a custom gains many users.",
+    "explanation": "A widely adopted custom can create large demand for raw materials, energy, and animal products. Resource extraction and waste can affect places far from the consumers.",
+    "choices": [
+      "More users ensure that each product requires no additional resources.",
+      "Wider adoption confines environmental impacts to the original hearth.",
+      "More users increase demand for materials, energy, and animal products.",
+      "Wider adoption prevents extraction from affecting any other region."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        116,
+        120,
+        121
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 116, 120, 121",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.p102#slide=id.p102"
+  },
+  {
+    "id": "3a-core-060",
+    "sectionId": "culture-change",
+    "topic": "Cultural change & sustainability",
+    "focus": "Waste and recycling",
+    "prompt": "Why is recycling relevant to the sustainability concerns in the popular-culture slides?",
+    "hint": "Think of recycling as one response to waste rather than a complete solution.",
+    "explanation": "Recycling can recover useful materials and reduce some waste and demand for new resources. It does not remove every environmental effect of production and consumption.",
+    "choices": [
+      "It makes expanding consumption free of all environmental consequences.",
+      "It prevents popular products from diffusing beyond their original hearths.",
+      "It guarantees that every discarded product can be reused without loss.",
+      "It can recover materials and reduce some disposal and resource pressures."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "culture",
+      "slides": [
+        115,
+        126,
+        128
+      ]
+    },
+    "sourceLabel": "Culture lecture · slides 115, 126, 128",
+    "sourceUrl": "https://docs.google.com/presentation/d/1N8JxPHWiy37lsmDkyJekME-Rq4kVUS70FSj0Fev4gxk/edit?slide=id.g1ee2918e5a_0_12#slide=id.g1ee2918e5a_0_12"
+  },
+  {
+    "id": "3a-core-061",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Language",
+    "prompt": "Which definition best captures the geographic concept of language?",
+    "hint": "Think about how a group communicates meaning.",
+    "explanation": "A language is a shared system of communication. A written system is a literary tradition, while a dialect is a regional variation within a language.",
+    "choices": [
+      "A system of communication with meanings shared by its users",
+      "A set of place names recognized by a national government",
+      "A boundary separating two regional pronunciation patterns",
+      "A collection of customs passed through several generations"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        6,
+        9
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 6, 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-062",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Literary tradition",
+    "prompt": "What distinguishes a literary tradition from language in general?",
+    "hint": "Focus on the form in which communication is recorded.",
+    "explanation": "A literary tradition is a system of written communication. People can communicate through a language even when it does not have a literary tradition.",
+    "choices": [
+      "It establishes the legal language of a government.",
+      "It provides a system of written communication.",
+      "It identifies the most recent common language ancestor.",
+      "It marks the geographic edge of a regional dialect."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        6,
+        8,
+        9
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 6, 8, 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-063",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Institutional language",
+    "prompt": "A language is widely used in schools, government, work, and mass media. Which classification best fits these uses?",
+    "hint": "The evidence concerns use in formal institutions.",
+    "explanation": "An institutional language is used across formal settings such as education, government, work, and mass media. This describes its functions, rather than simply its number of speakers.",
+    "choices": [
+      "Vigorous language",
+      "Threatened language",
+      "Institutional language",
+      "Dying language"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        9
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-064",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Vigorous language",
+    "prompt": "All generations use a language in daily conversation, but it lacks a literary tradition. Which classification fits the lecture?",
+    "hint": "Combine everyday spoken use with the absence of a written tradition.",
+    "explanation": "The slides describe a vigorous language as used in daily life by people of all ages without a literary tradition. A dying language is no longer being passed to children.",
+    "choices": [
+      "Institutional language",
+      "Dying language",
+      "Extinct language",
+      "Vigorous language"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        9
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-065",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Language hierarchy",
+    "prompt": "Which sequence goes from the broadest ancestry category to an individual language?",
+    "hint": "The broadest category contains the others.",
+    "explanation": "A language family is divided into branches, which may be divided into groups and then individual languages. The categories describe increasingly recent and close relationships.",
+    "choices": [
+      "Family → branch → group → language",
+      "Group → family → branch → language",
+      "Branch → group → language → family",
+      "Language → family → group → branch"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        10,
+        11
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 10, 11",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-066",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Common ancestry",
+    "prompt": "What is the main basis for placing languages in the same language family?",
+    "hint": "Classification follows historical relationships.",
+    "explanation": "A language family groups languages related through a common ancestor. Sharing a country or having similar numbers of speakers does not establish that relationship.",
+    "choices": [
+      "Use within the same political boundaries",
+      "Evidence of a common ancestral language",
+      "Identical spelling of every modern word",
+      "Equal numbers of present-day speakers"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        10,
+        11
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 10, 11",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-067",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Language group",
+    "prompt": "Compared with a language family, a language group generally contains languages that share what?",
+    "hint": "Move from the broadest category toward closer relatives.",
+    "explanation": "Languages in a group share a relatively recent origin and similar grammar and vocabulary. Families describe older, broader ancestral relationships.",
+    "choices": [
+      "A less recent common origin and fewer similarities",
+      "The same legal status in every country where spoken",
+      "A more recent common origin and closer similarities",
+      "The same writing system without a historical relationship"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        10
+      ]
+    },
+    "sourceLabel": "Language lecture · slide 10",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-068",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Largest language families",
+    "prompt": "Which two language families are emphasized as the largest in your lecture?",
+    "hint": "Recall the families associated with much of Europe and with China.",
+    "explanation": "The lecture identifies Indo-European and Sino-Tibetan as the two largest families. Learn their broad distributions rather than a precise global percentage.",
+    "choices": [
+      "Afro-Asiatic and Niger-Congo",
+      "Austronesian and Turkic",
+      "Nilo-Saharan and Austro-Asiatic",
+      "Indo-European and Sino-Tibetan"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        12,
+        17,
+        27
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 12, 17, 27",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p39#slide=id.p39"
+  },
+  {
+    "id": "3a-core-069",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Sino-Tibetan distribution",
+    "prompt": "Mandarin and the major language patterns of China are associated with which language family?",
+    "hint": "Locate China in the lecture’s broad family-distribution pattern.",
+    "explanation": "Mandarin belongs to the Sino-Tibetan family. The lecture emphasizes this family’s concentration in China and nearby parts of Asia.",
+    "choices": [
+      "Sino-Tibetan",
+      "Indo-European",
+      "Afro-Asiatic",
+      "Niger-Congo"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        17,
+        18
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 17, 18",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p43#slide=id.p43"
+  },
+  {
+    "id": "3a-core-070",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Indo-European distribution",
+    "prompt": "Which broad distribution best matches the Indo-European family in the lecture?",
+    "hint": "Connect the family’s older Eurasian distribution with colonial diffusion.",
+    "explanation": "Indo-European languages are widespread in Europe, South Asia, and the Americas. Migration and colonization help explain why the family extends beyond its older Eurasian distribution.",
+    "choices": [
+      "China and nearby parts of eastern Asia",
+      "Europe, South Asia, and much of the Americas",
+      "North Africa and much of Southwest Asia",
+      "Much of sub-Saharan Africa and its local languages"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        17,
+        18
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 17, 18",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p43#slide=id.p43"
+  },
+  {
+    "id": "3a-core-071",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Afro-Asiatic distribution",
+    "prompt": "Which pairing correctly links a major language with the broad distribution of its family?",
+    "hint": "Keep the language, family, and broad region together.",
+    "explanation": "The slides place Arabic in the Afro-Asiatic family and connect it to North Africa and Southwest Asia. This is a broad distribution relationship, not a country-count exercise.",
+    "choices": [
+      "Arabic: Sino-Tibetan in China and nearby eastern Asia",
+      "Arabic: Germanic in northern and western Europe",
+      "Arabic: Afro-Asiatic in North Africa and Southwest Asia",
+      "Arabic: Niger-Congo across much of sub-Saharan Africa"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        21,
+        24
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 21, 24",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p49#slide=id.p49"
+  },
+  {
+    "id": "3a-core-072",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Niger-Congo distribution",
+    "prompt": "Which language family is associated in the lecture with much of sub-Saharan Africa, including Swahili?",
+    "hint": "Distinguish the main sub-Saharan pattern from the North African pattern.",
+    "explanation": "Niger-Congo is the major family emphasized for much of sub-Saharan Africa. Swahili is one of the language examples used in the lecture.",
+    "choices": [
+      "Sino-Tibetan",
+      "Indo-European",
+      "Austro-Asiatic",
+      "Niger-Congo"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        23,
+        24
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 23, 24",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p51#slide=id.p51"
+  },
+  {
+    "id": "3a-core-073",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Austronesian and isolation",
+    "prompt": "The slides use Austronesian languages to explain how related languages can diverge after migration. Which process helps explain the divergence?",
+    "hint": "Think about what happens when related groups have less interaction.",
+    "explanation": "Related languages can become more different when speakers become separated and have less contact. The lecture connects Austronesian diversity to migration and geographic isolation.",
+    "choices": [
+      "Isolation reduces regular contact between groups of speakers.",
+      "An official language makes every local vocabulary identical.",
+      "Borrowing a few words creates an unrelated language family.",
+      "A written tradition prevents any later change in pronunciation."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        19,
+        20
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 19, 20",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p47#slide=id.p47"
+  },
+  {
+    "id": "3a-core-074",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Turkic distribution",
+    "prompt": "Which family–region pairing agrees with the lecture’s broad language map?",
+    "hint": "Use the family’s regional pattern rather than lists of individual states.",
+    "explanation": "The lecture associates Turkic languages with Turkey and parts of Central Asia. Some older slides use the label Altaic; the regional connection is the useful point here.",
+    "choices": [
+      "Turkic: China and most nearby eastern regions",
+      "Turkic: Turkey and parts of Central Asia",
+      "Turkic: Latin America and southwestern Europe",
+      "Turkic: much of the sub-Saharan African interior"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        21,
+        22
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 21, 22",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p49#slide=id.p49"
+  },
+  {
+    "id": "3a-core-075",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Isolation and language diversity",
+    "prompt": "Why can mountains, islands, or long periods of limited interaction contribute to language diversity?",
+    "hint": "Consider how often speakers hear and influence one another.",
+    "explanation": "Limited interaction allows language features to develop differently in separated communities. Geographic isolation can encourage divergence without erasing a language’s family relationship.",
+    "choices": [
+      "Separated groups must adopt one common official language immediately.",
+      "Physical barriers cause all languages to lose their historical ancestry.",
+      "Separated groups can develop distinct language features over time.",
+      "Physical barriers require every group to use the same literary tradition."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        19,
+        20,
+        26
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 19, 20, 26",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p47#slide=id.p47"
+  },
+  {
+    "id": "3a-core-076",
+    "sectionId": "language-foundations",
+    "topic": "Language & language families",
+    "focus": "Reading a language tree",
+    "prompt": "What relationship is shown by the classification path in this diagram?",
+    "hint": "Read the diagram from the larger category to the smaller one.",
+    "explanation": "A language tree represents nested ancestral relationships. English belongs to the Germanic branch of the Indo-European family; the family and branch are not individual languages.",
+    "visual": {
+      "type": "steps",
+      "caption": "A simplified classification path from the lecture",
+      "nodes": [
+        "Indo-European family",
+        "Germanic branch",
+        "English language"
+      ]
+    },
+    "choices": [
+      "Germanic is a family contained within the English language.",
+      "Indo-European is a regional dialect within the Germanic branch.",
+      "English and Indo-European are unrelated categories of speech.",
+      "English is a Germanic language within the Indo-European family."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        10,
+        13,
+        14
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 10, 13, 14",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p37#slide=id.p37"
+  },
+  {
+    "id": "3a-core-077",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "English classification",
+    "prompt": "Which classification of English is correct?",
+    "hint": "English is related to Germanic languages, even though it borrows vocabulary.",
+    "explanation": "English belongs to the Indo-European family and the West Germanic group. Borrowing many words from French and Latin does not make it a Romance language.",
+    "choices": [
+      "Indo-European family; West Germanic group",
+      "Indo-European family; North Germanic group",
+      "Sino-Tibetan family; West Germanic group",
+      "Afro-Asiatic family; Romance branch"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        34,
+        37,
+        149
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 34, 37, 149",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p55#slide=id.p55"
+  },
+  {
+    "id": "3a-core-078",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Romance languages",
+    "prompt": "What common origin connects Spanish, French, Portuguese, and Italian in the Romance branch?",
+    "hint": "Recall the language associated with the Roman Empire.",
+    "explanation": "Romance languages developed from Latin. The word Romance identifies that historical relationship, rather than a modern type of literature or a shared country.",
+    "choices": [
+      "Their development from Mandarin",
+      "Their development from Latin",
+      "Their common origin in modern English",
+      "Their common origin in a trade pidgin"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        33,
+        40,
+        44
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 33, 40, 44",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-079",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Indo-Iranian branch",
+    "prompt": "Which major Indo-European branch is concentrated in South Asia and nearby parts of western Asia?",
+    "hint": "Connect the branch to the lecture’s Hindi and Persian examples.",
+    "explanation": "The Indo-Iranian branch includes languages such as Hindi, Urdu, and Persian. Its broad South and Southwest Asian distribution is the key regional pattern.",
+    "choices": [
+      "Germanic",
+      "Romance",
+      "Indo-Iranian",
+      "Balto-Slavic"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        33,
+        34,
+        35
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 33, 34, 35",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-080",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Balto-Slavic branch",
+    "prompt": "Russian and several related languages of Eastern Europe belong to which major branch discussed in class?",
+    "hint": "Use the branch associated with the eastern part of the European map.",
+    "explanation": "The lecture places Russian and related Eastern European languages in the Balto-Slavic branch. Learn the broad branch pattern before individual subgroup lists.",
+    "choices": [
+      "Germanic",
+      "Romance",
+      "Indo-Iranian",
+      "Balto-Slavic"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        33,
+        35,
+        39
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 33, 35, 39",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-081",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Comparing branches",
+    "prompt": "English and Spanish belong to different branches of the same family. Which comparison is correct?",
+    "hint": "A shared family can contain several distinct branches.",
+    "explanation": "Both languages belong to Indo-European. English is Germanic, while Spanish is Romance. A common family does not mean the languages share the same branch.",
+    "choices": [
+      "English is Germanic; Spanish is Romance.",
+      "English is Romance; Spanish is Germanic.",
+      "English is Indo-Iranian; Spanish is Germanic.",
+      "English is Balto-Slavic; Spanish is Indo-Iranian."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        33,
+        34,
+        40
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 33, 34, 40",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_11#slide=id.g863c8ff932_0_11"
+  },
+  {
+    "id": "3a-core-082",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Germanic origins of English",
+    "prompt": "Which early groups are emphasized for establishing the Germanic basis of English?",
+    "hint": "Look for the Germanic groups that settled in Britain.",
+    "explanation": "The lecture identifies the Angles, Saxons, and Jutes as central to the Germanic origins of English. The useful connection is settlement and language ancestry, rather than invasion dates.",
+    "choices": [
+      "Romans, Walloons, and Flemings",
+      "Angles, Saxons, and Jutes",
+      "Celts, Basques, and Catalans",
+      "Normans, Persians, and Swahili speakers"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        45,
+        46,
+        50
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 45, 46, 50",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g12d20e0a86_0_100#slide=id.g12d20e0a86_0_100"
+  },
+  {
+    "id": "3a-core-083",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Norman influence",
+    "prompt": "What major effect did the Norman conquest have on English in the lecture?",
+    "hint": "Distinguish influence on vocabulary from a change in ancestry.",
+    "explanation": "French-speaking Normans influenced English vocabulary and official use. English still retains its Germanic ancestry even with extensive Romance-language influence.",
+    "choices": [
+      "It changed English into a branch of the Sino-Tibetan family.",
+      "It removed the Germanic ancestry of the English language.",
+      "It introduced substantial French influence and vocabulary.",
+      "It made English unrelated to every other European language."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        46,
+        47,
+        50
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 46, 47, 50",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p67#slide=id.p67"
+  },
+  {
+    "id": "3a-core-084",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Borrowing versus ancestry",
+    "prompt": "Why is English classified as Germanic despite having many words from French and Latin?",
+    "hint": "Borrowed words and a language’s historical roots are different kinds of evidence.",
+    "explanation": "Family classification follows historical descent. Contact can add vocabulary from another branch without replacing that descent, which explains English’s Germanic classification.",
+    "choices": [
+      "The language with the largest dictionary determines every family.",
+      "A language changes family whenever it borrows a foreign word.",
+      "Official government status determines a language’s oldest ancestor.",
+      "Language ancestry differs from the sources of borrowed vocabulary."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        46,
+        47,
+        59
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 46, 47, 59",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p67#slide=id.p67"
+  },
+  {
+    "id": "3a-core-085",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Colonial diffusion of English",
+    "prompt": "English-speaking settlers establish communities overseas and use their language there. Which process is most directly illustrated?",
+    "hint": "Focus on the movement of the language’s speakers.",
+    "explanation": "Settlers carry their language when they move, so the direct mechanism is relocation diffusion. Colonial institutions can then encourage further adoption by other people.",
+    "choices": [
+      "Relocation diffusion",
+      "Stimulus diffusion",
+      "Contagious diffusion",
+      "Cultural divergence"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        51,
+        53,
+        59
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 51, 53, 59",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p71#slide=id.p71"
+  },
+  {
+    "id": "3a-core-086",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Expansion of English",
+    "prompt": "People learn English for business and media while continuing to live in their home region. What process does their adoption illustrate?",
+    "hint": "The language gains users even though its new users do not migrate.",
+    "explanation": "A language can spread through expansion diffusion when existing residents adopt it. This differs from settlers carrying their language through relocation diffusion.",
+    "choices": [
+      "Relocation diffusion",
+      "Expansion diffusion",
+      "Language extinction",
+      "Geographic isolation"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        51,
+        99,
+        107
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 51, 99, 107",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p71#slide=id.p71"
+  },
+  {
+    "id": "3a-core-087",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Kurgan warrior hypothesis",
+    "prompt": "Which mechanism is central to the Kurgan or nomadic-warrior hypothesis in the lecture?",
+    "hint": "The hypothesis’s name signals its proposed mechanism.",
+    "explanation": "The nomadic-warrior hypothesis emphasizes movement and conquest by pastoral groups. The lecture contrasts it with an agricultural explanation for Indo-European diffusion.",
+    "choices": [
+      "Language spread alongside farming innovations.",
+      "Language spread through modern electronic media.",
+      "Language spread through warfare and conquest.",
+      "Language spread through a global trade pidgin."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        54,
+        55,
+        61
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 54, 55, 61",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p73#slide=id.p73"
+  },
+  {
+    "id": "3a-core-088",
+    "sectionId": "language-origins",
+    "topic": "English origins & diffusion",
+    "focus": "Anatolian farmer hypothesis",
+    "prompt": "How does the sedentary-farmer or Anatolian hypothesis differ from the warrior hypothesis?",
+    "hint": "Compare farming expansion with warfare as explanations.",
+    "explanation": "The farmer hypothesis links Indo-European diffusion to agricultural expansion from an Anatolian hearth. The slides present it and the warrior account as competing hypotheses, not established certainties.",
+    "choices": [
+      "It links language diffusion mainly to military conquest.",
+      "It treats modern mass media as the original diffusion route.",
+      "It treats the languages as unrelated rather than ancestral.",
+      "It links language diffusion to the spread of agriculture."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        54,
+        56,
+        61
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 54, 56, 61",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p73#slide=id.p73"
+  },
+  {
+    "id": "3a-core-089",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Official language",
+    "prompt": "What makes a language an official language?",
+    "hint": "Official status concerns government use and designation.",
+    "explanation": "An official language is designated for government business such as legislation, documents, and public communication. It need not be every resident’s first language.",
+    "choices": [
+      "A government designates it for official public business.",
+      "It has more native speakers than every other language.",
+      "It has no regional vocabulary or pronunciation differences.",
+      "An international corporation uses it for internal discussions."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        6,
+        65,
+        70
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 6, 65, 70",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p35#slide=id.p35"
+  },
+  {
+    "id": "3a-core-090",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Working language",
+    "prompt": "An international organization selects a language for its daily correspondence and meetings. What is this language’s role?",
+    "hint": "The role is defined by communication within an organization.",
+    "explanation": "A working language is chosen for an organization’s everyday communication. That role differs from a government’s designation of an official language.",
+    "choices": [
+      "Isolated language",
+      "Working language",
+      "Language family",
+      "Regional dialect"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        65,
+        70
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 65, 70",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g936fbba92b_1_0#slide=id.g936fbba92b_1_0"
+  },
+  {
+    "id": "3a-core-091",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Institutional versus official use",
+    "prompt": "Which distinction between institutional and official language is most accurate?",
+    "hint": "One term describes use across institutions; the other describes a legal public role.",
+    "explanation": "Institutional languages serve settings such as schools, work, media, and government. Official status is a specific government designation, so the two concepts can overlap.",
+    "choices": [
+      "Institutional describes ancestry; official describes a regional pronunciation.",
+      "Institutional means unwritten; official means unrelated to a language family.",
+      "Institutional describes formal uses; official describes government designation.",
+      "Institutional means endangered; official means used only in trade contacts."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        65,
+        82
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 65, 82",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-092",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Dialect",
+    "prompt": "What is a dialect?",
+    "hint": "Think about variation within a language.",
+    "explanation": "A dialect is a regional variety of a language. Differences may involve vocabulary, spelling, and pronunciation; they do not automatically make it a separate language.",
+    "choices": [
+      "A shared ancestor connecting several otherwise distinct language families",
+      "A written system used only for official government documentation",
+      "A simplified contact language that has become a group’s native language",
+      "A regional variety distinguished by vocabulary, spelling, or pronunciation"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        71,
+        81
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 71, 81",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-093",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Isogloss",
+    "prompt": "What does an isogloss mark on a map?",
+    "hint": "It maps one feature of speech, such as the word used for an object.",
+    "explanation": "An isogloss marks the geographic boundary of a linguistic feature. It may concern a word or pronunciation and does not have to match a political border.",
+    "choices": [
+      "The boundary of a particular linguistic feature",
+      "The outer boundary of an entire language family",
+      "The route followed by every historical language invasion",
+      "The boundary of a state’s official political territory"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        71,
+        73,
+        81
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 71, 73, 81",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-094",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Interpreting dialect evidence",
+    "prompt": "A geographer maps where the preferred word changes between these areas. What kind of boundary is being mapped?",
+    "hint": "The evidence concerns a regional word choice.",
+    "explanation": "A boundary between areas using different words for the same item is an isogloss. It shows dialect variation without requiring the two areas to speak unrelated languages.",
+    "visual": {
+      "type": "table",
+      "caption": "Illustrative regional vocabulary",
+      "headers": [
+        "Area",
+        "Usual word for the same drink"
+      ],
+      "rows": [
+        [
+          "Area A",
+          "Pop"
+        ],
+        [
+          "Area B",
+          "Soda"
+        ]
+      ]
+    },
+    "choices": [
+      "A cultural hearth",
+      "An isogloss",
+      "A national border",
+      "A language-family trunk"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        71,
+        73,
+        78
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 71, 73, 78",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-095",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Origins of U.S. dialect regions",
+    "prompt": "Why do U.S. dialect regions reflect earlier settlement and westward migration patterns?",
+    "hint": "Connect the movement of people to the movement of language features.",
+    "explanation": "Different groups of settlers brought different speech patterns. Later migration helped carry those patterns westward, linking dialect geography to settlement history.",
+    "choices": [
+      "Every regional difference was created by a recent government border.",
+      "Migrants abandoned all vocabulary before moving to another region.",
+      "Settlers brought speech patterns that spread with their communities.",
+      "The same climate forced all settlers to develop identical speech."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        74,
+        75,
+        76
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 74, 75, 76",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p81#slide=id.p81"
+  },
+  {
+    "id": "3a-core-096",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Media and dialect differences",
+    "prompt": "How can mass communication affect regional dialect differences?",
+    "hint": "Consider the effect of hearing speakers from many other places.",
+    "explanation": "The lecture notes that mass media can reduce some regionally distinctive words. Greater contact can encourage convergence while other dialect differences remain.",
+    "choices": [
+      "Regular contact necessarily makes every local language extinct.",
+      "Wider media use prevents people from hearing outside speech.",
+      "Wider media use creates a new ancestral family for each dialect.",
+      "Regular contact can reduce some distinctive regional vocabulary."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        77,
+        84
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 77, 84",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p83#slide=id.p83"
+  },
+  {
+    "id": "3a-core-097",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "British and American English",
+    "prompt": "Which set identifies the three main differences between British and U.S. English highlighted in the slides?",
+    "hint": "Focus on variations in how the same language is used.",
+    "explanation": "The lecture emphasizes vocabulary, spelling, and pronunciation. Geographic separation and limited historical interaction helped these differences develop.",
+    "choices": [
+      "Vocabulary, spelling, and pronunciation",
+      "Family, branch, and common ancestor",
+      "Official status, extinction, and religious affiliation",
+      "Literary tradition, food taboos, and regional housing"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        71,
+        84
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 71, 84",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p79#slide=id.p79"
+  },
+  {
+    "id": "3a-core-098",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Separation and pronunciation",
+    "prompt": "What helped British and American pronunciation develop differently after English spread to North America?",
+    "hint": "Consider the effect of the Atlantic before rapid travel and voice communication.",
+    "explanation": "Limited interaction allowed pronunciation to develop differently on each side of the Atlantic. The two varieties remain related forms of English despite those differences.",
+    "choices": [
+      "Frequent travel that kept every pronunciation change identical",
+      "Long separation and limited regular contact between speakers",
+      "A change from the Indo-European family to the Sino-Tibetan family",
+      "The requirement that all related languages use the same dialect"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        84
+      ]
+    },
+    "sourceLabel": "Language lecture · slide 84",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p93#slide=id.p93"
+  },
+  {
+    "id": "3a-core-099",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Standard language",
+    "prompt": "What is a standard language variety in the lecture’s discussion of dialects?",
+    "hint": "Think about government, education, business, and mass communication.",
+    "explanation": "A standard variety is widely accepted for formal communication. Its institutional role does not mean other dialects lack structure or cultural value.",
+    "choices": [
+      "A variety that has no historical relationship with any other language",
+      "A variety used only by the oldest generation of a small community",
+      "A variety widely accepted for formal institutions and communication",
+      "A variety defined only by the physical boundaries of a mountain range"
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        82
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 82",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-100",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Language or dialect",
+    "prompt": "Why can the distinction between a language and a dialect be difficult?",
+    "hint": "Consider both linguistic evidence and how speakers identify their variety.",
+    "explanation": "Differences do not always fit a simple cutoff. Shared identity, classification, and political recognition can affect whether a variety is treated as a language or dialect.",
+    "choices": [
+      "Every dialect belongs to a different ancestral language family.",
+      "An isogloss always follows an internationally recognized border.",
+      "A writing system makes all varieties of a language identical.",
+      "Linguistic differences interact with identity and recognition."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        85,
+        86
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 85, 86",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p95#slide=id.p95"
+  },
+  {
+    "id": "3a-core-101",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Lingua franca",
+    "prompt": "What is the defining role of a lingua franca?",
+    "hint": "Focus on communication across language differences.",
+    "explanation": "A lingua franca is a shared language used by people with different native languages, often for trade or other wider communication. It can be regional or international.",
+    "choices": [
+      "Enabling communication between people with different native languages",
+      "Providing the oldest common ancestor of a group of modern languages",
+      "Identifying the geographic boundary of a regional speech feature",
+      "Recording a community’s beliefs through a single writing system"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        92,
+        94,
+        103
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 92, 94, 103",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g19065eb7f3_0_0#slide=id.g19065eb7f3_0_0"
+  },
+  {
+    "id": "3a-core-102",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Regional lingua franca",
+    "prompt": "Speakers of several different local languages use Swahili to trade with one another. What makes Swahili a lingua franca in this situation?",
+    "hint": "Its function matters more than whether everyone speaks it at home.",
+    "explanation": "Swahili serves as a bridge among speakers of different local languages. Using a lingua franca does not require people to stop using their native languages.",
+    "choices": [
+      "It replaces every speaker’s first language in all family activities.",
+      "It provides a common means of communication across language groups.",
+      "It removes the historical ancestry of each local language family.",
+      "It becomes a new language whenever two traders use it together."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        94,
+        103
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 94, 103",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p111#slide=id.p111"
+  },
+  {
+    "id": "3a-core-103",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Global role of English",
+    "prompt": "Which explanation best connects the spread of English to globalization?",
+    "hint": "Connect today’s networks with the historical diffusion discussed in class.",
+    "explanation": "British colonial influence and later economic, educational, and media connections helped expand English use. Both relocation and expansion diffusion contribute to its distribution.",
+    "choices": [
+      "English spreads only when its native speakers physically settle abroad.",
+      "English became widespread because it has no regional dialect differences.",
+      "Trade, education, media, and historical influence encourage wider use.",
+      "Language families are determined by which language dominates the internet."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        94,
+        99,
+        103,
+        107
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 94, 99, 103, 107",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p111#slide=id.p111"
+  },
+  {
+    "id": "3a-core-104",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Changing lingua-franca patterns",
+    "prompt": "What is the most reasonable conclusion about English and Mandarin from the lecture’s discussion of global communication?",
+    "hint": "Avoid treating a trend as a guaranteed prediction.",
+    "explanation": "A lingua franca’s importance can change with trade, media, education, and political influence. The lesson is to understand those forces, rather than memorize dated internet-user percentages.",
+    "choices": [
+      "A rise in Mandarin use means that English must immediately disappear.",
+      "A language’s global role is fixed permanently by its oldest family tree.",
+      "Growth in online use proves that every user speaks it as a first language.",
+      "Their roles can change as economic and communication networks change."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        92,
+        97,
+        98,
+        103
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 92, 97, 98, 103",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g19065eb7f3_0_0#slide=id.g19065eb7f3_0_0"
+  },
+  {
+    "id": "3a-core-105",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Pidgin",
+    "prompt": "Which description best fits a pidgin in the language-contact slides?",
+    "hint": "Focus on communication between groups that do not share a language.",
+    "explanation": "A pidgin develops as a simplified means of communication through language contact. The lecture contrasts it with a creole that becomes a community’s native language.",
+    "choices": [
+      "A simplified contact language drawing on more than one language",
+      "A regional variety distinguished only by a change in spelling",
+      "A language unrelated to any established ancestral family",
+      "A language designated for a country’s government documents"
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        104,
+        108
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 104, 108",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18a7b6d10a_0_1239#slide=id.g18a7b6d10a_0_1239"
+  },
+  {
+    "id": "3a-core-106",
+    "sectionId": "language-contact",
+    "topic": "Dialects & language contact",
+    "focus": "Creole",
+    "prompt": "Which change is central to the distinction between a pidgin and a creole?",
+    "hint": "Think about what happens when children grow up speaking it.",
+    "explanation": "A creole is a fully developed native language that can arise from a pidgin. Becoming a community’s first language is the central contrast emphasized in the slides.",
+    "choices": [
+      "The contact language loses every word borrowed from other languages.",
+      "The contact language becomes a community’s native language.",
+      "The contact language becomes the government’s only official language.",
+      "The contact language stops being used by speakers in daily life."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        104,
+        106,
+        108
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 104, 106, 108",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18a7b6d10a_0_1239#slide=id.g18a7b6d10a_0_1239"
+  },
+  {
+    "id": "3a-core-107",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Threatened versus dying language",
+    "prompt": "Which distinction matches the lecture’s language-status categories?",
+    "hint": "Compare declining use with the loss of transmission to a new generation.",
+    "explanation": "A threatened language is losing users. A dying language is used mainly by older people and is not being passed to children. Neither label means that no living speakers remain.",
+    "choices": [
+      "Threatened has no speakers; dying is widely used in institutions.",
+      "Threatened means unwritten; dying means an official trade language.",
+      "Threatened loses users; dying is no longer passed to children.",
+      "Threatened describes ancestry; dying describes regional pronunciation."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        9
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-108",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Intergenerational transmission",
+    "prompt": "Which evidence most strongly suggests that a community’s language may be dying?",
+    "hint": "Look at whether a new generation is acquiring the language.",
+    "explanation": "When children stop learning a language, its speaker community may no longer replace older users. Passing it to younger generations is central to continued everyday use.",
+    "choices": [
+      "Children use it regularly in conversation with older relatives.",
+      "Schools add materials to support reading and writing in it.",
+      "Media producers create more programs for its younger speakers.",
+      "Children are no longer learning it as their everyday language."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        140,
+        142
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 140, 142",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-109",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Extinct language",
+    "prompt": "How does an extinct language differ from a dying language in the lecture?",
+    "hint": "Distinguish no remaining daily users from some remaining older users.",
+    "explanation": "The slides describe an extinct language as no longer used in daily activities. A dying language still has users but is not being transmitted to children.",
+    "choices": [
+      "An extinct language has no continuing community of daily users.",
+      "An extinct language is spoken only by older community members.",
+      "An extinct language lacks a written tradition but is widely spoken.",
+      "An extinct language serves as the shared language of international trade."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        7,
+        135
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 7, 135",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g863c8ff932_0_0#slide=id.g863c8ff932_0_0"
+  },
+  {
+    "id": "3a-core-110",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Isolated language",
+    "prompt": "What defines a language isolate?",
+    "hint": "The term concerns ancestry, not population size or remoteness alone.",
+    "explanation": "A language isolate has no established genealogical relationship to other languages. Being geographically remote, endangered, or unwritten does not by itself make a language an isolate.",
+    "choices": [
+      "Very few speakers compared with neighboring languages",
+      "No established relationship to another language family",
+      "No writing system despite frequent everyday spoken use",
+      "A remote location where speakers rarely travel outside"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        133
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 133",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-111",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Geographic isolation versus language isolate",
+    "prompt": "A remote community speaks a language with known relatives in a larger family. Which statement is correct?",
+    "hint": "Separate where speakers live from how their language is related to others.",
+    "explanation": "Geographic isolation describes limited contact between people. A language isolate describes the absence of an established family relationship. The two ideas should not be treated as interchangeable.",
+    "choices": [
+      "A remote location automatically makes the language genealogically unrelated.",
+      "A known family relationship means the community cannot be geographically remote.",
+      "Its speakers are geographically isolated, but the language is not an isolate.",
+      "A language becomes extinct as soon as its speakers have limited outside contact."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        19,
+        26,
+        133
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 19, 26, 133",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p47#slide=id.p47"
+  },
+  {
+    "id": "3a-core-112",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Linguistic fragmentation",
+    "prompt": "What does linguistic fragmentation describe?",
+    "hint": "Think about the number and distribution of distinct language communities.",
+    "explanation": "Linguistic fragmentation describes a region divided among many language communities. It can complicate communication or governance, but multilingualism does not make conflict inevitable.",
+    "choices": [
+      "One language becoming standard in all world regions",
+      "One language lacking any established family relationship",
+      "A shared writing system used for international correspondence",
+      "Many distinct language communities within a region"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        131,
+        132
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 131, 132",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-113",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Language and cultural identity",
+    "prompt": "Why might a community preserve its local language even when a global lingua franca is useful?",
+    "hint": "Consider what a language means beyond its usefulness in trade.",
+    "explanation": "The lecture connects local language to cultural identity. A language can preserve history, knowledge, and belonging while speakers also learn a language for wider communication.",
+    "choices": [
+      "The local language carries identity, traditions, and community knowledge.",
+      "Learning a lingua franca makes all local vocabulary unusable immediately.",
+      "A shared global language can preserve only the culture of its native users.",
+      "Every local language must be an official language to have cultural meaning."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        140,
+        150
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 140, 150",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p109#slide=id.p109"
+  },
+  {
+    "id": "3a-core-114",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Language shift and power",
+    "prompt": "Which process helps explain the decline of Celtic languages discussed in the lecture?",
+    "hint": "Compare the opportunities associated with dominant and minority languages.",
+    "explanation": "The lecture links Celtic-language decline to competition from languages with greater political and economic strength. Speakers may shift languages when work, schooling, or public life rewards the dominant language.",
+    "choices": [
+      "Geographic isolation forces all minority languages to expand worldwide.",
+      "A more powerful language offers strong economic and political incentives.",
+      "A written tradition prevents a language from being used in daily life.",
+      "Related languages stop sharing ancestry when one gains more speakers."
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        140
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 140",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-115",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Language preservation",
+    "prompt": "Which approach most directly supports the long-term preservation of a lesser-used language?",
+    "hint": "Preservation requires continued users as well as records.",
+    "explanation": "Teaching, family use, media, and learning materials can help a language remain part of everyday life. Documentation is valuable, but intergenerational use is essential for a living speaker community.",
+    "choices": [
+      "Keep its records while replacing it in every conversation.",
+      "Promote only the dominant language in schools and local media.",
+      "Teach it to children and create opportunities for daily use.",
+      "Restrict its use to occasional displays that children cannot understand."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        140,
+        141,
+        142
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 140, 141, 142",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p109#slide=id.p109"
+  },
+  {
+    "id": "3a-core-116",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Language revival",
+    "prompt": "The lecture uses Hebrew as an example of renewed everyday language use. Which broader process does this illustrate?",
+    "hint": "The important change is renewed use, not the size of a speaker count.",
+    "explanation": "Language revival rebuilds active use of a language, including teaching it and adapting it to modern daily life. Hebrew is a named class example of this process.",
+    "choices": [
+      "Language extinction",
+      "Language fragmentation",
+      "Dialect mapping",
+      "Language revival"
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        135,
+        142
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 135, 142",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p107#slide=id.p107"
+  },
+  {
+    "id": "3a-core-117",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Belgium: language and political division",
+    "prompt": "In the Belgium example, French-speaking Walloons and Dutch-speaking Flemings have struggled over national power. What concept does this illustrate?",
+    "hint": "Focus on the connection between language identity and power.",
+    "explanation": "Belgium is explicitly named in the lecture’s learning objectives as an example of language and conflict. The point is how language identity can overlap with political and economic divisions, not memorizing local statistics.",
+    "choices": [
+      "Language differences can reinforce political and cultural divisions.",
+      "A shared language family guarantees agreement over political power.",
+      "Multilingual countries must have no regional language concentrations.",
+      "Recognizing regional languages removes every economic disagreement."
+    ],
+    "answer": 0,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        119,
+        120,
+        121,
+        122
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 119, 120, 121, 122",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g18ac58936b_0_2657#slide=id.g18ac58936b_0_2657"
+  },
+  {
+    "id": "3a-core-118",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Switzerland: multilingual cooperation",
+    "prompt": "What approach does the lecture emphasize in explaining Switzerland’s relatively peaceful multilingualism?",
+    "hint": "Consider how decisions about language and culture can be made locally.",
+    "explanation": "The lecture highlights decentralized power and local decision-making. Switzerland illustrates that several languages can coexist within one country when institutions accommodate diversity.",
+    "choices": [
+      "Requiring every community to abandon its regional language",
+      "Giving local communities considerable authority over their affairs",
+      "Treating every regional dialect as a separate national government",
+      "Ending the use of minority languages in public communication"
+    ],
+    "answer": 1,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        127,
+        128,
+        129,
+        147
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 127, 128, 129, 147",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p101#slide=id.p101"
+  },
+  {
+    "id": "3a-core-119",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Canada: bilingual cooperation",
+    "prompt": "Canada’s recognition of English and French is used in the slides to illustrate which idea?",
+    "hint": "Think about cooperation and recognition in a multilingual country.",
+    "explanation": "The Canada example illustrates bilingual recognition and cooperation, including the importance of French in Québec. Official-language policy and ancestral language classification are different issues.",
+    "choices": [
+      "Official recognition requires every resident to share one first language.",
+      "A country with two official languages has no regional language patterns.",
+      "Public institutions can accommodate more than one language.",
+      "Bilingual policy makes the two languages members of the same branch."
+    ],
+    "answer": 2,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        123,
+        126,
+        147
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 123, 126, 147",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.g12d20e0a86_0_250#slide=id.g12d20e0a86_0_250"
+  },
+  {
+    "id": "3a-core-120",
+    "sectionId": "language-preservation",
+    "topic": "Language, identity & preservation",
+    "focus": "Global communication and local identity",
+    "prompt": "Which strategy best balances wider communication with preserving local language identity?",
+    "hint": "Two languages can serve different functions in the same community.",
+    "explanation": "People can use a lingua franca for wider communication while continuing to teach and use a local language. Global connections and local cultural continuity can coexist.",
+    "choices": [
+      "Replace the local language in every setting to keep its traditions alive.",
+      "Stop younger speakers from using either language in everyday conversation.",
+      "Treat any borrowed word as proof that the local language has already vanished.",
+      "Use a shared language when needed while transmitting the local language."
+    ],
+    "answer": 3,
+    "math": false,
+    "source": {
+      "deck": "language",
+      "slides": [
+        94,
+        119,
+        140,
+        150
+      ]
+    },
+    "sourceLabel": "Language lecture · slides 94, 119, 140, 150",
+    "sourceUrl": "https://docs.google.com/presentation/d/1DBeGDSnrfgk_5nDPJF2z3x5V_7S-W3levDdP7kQlS68/edit?slide=id.p111#slide=id.p111"
+  }
+]

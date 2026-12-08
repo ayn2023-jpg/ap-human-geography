@@ -1,0 +1,199 @@
+{
+  "revision": "class-3b-v1",
+  "title": "Religion & Ethnicity",
+  "provenance": "class-slides",
+  "questionCount": 100,
+  "summary": "Use the vocabulary to explain why religions and ethnic groups are distributed the way they are. Practice reading maps, diagrams, and tables alongside short examples from both chapters.",
+  "sources": [
+    {
+      "key": "r",
+      "title": "Chapter 6 · Religion slides",
+      "url": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit"
+    },
+    {
+      "key": "e",
+      "title": "Chapter 7 · Ethnicity slides",
+      "url": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit"
+    },
+    {
+      "key": "review",
+      "title": "Unit 3B test review and map practice",
+      "url": "https://docs.google.com/document/d/1VyOb5Aa9QE6qoCmmxWN7KG5fNw9NOLaZ31bgDxfN9po/edit"
+    },
+    {
+      "key": "glossary",
+      "title": "Chapter 7 vocabulary worksheet",
+      "url": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "religion-distribution",
+      "title": "Religious types & distribution",
+      "takeaway": "Compare who a religion appeals to, how it is organized, and where its followers are concentrated.",
+      "concepts": [
+        "Universalizing and ethnic religions",
+        "Branch, denomination, sect, and congregation",
+        "Broad patterns of major faiths"
+      ],
+      "sourceLabel": "Chapter 6 · Religion slides · slide 6",
+      "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+      "source": [
+        {
+          "key": "r",
+          "slides": [
+            6
+          ]
+        }
+      ],
+      "questionCount": 13
+    },
+    {
+      "id": "religion-diffusion",
+      "title": "Religious hearths & diffusion",
+      "takeaway": "Distinguish where a religion began from where and how it spread.",
+      "concepts": [
+        "Relocation and hierarchical diffusion",
+        "Trade, missionaries, and migration",
+        "Diaspora and syncretism"
+      ],
+      "sourceLabel": "Chapter 6 · Religion slides · slide 74",
+      "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+      "source": [
+        {
+          "key": "r",
+          "slides": [
+            74
+          ]
+        }
+      ],
+      "questionCount": 13
+    },
+    {
+      "id": "sacred-space",
+      "title": "Sacred places & religious organization",
+      "takeaway": "Connect beliefs and practices to the physical and built landscape.",
+      "concepts": [
+        "Places of worship and pilgrimage",
+        "Calendars, funeral rites, and place names",
+        "Hierarchical and locally autonomous religions"
+      ],
+      "sourceLabel": "Chapter 6 · Religion slides · slide 120",
+      "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+      "source": [
+        {
+          "key": "r",
+          "slides": [
+            120
+          ]
+        }
+      ],
+      "questionCount": 12
+    },
+    {
+      "id": "religion-conflict",
+      "title": "Religion, territory & conflict",
+      "takeaway": "Use historical examples to explain how identity, political power, and sacred places can overlap.",
+      "concepts": [
+        "Abrahamic religions and Jerusalem",
+        "Historic divisions in Northern Ireland",
+        "Fundamentalism and political authority"
+      ],
+      "sourceLabel": "Chapter 6 · Religion slides · slide 159",
+      "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+      "source": [
+        {
+          "key": "r",
+          "slides": [
+            159
+          ]
+        }
+      ],
+      "questionCount": 8
+    },
+    {
+      "id": "identity-distribution",
+      "title": "Ethnic identity & distribution",
+      "takeaway": "Read ethnic settlement patterns at neighborhood, regional, and national scales.",
+      "concepts": [
+        "Race, ethnicity, and nationality",
+        "Enclaves, ethnoburbs, and cultural landscapes",
+        "Ethnic mosaic and population projections"
+      ],
+      "sourceLabel": "Chapter 7 · Ethnicity slides · slide 6",
+      "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+      "source": [
+        {
+          "key": "e",
+          "slides": [
+            6
+          ]
+        }
+      ],
+      "questionCount": 13
+    },
+    {
+      "id": "ethnic-migration",
+      "title": "Migration & segregation",
+      "takeaway": "Connect movement and discriminatory policies to ethnic distributions.",
+      "concepts": [
+        "Atlantic slave trade and Great Migration",
+        "Apartheid, Jim Crow, and residential change",
+        "Acculturation, assimilation, and adaptation"
+      ],
+      "sourceLabel": "Chapter 7 · Ethnicity slides · slide 59",
+      "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+      "source": [
+        {
+          "key": "e",
+          "slides": [
+            59
+          ]
+        }
+      ],
+      "questionCount": 14
+    },
+    {
+      "id": "nations-forces",
+      "title": "Nations, states & forces",
+      "takeaway": "Understand why identities and political borders sometimes align and sometimes overlap.",
+      "concepts": [
+        "Nation, state, nation-state, and stateless nation",
+        "Centripetal and centrifugal forces",
+        "Self-determination, partition, and balkanization"
+      ],
+      "sourceLabel": "Chapter 7 · Ethnicity slides · slide 102",
+      "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+      "source": [
+        {
+          "key": "e",
+          "slides": [
+            102
+          ]
+        }
+      ],
+      "questionCount": 15
+    },
+    {
+      "id": "ethnic-conflict",
+      "title": "Ethnic conflict & displacement",
+      "takeaway": "Compare the goals and geographic effects of conflict, forced removal, and genocide.",
+      "concepts": [
+        "Ethnocentrism, xenophobia, and ethnic cleansing",
+        "Colonial borders and refugee movement",
+        "Examples from the class review"
+      ],
+      "sourceLabel": "Chapter 7 · Ethnicity slides · slide 145",
+      "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+      "source": [
+        {
+          "key": "e",
+          "slides": [
+            145
+          ]
+        }
+      ],
+      "questionCount": 12
+    }
+  ]
+}

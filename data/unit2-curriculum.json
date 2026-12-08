@@ -1,0 +1,178 @@
+{
+  "revision": "concepts-v18",
+  "title": "Unit 2: understand population and migration",
+  "questionCount": 100,
+  "lessonCount": 29,
+  "provenance": "class-slides",
+  "summary": "100 focused questions from your two class decks. Learn the relationships, compare close terms, and use the concept coach for another example. Only a few simple calculations are included.",
+  "sources": [
+    {
+      "key": "population",
+      "id": "1iUq51Zfw4uxsYZ78gCBWLxnKOuER70and-_OQm_Fv6A",
+      "title": "Population class slides",
+      "slideCount": 160,
+      "url": "https://docs.google.com/presentation/d/1iUq51Zfw4uxsYZ78gCBWLxnKOuER70and-_OQm_Fv6A/edit",
+      "sourceSha256": "bf01cf5a8d4f1d9df0de54179430559049f8f99c0f15f2da63506b3fe57727dc"
+    },
+    {
+      "key": "migration",
+      "id": "1qWeOxbW-GI78NYlrmvHi3swlLpf1GB8YkgPRKt57BBE",
+      "title": "Migration class slides",
+      "slideCount": 141,
+      "url": "https://docs.google.com/presentation/d/1qWeOxbW-GI78NYlrmvHi3swlLpf1GB8YkgPRKt57BBE/edit",
+      "sourceSha256": "a4775f9d710cb769f0b4af804290ad8d848241d03abf58b220cc60e3bc1e4a71"
+    }
+  ],
+  "sections": [
+    {
+      "id": "distribution-density",
+      "title": "Distribution & density",
+      "deck": "population",
+      "objectiveSlide": 8,
+      "takeaway": "Explain where people live, then choose the density measure that fits the question.",
+      "concepts": [
+        "Population clusters; ecumene",
+        "Site and situation; regional variation",
+        "Arithmetic, physiological, and agricultural density"
+      ],
+      "sourceLabel": "Population lecture · slide 8",
+      "sourceUrl": "https://docs.google.com/presentation/d/1iUq51Zfw4uxsYZ78gCBWLxnKOuER70and-_OQm_Fv6A/edit?slide=id.g1ee6e17069_0_0#slide=id.g1ee6e17069_0_0",
+      "questionCount": 12
+    },
+    {
+      "id": "population-change",
+      "title": "Births, deaths & population change",
+      "deck": "population",
+      "objectiveSlide": 31,
+      "takeaway": "Read what each rate measures and separate natural increase from migration.",
+      "concepts": [
+        "CBR, CDR, NIR, TFR, IMR",
+        "Doubling time and population momentum",
+        "Age structure and crude rates"
+      ],
+      "sourceLabel": "Population lecture · slide 31",
+      "sourceUrl": "https://docs.google.com/presentation/d/1iUq51Zfw4uxsYZ78gCBWLxnKOuER70and-_OQm_Fv6A/edit?slide=id.g1ee6e17069_0_8#slide=id.g1ee6e17069_0_8",
+      "questionCount": 10
+    },
+    {
+      "id": "population-structure",
+      "title": "Pyramids & dependency",
+      "deck": "population",
+      "objectiveSlide": 77,
+      "takeaway": "Read age and sex structure, then connect it to schools, jobs, and care needs.",
+      "concepts": [
+        "Broad and narrow bases; age cohorts",
+        "Youth and elderly dependency",
+        "Sex ratio and local variation"
+      ],
+      "sourceLabel": "Population lecture · slide 77",
+      "sourceUrl": "https://docs.google.com/presentation/d/1iUq51Zfw4uxsYZ78gCBWLxnKOuER70and-_OQm_Fv6A/edit?slide=id.g1ee6e17069_0_14#slide=id.g1ee6e17069_0_14",
+      "questionCount": 10
+    },
+    {
+      "id": "demographic-transition",
+      "title": "DTM stages & transitions",
+      "deck": "population",
+      "objectiveSlide": 92,
+      "takeaway": "Identify a stage from the relationship between births and deaths, and explain why the gap changes.",
+      "concepts": [
+        "Stages 1–4 and possible stage 5",
+        "Medical change; falling fertility",
+        "Growth rates versus total size; model limits"
+      ],
+      "sourceLabel": "Population lecture · slide 92",
+      "sourceUrl": "https://docs.google.com/presentation/d/1iUq51Zfw4uxsYZ78gCBWLxnKOuER70and-_OQm_Fv6A/edit?slide=id.g2771485319_2_6#slide=id.g2771485319_2_6",
+      "questionCount": 12
+    },
+    {
+      "id": "policy-theory",
+      "title": "Population policy & resource theories",
+      "deck": "population",
+      "objectiveSlide": 117,
+      "takeaway": "Explain what a policy tries to change and compare competing ideas about population and resources.",
+      "concepts": [
+        "Pronatalist and antinatalist policies",
+        "Education, family planning, and aging",
+        "Malthus, neo-Malthusians, Boserup, and cornucopians"
+      ],
+      "sourceLabel": "Population lecture · slide 116",
+      "sourceUrl": "https://docs.google.com/presentation/d/1iUq51Zfw4uxsYZ78gCBWLxnKOuER70and-_OQm_Fv6A/edit?slide=id.g1ee6e17069_0_25#slide=id.g1ee6e17069_0_25",
+      "questionCount": 8
+    },
+    {
+      "id": "health-transition",
+      "title": "Health & epidemiologic transition",
+      "deck": "population",
+      "objectiveSlide": 117,
+      "takeaway": "Compare the main health threats in each stage and explain why health access differs.",
+      "concepts": [
+        "Infectious versus chronic disease",
+        "Receding pandemics; delayed degenerative disease",
+        "Re-emerging infections; health-care access"
+      ],
+      "sourceLabel": "Population lecture · slide 116",
+      "sourceUrl": "https://docs.google.com/presentation/d/1iUq51Zfw4uxsYZ78gCBWLxnKOuER70and-_OQm_Fv6A/edit?slide=id.g1ee6e17069_0_25#slide=id.g1ee6e17069_0_25",
+      "questionCount": 8
+    },
+    {
+      "id": "migration-basics",
+      "title": "Migration, motives & displacement",
+      "deck": "migration",
+      "objectiveSlide": 6,
+      "takeaway": "Identify the movement, the direction, and the reason before choosing the term.",
+      "concepts": [
+        "Mobility, circulation, immigration, and emigration",
+        "Internal versus international; push and pull",
+        "Refugees, asylum seekers, and IDPs"
+      ],
+      "sourceLabel": "Migration lecture · slide 6",
+      "sourceUrl": "https://docs.google.com/presentation/d/1qWeOxbW-GI78NYlrmvHi3swlLpf1GB8YkgPRKt57BBE/edit?slide=id.g1ee710498d_0_6#slide=id.g1ee710498d_0_6",
+      "questionCount": 10
+    },
+    {
+      "id": "migration-models",
+      "title": "Ravenstein, gravity & Zelinsky",
+      "deck": "migration",
+      "objectiveSlide": 6,
+      "takeaway": "Use models to explain tendencies rather than treating them as rules for every migrant.",
+      "concepts": [
+        "Ravenstein’s migration generalizations",
+        "Gravity, distance friction, and intervening opportunities",
+        "Zelinsky’s migration transition"
+      ],
+      "sourceLabel": "Migration lecture · slide 6",
+      "sourceUrl": "https://docs.google.com/presentation/d/1qWeOxbW-GI78NYlrmvHi3swlLpf1GB8YkgPRKt57BBE/edit?slide=id.g1ee710498d_0_6#slide=id.g1ee710498d_0_6",
+      "questionCount": 10
+    },
+    {
+      "id": "migration-patterns",
+      "title": "Internal flows & migration effects",
+      "deck": "migration",
+      "objectiveSlide": 35,
+      "takeaway": "Explain how opportunities and networks shape movement and its consequences.",
+      "concepts": [
+        "Interregional and intraregional migration",
+        "Urbanization, suburbanization, and counterurbanization",
+        "Remittances, guest workers, and brain drain"
+      ],
+      "sourceLabel": "Migration lecture · slide 35",
+      "sourceUrl": "https://docs.google.com/presentation/d/1qWeOxbW-GI78NYlrmvHi3swlLpf1GB8YkgPRKt57BBE/edit?slide=id.g1ee710498d_0_12#slide=id.g1ee710498d_0_12",
+      "questionCount": 10
+    },
+    {
+      "id": "migration-barriers",
+      "title": "Obstacles, policy & consequences",
+      "deck": "migration",
+      "objectiveSlide": 72,
+      "takeaway": "Distinguish barriers from opportunities and explain how major immigration policies work.",
+      "concepts": [
+        "Environmental, economic, and political obstacles",
+        "Selective policies and family reunification",
+        "National-origin quotas, reform, and integration"
+      ],
+      "sourceLabel": "Migration lecture · slide 72",
+      "sourceUrl": "https://docs.google.com/presentation/d/1qWeOxbW-GI78NYlrmvHi3swlLpf1GB8YkgPRKt57BBE/edit?slide=id.g1ee710498d_0_19#slide=id.g1ee710498d_0_19",
+      "questionCount": 10
+    }
+  ]
+}

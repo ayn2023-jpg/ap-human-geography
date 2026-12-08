@@ -1,0 +1,1500 @@
+{
+  "terms": [
+    {
+      "id": "ecumene",
+      "topic": "distribution",
+      "name": "Ecumene",
+      "definition": "The part of Earth occupied by permanent human settlement.",
+      "example": "A settled river valley is part of the ecumene.",
+      "contrast": "It is about settlement, not just land that can grow crops.",
+      "source": {
+        "deck": "population",
+        "slide": 15
+      }
+    },
+    {
+      "id": "non-ecumene",
+      "topic": "distribution",
+      "name": "Non-ecumene",
+      "definition": "Areas without permanent human settlement, often because physical conditions are difficult.",
+      "example": "Very dry deserts or extreme cold can discourage dense settlement.",
+      "contrast": "Sparse settlement and no permanent settlement are not exactly the same.",
+      "source": {
+        "deck": "population",
+        "slide": 15
+      }
+    },
+    {
+      "id": "distribution",
+      "topic": "distribution",
+      "name": "Population distribution",
+      "definition": "The spatial pattern of where people live.",
+      "example": "People may cluster along a coast while the interior is sparsely settled.",
+      "contrast": "Distribution describes the pattern; density compares people with area.",
+      "source": {
+        "deck": "population",
+        "slide": 14
+      }
+    },
+    {
+      "id": "concentration",
+      "topic": "distribution",
+      "name": "Population concentration",
+      "definition": "The degree to which people cluster in particular places.",
+      "example": "East Asia and South Asia are major population clusters in the slides.",
+      "contrast": "A country’s average density can hide local concentrations.",
+      "source": {
+        "deck": "population",
+        "slide": 11
+      }
+    },
+    {
+      "id": "site",
+      "topic": "distribution",
+      "name": "Site",
+      "definition": "Characteristics of a place itself that influence settlement.",
+      "example": "Fertile soil and low-lying terrain can attract settlement.",
+      "contrast": "Situation describes relative location and connections to other places.",
+      "source": {
+        "deck": "population",
+        "slide": 11
+      }
+    },
+    {
+      "id": "situation",
+      "topic": "distribution",
+      "name": "Situation",
+      "definition": "A place’s location relative to other places and connections.",
+      "example": "A river route providing access to the ocean is a situation advantage.",
+      "contrast": "The soil at the settlement is a site characteristic.",
+      "source": {
+        "deck": "population",
+        "slide": 11
+      }
+    },
+    {
+      "id": "arithmetic",
+      "topic": "distribution",
+      "name": "Arithmetic density",
+      "definition": "Total population divided by total land area.",
+      "example": "This measure compares people with all land in a country.",
+      "contrast": "Physiological density uses only arable land.",
+      "source": {
+        "deck": "population",
+        "slide": 32
+      }
+    },
+    {
+      "id": "physiological",
+      "topic": "distribution",
+      "name": "Physiological density",
+      "definition": "Total population divided by the area of arable land.",
+      "example": "A country with little farmland can have high pressure on that farmland.",
+      "contrast": "Agricultural density counts farmers, rather than the entire population.",
+      "source": {
+        "deck": "population",
+        "slide": 32
+      }
+    },
+    {
+      "id": "agricultural",
+      "topic": "distribution",
+      "name": "Agricultural density",
+      "definition": "Number of farmers divided by the area of arable land.",
+      "example": "Mechanized farming can allow relatively few farmers to cultivate large areas.",
+      "contrast": "A low agricultural density does not automatically mean low food output.",
+      "source": {
+        "deck": "population",
+        "slide": 32
+      }
+    },
+    {
+      "id": "arable",
+      "topic": "distribution",
+      "name": "Arable land",
+      "definition": "Land suitable for growing crops.",
+      "example": "The physiological-density denominator excludes land unsuitable for crops.",
+      "contrast": "Arable land is a smaller category than all land.",
+      "source": {
+        "deck": "population",
+        "slide": 32
+      }
+    },
+    {
+      "id": "cartogram",
+      "topic": "distribution",
+      "name": "Population cartogram",
+      "definition": "A map that resizes geographic areas to represent population instead of land area.",
+      "example": "A populous country can look larger than a physically vast but less populous country.",
+      "contrast": "A conventional map’s area does not directly show population.",
+      "source": {
+        "deck": "population",
+        "slide": 13
+      }
+    },
+    {
+      "id": "regional-variation",
+      "topic": "distribution",
+      "name": "Regional variation",
+      "definition": "Differences between places within a larger region or country.",
+      "example": "The slides contrast Brazil’s more populated eastern areas with its sparse interior.",
+      "contrast": "A national average does not describe every local area.",
+      "source": {
+        "deck": "population",
+        "slide": 21
+      }
+    },
+    {
+      "id": "carrying-capacity",
+      "topic": "distribution",
+      "name": "Carrying capacity",
+      "definition": "The population an environment can support with its available resources and conditions.",
+      "example": "Resource depletion and pollution can indicate pressure on local resources.",
+      "contrast": "A high density alone is not enough to prove resources are insufficient.",
+      "source": {
+        "deck": "population",
+        "slide": 35
+      }
+    },
+    {
+      "id": "cbr",
+      "topic": "rates",
+      "name": "Crude birth rate (CBR)",
+      "definition": "Live births in one year per 1,000 people in the total population.",
+      "example": "CBR 20 means 20 live births per 1,000 residents that year.",
+      "contrast": "CBR is not children per woman; that is TFR.",
+      "source": {
+        "deck": "population",
+        "slide": 43
+      }
+    },
+    {
+      "id": "cdr",
+      "topic": "rates",
+      "name": "Crude death rate (CDR)",
+      "definition": "Deaths in one year per 1,000 people in the total population.",
+      "example": "An older population can have a relatively high CDR even with good health care.",
+      "contrast": "CDR includes all ages; infant mortality counts deaths before age one.",
+      "source": {
+        "deck": "population",
+        "slide": 43
+      }
+    },
+    {
+      "id": "nir",
+      "topic": "rates",
+      "name": "Natural increase rate (NIR)",
+      "definition": "Annual population change from births minus deaths, expressed as a percentage.",
+      "example": "Births above deaths produce positive natural increase.",
+      "contrast": "Immigration and emigration are separate from natural increase.",
+      "source": {
+        "deck": "population",
+        "slide": 43
+      }
+    },
+    {
+      "id": "natural-decrease",
+      "topic": "rates",
+      "name": "Natural decrease",
+      "definition": "A decline caused by deaths exceeding births.",
+      "example": "A country with CBR below CDR has negative NIR.",
+      "contrast": "Positive net immigration can still offset natural decrease.",
+      "source": {
+        "deck": "population",
+        "slide": 106
+      }
+    },
+    {
+      "id": "doubling",
+      "topic": "rates",
+      "name": "Doubling time",
+      "definition": "Approximate time needed for a population to double at a constant positive growth rate.",
+      "example": "A higher positive NIR generally means a shorter doubling time.",
+      "contrast": "The rule of 70 is an approximation; real rates can change.",
+      "source": {
+        "deck": "population",
+        "slide": 52
+      }
+    },
+    {
+      "id": "tfr",
+      "topic": "rates",
+      "name": "Total fertility rate (TFR)",
+      "definition": "Average number of children a woman would have during her childbearing years under prevailing fertility rates.",
+      "example": "TFR is stated in children per woman.",
+      "contrast": "It is not annual births per 1,000 people.",
+      "source": {
+        "deck": "population",
+        "slide": 54
+      }
+    },
+    {
+      "id": "imr",
+      "topic": "rates",
+      "name": "Infant mortality rate (IMR)",
+      "definition": "Deaths before age one per 1,000 live births.",
+      "example": "This measure focuses on infant survival.",
+      "contrast": "Its denominator is live births, not the total population.",
+      "source": {
+        "deck": "population",
+        "slide": 56
+      }
+    },
+    {
+      "id": "replacement",
+      "topic": "rates",
+      "name": "Replacement-level fertility",
+      "definition": "Fertility at which one generation replaces itself over time; about 2.1 children per woman in low-mortality settings.",
+      "example": "Below-replacement fertility can contribute to aging.",
+      "contrast": "The 2.1 figure is a TFR, not a 2.1% NIR.",
+      "source": {
+        "deck": "population",
+        "slide": 61
+      }
+    },
+    {
+      "id": "momentum",
+      "topic": "rates",
+      "name": "Population momentum",
+      "definition": "Continued growth influenced by an existing large younger generation reaching childbearing ages.",
+      "example": "Births can remain numerous even after families begin having fewer children.",
+      "contrast": "Falling fertility does not always stop growth immediately.",
+      "source": {
+        "deck": "population",
+        "slide": 61
+      }
+    },
+    {
+      "id": "age-structure",
+      "topic": "pyramids",
+      "name": "Age structure",
+      "definition": "The distribution of a population among age groups.",
+      "example": "A large elderly share affects needs for retirement and health services.",
+      "contrast": "Two countries with similar totals can have different age structures.",
+      "source": {
+        "deck": "population",
+        "slide": 78
+      }
+    },
+    {
+      "id": "dtm",
+      "topic": "dtm",
+      "name": "Demographic transition model (DTM)",
+      "definition": "A model of changes in birth rates, death rates, and natural increase over time.",
+      "example": "Mortality usually falls before fertility in the model.",
+      "contrast": "It is a model, not a fixed timetable or a guarantee of a country’s path.",
+      "source": {
+        "deck": "population",
+        "slide": 94
+      }
+    },
+    {
+      "id": "stage1",
+      "topic": "dtm",
+      "name": "DTM stage 1",
+      "definition": "High birth and death rates with little sustained natural increase.",
+      "example": "A historical pattern in which mortality offsets high fertility.",
+      "contrast": "Low growth alone does not identify stage 1; stage 4 also has low growth.",
+      "source": {
+        "deck": "population",
+        "slide": 96
+      }
+    },
+    {
+      "id": "stage2",
+      "topic": "dtm",
+      "name": "DTM stage 2",
+      "definition": "High birth rates with rapidly falling death rates, producing rapid natural growth.",
+      "example": "Improved sanitation and medical care reduce deaths before births fall.",
+      "contrast": "The main early change is mortality, not an immediate fertility decline.",
+      "source": {
+        "deck": "population",
+        "slide": 96
+      }
+    },
+    {
+      "id": "stage3",
+      "topic": "dtm",
+      "name": "DTM stage 3",
+      "definition": "Falling birth rates narrow the gap with already lower death rates.",
+      "example": "Population still grows when births remain above deaths.",
+      "contrast": "Slower growth is not the same as a shrinking population.",
+      "source": {
+        "deck": "population",
+        "slide": 99
+      }
+    },
+    {
+      "id": "stage4",
+      "topic": "dtm",
+      "name": "DTM stage 4",
+      "definition": "Low birth and death rates with little natural increase.",
+      "example": "A country can still grow through net immigration.",
+      "contrast": "Stage 4 has low rates; stage 1 has high rates.",
+      "source": {
+        "deck": "population",
+        "slide": 101
+      }
+    },
+    {
+      "id": "stage5",
+      "topic": "dtm",
+      "name": "Possible DTM stage 5",
+      "definition": "Birth rates below death rates, negative natural increase, and an aging population.",
+      "example": "A small young generation can contribute to a future workforce shortage.",
+      "contrast": "The slides present this as a possible fifth stage, not a universally agreed stage.",
+      "source": {
+        "deck": "population",
+        "slide": 105
+      }
+    },
+    {
+      "id": "zpg",
+      "topic": "dtm",
+      "name": "Zero natural increase",
+      "definition": "Births and deaths balance, giving an NIR of zero.",
+      "example": "Equal CBR and CDR produce no natural change.",
+      "contrast": "Total population can still change through migration.",
+      "source": {
+        "deck": "population",
+        "slide": 101
+      }
+    },
+    {
+      "id": "industrial-revolution",
+      "topic": "dtm",
+      "name": "Industrial revolution and mortality",
+      "definition": "Economic and technological changes helped reduce death rates in the model’s historical European transition.",
+      "example": "Improved living conditions supported survival as populations entered stage 2.",
+      "contrast": "Later countries could experience falling mortality through medical diffusion.",
+      "source": {
+        "deck": "population",
+        "slide": 96
+      }
+    },
+    {
+      "id": "medical-revolution",
+      "topic": "dtm",
+      "name": "Medical revolution",
+      "definition": "The spread of improved medical care that helped lower mortality in many developing countries.",
+      "example": "Deaths could fall while birth rates remained high.",
+      "contrast": "It explains entry into rapid-growth stage 2, not an automatic drop in births.",
+      "source": {
+        "deck": "population",
+        "slide": 96
+      }
+    },
+    {
+      "id": "pyramid",
+      "topic": "pyramids",
+      "name": "Population pyramid",
+      "definition": "A graph showing age groups and sex composition.",
+      "example": "Youngest groups appear at the bottom; males are typically left and females right.",
+      "contrast": "The shape shows composition, not just total population size.",
+      "source": {
+        "deck": "population",
+        "slide": 78
+      }
+    },
+    {
+      "id": "cohort",
+      "topic": "pyramids",
+      "name": "Age cohort",
+      "definition": "A group of people in a particular age range.",
+      "example": "Pyramids commonly use five-year age groups.",
+      "contrast": "A bulge can reflect a large birth cohort or age-selective migration.",
+      "source": {
+        "deck": "population",
+        "slide": 78
+      }
+    },
+    {
+      "id": "broad-base",
+      "topic": "pyramids",
+      "name": "Broad-base pyramid",
+      "definition": "A pyramid with large younger cohorts relative to older cohorts.",
+      "example": "A youthful population often needs extensive school and child services.",
+      "contrast": "The broad base points toward youth dependency, not elderly dependency.",
+      "source": {
+        "deck": "population",
+        "slide": 80
+      }
+    },
+    {
+      "id": "narrow-base",
+      "topic": "pyramids",
+      "name": "Narrow-base pyramid",
+      "definition": "A pyramid whose younger cohorts are small relative to middle or older cohorts.",
+      "example": "An aging population may have fewer new workers entering later.",
+      "contrast": "Shape alone does not prove an exact NIR or that migration is absent.",
+      "source": {
+        "deck": "population",
+        "slide": 103
+      }
+    },
+    {
+      "id": "dependency",
+      "topic": "pyramids",
+      "name": "Total dependency ratio",
+      "definition": "Ages 0–14 plus ages 65+, compared with ages 15–64.",
+      "example": "Both large child cohorts and large elderly cohorts can raise dependency.",
+      "contrast": "It is an age-based convention, not a count of everyone actually unemployed.",
+      "source": {
+        "deck": "population",
+        "slide": 81
+      }
+    },
+    {
+      "id": "youth-dependency",
+      "topic": "pyramids",
+      "name": "Youth dependency",
+      "definition": "The younger dependent population compared with the working-age population.",
+      "example": "Large child cohorts increase needs such as schools and child care.",
+      "contrast": "A high total ratio does not always come from young people.",
+      "source": {
+        "deck": "population",
+        "slide": 81
+      }
+    },
+    {
+      "id": "elderly-dependency",
+      "topic": "pyramids",
+      "name": "Elderly dependency",
+      "definition": "The older dependent population compared with the working-age population.",
+      "example": "Aging can increase demands for pensions and elderly health care.",
+      "contrast": "Use the working-age population as the comparison group.",
+      "source": {
+        "deck": "population",
+        "slide": 103
+      }
+    },
+    {
+      "id": "sex-ratio",
+      "topic": "pyramids",
+      "name": "Sex ratio",
+      "definition": "Number of males per 100 females.",
+      "example": "A ratio above 100 indicates more males than females overall.",
+      "contrast": "The sex ratio is not simply the percentage of the population that is male.",
+      "source": {
+        "deck": "population",
+        "slide": 84
+      }
+    },
+    {
+      "id": "aging",
+      "topic": "pyramids",
+      "name": "Population aging",
+      "definition": "An increase in the share of older people.",
+      "example": "Low fertility and longer survival can create a larger elderly share.",
+      "contrast": "An aging population can have a relatively high CDR despite strong medical care.",
+      "source": {
+        "deck": "population",
+        "slide": 103
+      }
+    },
+    {
+      "id": "pronatalist",
+      "topic": "policies",
+      "name": "Pronatalist policy",
+      "definition": "A policy intended to encourage more births.",
+      "example": "Payments, tax benefits, or parental support may encourage childbearing.",
+      "contrast": "Antinatalist policies aim to reduce births.",
+      "source": {
+        "deck": "population",
+        "slide": 108
+      }
+    },
+    {
+      "id": "antinatalist",
+      "topic": "policies",
+      "name": "Antinatalist policy",
+      "definition": "A policy intended to discourage births or lower fertility.",
+      "example": "Family-planning access can support smaller families.",
+      "contrast": "Judge a policy by its intended demographic effect, not just its name.",
+      "source": {
+        "deck": "population",
+        "slide": 108
+      }
+    },
+    {
+      "id": "family-planning",
+      "topic": "policies",
+      "name": "Family planning",
+      "definition": "Ways people can choose the number and timing of their children.",
+      "example": "Education and access to contraception are strategies in the slides.",
+      "contrast": "Cultural acceptance and access can vary within and between regions.",
+      "source": {
+        "deck": "population",
+        "slide": 108
+      }
+    },
+    {
+      "id": "women-opportunities",
+      "topic": "policies",
+      "name": "Changing role of women",
+      "definition": "Changes in education, employment, and reproductive choices that can affect fertility.",
+      "example": "Greater opportunities can contribute to later childbearing and smaller families.",
+      "contrast": "A demographic rate alone cannot prove the status of every woman in a country.",
+      "source": {
+        "deck": "population",
+        "slide": 101
+      }
+    },
+    {
+      "id": "malthus",
+      "topic": "health",
+      "name": "Malthusian theory",
+      "definition": "The argument that geometric population growth could outpace arithmetic food-supply growth.",
+      "example": "Malthus feared shortages when population grew faster than food production.",
+      "contrast": "Critics emphasize innovation and the possibility of expanding production.",
+      "source": {
+        "deck": "population",
+        "slide": 119
+      }
+    },
+    {
+      "id": "cornucopian",
+      "topic": "health",
+      "name": "Cornucopian perspective",
+      "definition": "The view that human ingenuity and innovation can expand resources and production.",
+      "example": "The slides discuss Julian Simon’s emphasis on human problem solving.",
+      "contrast": "It differs from a prediction that food production cannot respond to population.",
+      "source": {
+        "deck": "population",
+        "slide": 120
+      }
+    },
+    {
+      "id": "boserup",
+      "topic": "health",
+      "name": "Boserup’s thesis",
+      "definition": "Population pressure can encourage agricultural innovation and intensification.",
+      "example": "More people can stimulate farmers to develop more productive methods.",
+      "contrast": "It treats pressure as a stimulus for change rather than only a cause of shortage.",
+      "source": {
+        "deck": "population",
+        "slide": 121
+      }
+    },
+    {
+      "id": "neo-malthus",
+      "topic": "health",
+      "name": "Neo-Malthusian perspective",
+      "definition": "Concern that population pressure and unsustainable use can cause scarcity of resources beyond food.",
+      "example": "Scarcity can contribute to poverty and conflict.",
+      "contrast": "The concern extends beyond the original food-supply argument.",
+      "source": {
+        "deck": "population",
+        "slide": 121
+      }
+    },
+    {
+      "id": "overpopulation",
+      "topic": "health",
+      "name": "Overpopulation",
+      "definition": "A condition in which available resources cannot adequately sustain a population.",
+      "example": "Resources and consumption matter alongside population size.",
+      "contrast": "A large population or high density alone does not establish overpopulation.",
+      "source": {
+        "deck": "population",
+        "slide": 119
+      }
+    },
+    {
+      "id": "epidemiologic",
+      "topic": "health",
+      "name": "Epidemiologic transition",
+      "definition": "A model of changes in major health threats and causes of death.",
+      "example": "Infectious threats recede, while degenerative diseases become more prominent in later stages.",
+      "contrast": "The epidemiologic model concerns health threats; DTM concerns demographic rates.",
+      "source": {
+        "deck": "population",
+        "slide": 125
+      }
+    },
+    {
+      "id": "pestilence",
+      "topic": "health",
+      "name": "Pestilence and famine",
+      "definition": "Epidemiologic stage 1, with high mortality from infectious disease and famine.",
+      "example": "The class uses plague as a historical example.",
+      "contrast": "Do not confuse this with delayed degenerative diseases in stage 4.",
+      "source": {
+        "deck": "population",
+        "slide": 125
+      }
+    },
+    {
+      "id": "receding-pandemics",
+      "topic": "health",
+      "name": "Receding pandemics",
+      "definition": "Epidemiologic stage 2, when improved sanitation, nutrition, and medicine reduce infectious deaths.",
+      "example": "Cleaner water can lower disease mortality.",
+      "contrast": "Lower mortality does not mean all infectious disease has disappeared.",
+      "source": {
+        "deck": "population",
+        "slide": 126
+      }
+    },
+    {
+      "id": "degenerative",
+      "topic": "health",
+      "name": "Degenerative diseases",
+      "definition": "Chronic conditions associated with aging, prominent in epidemiologic stage 3.",
+      "example": "Cardiovascular disease and cancer are examples in the lecture.",
+      "contrast": "Stage 4 emphasizes delaying death from these conditions.",
+      "source": {
+        "deck": "population",
+        "slide": 129
+      }
+    },
+    {
+      "id": "delayed-degenerative",
+      "topic": "health",
+      "name": "Delayed degenerative diseases",
+      "definition": "Epidemiologic stage 4, in which improved treatment delays deaths from chronic disease.",
+      "example": "Medical treatment allows people with some chronic conditions to survive longer.",
+      "contrast": "The distinction involves the timing of death, not the disappearance of all chronic illness.",
+      "source": {
+        "deck": "population",
+        "slide": 129
+      }
+    },
+    {
+      "id": "re-emergence",
+      "topic": "health",
+      "name": "Reemerging infectious disease",
+      "definition": "The proposed epidemiologic stage 5 concern about renewed infectious threats.",
+      "example": "Drug resistance, poverty, and increased travel can support spread.",
+      "contrast": "This is separate from the possible fifth DTM stage of natural decrease.",
+      "source": {
+        "deck": "population",
+        "slide": 133
+      }
+    },
+    {
+      "id": "john-snow",
+      "topic": "health",
+      "name": "John Snow’s cholera investigation",
+      "definition": "Mapping cholera cases and water pumps helped investigate a contaminated local water source.",
+      "example": "Cases clustered around a particular pump.",
+      "contrast": "The pump example concerns contaminated water, not a measure of fertility.",
+      "source": {
+        "deck": "population",
+        "slide": 128
+      }
+    },
+    {
+      "id": "mobility",
+      "topic": "migration",
+      "name": "Mobility",
+      "definition": "The broad term for human movement, including temporary and permanent movement.",
+      "example": "Commuting, visits, and migration are all forms of mobility.",
+      "contrast": "Migration is a more specific type of movement.",
+      "source": {
+        "deck": "migration",
+        "slide": 8
+      }
+    },
+    {
+      "id": "circulation",
+      "topic": "migration",
+      "name": "Circulation",
+      "definition": "Short-term or repetitive movement that does not constitute a permanent change of residence.",
+      "example": "A worker commutes to a city and returns home each evening.",
+      "contrast": "A permanent move to that city is migration.",
+      "source": {
+        "deck": "migration",
+        "slide": 8
+      }
+    },
+    {
+      "id": "migration",
+      "topic": "migration",
+      "name": "Migration",
+      "definition": "A permanent move to a new location.",
+      "example": "A household relocates its residence to another region.",
+      "contrast": "Daily travel without a permanent move is circulation.",
+      "source": {
+        "deck": "migration",
+        "slide": 9
+      }
+    },
+    {
+      "id": "immigration",
+      "topic": "migration",
+      "name": "Immigration",
+      "definition": "Movement into a place to settle.",
+      "example": "Someone moving from A to B is an immigrant to B.",
+      "contrast": "The same person is an emigrant from A.",
+      "source": {
+        "deck": "migration",
+        "slide": 9
+      }
+    },
+    {
+      "id": "emigration",
+      "topic": "migration",
+      "name": "Emigration",
+      "definition": "Movement out of a place to settle elsewhere.",
+      "example": "A person leaving A permanently is an emigrant from A.",
+      "contrast": "Immigration describes the destination’s perspective.",
+      "source": {
+        "deck": "migration",
+        "slide": 9
+      }
+    },
+    {
+      "id": "net-migration",
+      "topic": "migration",
+      "name": "Net migration",
+      "definition": "Immigrants minus emigrants.",
+      "example": "More arrivals than departures gives net in-migration.",
+      "contrast": "It does not include births and deaths.",
+      "source": {
+        "deck": "migration",
+        "slide": 9
+      }
+    },
+    {
+      "id": "international",
+      "topic": "migration",
+      "name": "International migration",
+      "definition": "A permanent move between countries.",
+      "example": "A person moves from Mexico to the United States.",
+      "contrast": "Crossing a regional boundary within one country is internal migration.",
+      "source": {
+        "deck": "migration",
+        "slide": 11
+      }
+    },
+    {
+      "id": "internal",
+      "topic": "migration",
+      "name": "Internal migration",
+      "definition": "A permanent move within one country.",
+      "example": "A family moves between regions or within a metropolitan area.",
+      "contrast": "Internal includes both interregional and intraregional movement.",
+      "source": {
+        "deck": "migration",
+        "slide": 11
+      }
+    },
+    {
+      "id": "interregional",
+      "topic": "migration",
+      "name": "Interregional migration",
+      "definition": "A permanent move from one region to another within a country.",
+      "example": "The slides describe movement from China’s interior toward coastal cities.",
+      "contrast": "Intraregional means within the same region.",
+      "source": {
+        "deck": "migration",
+        "slide": 53
+      }
+    },
+    {
+      "id": "intraregional",
+      "topic": "migration",
+      "name": "Intraregional migration",
+      "definition": "A permanent move within a region.",
+      "example": "A household moves from a central city to a nearby suburb.",
+      "contrast": "Interregional migration crosses between regions.",
+      "source": {
+        "deck": "migration",
+        "slide": 11
+      }
+    },
+    {
+      "id": "voluntary",
+      "topic": "migration",
+      "name": "Voluntary migration",
+      "definition": "A move made by choice, often for perceived opportunities or quality of life.",
+      "example": "A worker moves for a better job.",
+      "contrast": "Voluntary does not mean no pressures or constraints influence the choice.",
+      "source": {
+        "deck": "migration",
+        "slide": 11
+      }
+    },
+    {
+      "id": "forced",
+      "topic": "migration",
+      "name": "Forced migration",
+      "definition": "Movement compelled by threats, coercion, or severe circumstances.",
+      "example": "Persecution or conflict can force people to flee.",
+      "contrast": "Both internal displacement and cross-border flight can be forced.",
+      "source": {
+        "deck": "migration",
+        "slide": 21
+      }
+    },
+    {
+      "id": "push",
+      "topic": "migration",
+      "name": "Push factor",
+      "definition": "A condition at the origin that encourages or compels people to leave.",
+      "example": "A job shortage or drought can push people away.",
+      "contrast": "A pull factor is an attraction at the destination.",
+      "source": {
+        "deck": "migration",
+        "slide": 20
+      }
+    },
+    {
+      "id": "pull",
+      "topic": "migration",
+      "name": "Pull factor",
+      "definition": "An attraction at a destination that encourages people to move there.",
+      "example": "Employment opportunities can pull workers toward a city.",
+      "contrast": "A lack of jobs at the origin is a push factor.",
+      "source": {
+        "deck": "migration",
+        "slide": 20
+      }
+    },
+    {
+      "id": "place-utility",
+      "topic": "migration",
+      "name": "Place utility",
+      "definition": "A person’s satisfaction with a location, based on perceived past or future rewards.",
+      "example": "A place offering desired work and housing can have high utility for a migrant.",
+      "contrast": "It depends on perceptions and goals; not everyone values a place the same way.",
+      "source": {
+        "deck": "migration",
+        "slide": 42
+      }
+    },
+    {
+      "id": "obstacle",
+      "topic": "migration",
+      "name": "Intervening obstacle",
+      "definition": "A barrier that makes a migration journey harder or prevents it.",
+      "example": "Entry documentation or a mountain crossing can hinder a move.",
+      "contrast": "An opportunity is an attractive alternative, not a barrier.",
+      "source": {
+        "deck": "migration",
+        "slide": 73
+      }
+    },
+    {
+      "id": "opportunity",
+      "topic": "migration",
+      "name": "Intervening opportunity",
+      "definition": "An alternative encountered before the planned destination that can redirect migration.",
+      "example": "A migrant accepts a suitable job in a town along the route.",
+      "contrast": "It differs from the obstacles that block or delay movement.",
+      "source": {
+        "deck": "migration",
+        "slide": 8
+      }
+    },
+    {
+      "id": "friction",
+      "topic": "migration",
+      "name": "Friction of distance",
+      "definition": "Increasing time, cost, and effort associated with a longer journey.",
+      "example": "A longer move can be harder to afford.",
+      "contrast": "Distance can discourage movement without making all long moves impossible.",
+      "source": {
+        "deck": "migration",
+        "slide": 42
+      }
+    },
+    {
+      "id": "gravity",
+      "topic": "migration",
+      "name": "Gravity model",
+      "definition": "A model in which interaction generally increases with population size and decreases with distance.",
+      "example": "A large nearby city may attract stronger interaction than a small distant one.",
+      "contrast": "This is a tendency, not a guarantee about an individual migrant.",
+      "source": {
+        "deck": "migration",
+        "slide": 10
+      }
+    },
+    {
+      "id": "ravenstein",
+      "topic": "migration",
+      "name": "Ravenstein’s migration generalizations",
+      "definition": "General tendencies such as common short-distance moves and long-distance movement toward economic centers.",
+      "example": "A major city can attract migrants from farther away.",
+      "contrast": "These are generalizations, not rules that describe every move.",
+      "source": {
+        "deck": "migration",
+        "slide": 10
+      }
+    },
+    {
+      "id": "zelinsky",
+      "topic": "migration",
+      "name": "Zelinsky’s migration transition",
+      "definition": "A model connecting types of migration with stages of demographic transition.",
+      "example": "The class diagram links stage 2 with emigration and rural-to-urban movement.",
+      "contrast": "Later stages emphasize immigration and city-to-suburb movement in the slide diagram.",
+      "source": {
+        "deck": "migration",
+        "slide": 18
+      }
+    },
+    {
+      "id": "step",
+      "topic": "migration",
+      "name": "Step migration",
+      "definition": "A series of permanent moves through intermediate locations.",
+      "example": "Farm → small town → regional city → large city.",
+      "contrast": "A step sequence can also be international; the categories can overlap.",
+      "source": {
+        "deck": "migration",
+        "slide": 44
+      }
+    },
+    {
+      "id": "chain",
+      "topic": "migration",
+      "name": "Chain migration",
+      "definition": "Movement supported by relatives or social networks who migrated earlier.",
+      "example": "Relatives help a later migrant find housing and work.",
+      "contrast": "Step migration describes a sequence of locations, not the family network.",
+      "source": {
+        "deck": "migration",
+        "slide": 44
+      }
+    },
+    {
+      "id": "suburbanization",
+      "topic": "migration",
+      "name": "Suburbanization",
+      "definition": "Movement from central cities to surrounding suburbs.",
+      "example": "Housing and lifestyle preferences can influence these moves.",
+      "contrast": "A move into a remote rural area is counterurbanization instead.",
+      "source": {
+        "deck": "migration",
+        "slide": 58
+      }
+    },
+    {
+      "id": "counterurban",
+      "topic": "migration",
+      "name": "Counterurbanization",
+      "definition": "Net movement from urban areas toward rural areas.",
+      "example": "Natural amenities can attract people toward rural parts of the West.",
+      "contrast": "Suburbs remain part of a metropolitan region; rural destinations differ.",
+      "source": {
+        "deck": "migration",
+        "slide": 62
+      }
+    },
+    {
+      "id": "countermigration",
+      "topic": "migration",
+      "name": "Countermigration",
+      "definition": "Return movement toward migrants’ country or place of origin.",
+      "example": "A migrant returns to live in the homeland.",
+      "contrast": "Counterurbanization refers specifically to urban-to-rural movement.",
+      "source": {
+        "deck": "migration",
+        "slide": 42
+      }
+    },
+    {
+      "id": "refugee",
+      "topic": "migration",
+      "name": "Refugee",
+      "definition": "In the class distinction, someone forced across a national border who cannot safely return because of persecution.",
+      "example": "Conflict and persecution can lead to cross-border flight.",
+      "contrast": "An IDP remains inside the country; an asylum seeker requests recognition and protection.",
+      "source": {
+        "deck": "migration",
+        "slide": 21
+      }
+    },
+    {
+      "id": "idp",
+      "topic": "migration",
+      "name": "Internally displaced person (IDP)",
+      "definition": "Someone forced from home who remains within the same country.",
+      "example": "A family flees conflict to a safer region inside its country.",
+      "contrast": "The national-border distinction separates IDPs from cross-border refugee movement.",
+      "source": {
+        "deck": "migration",
+        "slide": 22
+      }
+    },
+    {
+      "id": "asylum",
+      "topic": "migration",
+      "name": "Asylum seeker",
+      "definition": "Someone requesting recognition and protection as a refugee in another country.",
+      "example": "A person applies for protection after fleeing persecution.",
+      "contrast": "Applying does not mean refugee status or citizenship has already been granted.",
+      "source": {
+        "deck": "migration",
+        "slide": 22
+      }
+    },
+    {
+      "id": "guest-worker",
+      "topic": "migration",
+      "name": "Guest worker",
+      "definition": "A migrant who moves to work in a host country, often through a temporary labor arrangement.",
+      "example": "The slides discuss Turkish workers in Germany and labor in Southwest Asia.",
+      "contrast": "Guest-worker movement is connected with labor demand, not just family reunification.",
+      "source": {
+        "deck": "migration",
+        "slide": 29
+      }
+    },
+    {
+      "id": "brain-drain",
+      "topic": "migration",
+      "name": "Brain drain",
+      "definition": "The loss of highly skilled people through emigration.",
+      "example": "A sending country loses trained doctors to jobs abroad.",
+      "contrast": "Remittances may support households but do not directly replace lost skills.",
+      "source": {
+        "deck": "migration",
+        "slide": 100
+      }
+    },
+    {
+      "id": "remittance",
+      "topic": "migration",
+      "name": "Remittance",
+      "definition": "Money migrants send to people in their place of origin.",
+      "example": "A worker abroad sends earnings home to relatives.",
+      "contrast": "Money is moving; the term does not describe the migrant’s return journey.",
+      "source": {
+        "deck": "migration",
+        "slide": 90
+      }
+    },
+    {
+      "id": "quota",
+      "topic": "migration",
+      "name": "Immigration quota",
+      "definition": "A numerical limit or allocation controlling admission.",
+      "example": "The lecture discusses historical U.S. national-origins quotas.",
+      "contrast": "The 1965 change ended the national-origins system, not all numerical immigration limits.",
+      "source": {
+        "deck": "migration",
+        "slide": 98
+      }
+    },
+    {
+      "id": "family-reunification",
+      "topic": "migration",
+      "name": "Family reunification",
+      "definition": "Migration policy or movement that brings family members together.",
+      "example": "An earlier migrant’s relatives join the household later.",
+      "contrast": "It can support chain migration; skills-based preferences serve a different aim.",
+      "source": {
+        "deck": "migration",
+        "slide": 100
+      }
+    },
+    {
+      "id": "selective-policy",
+      "topic": "migration",
+      "name": "Selective immigration policy",
+      "definition": "An approach that prioritizes some applicants or categories.",
+      "example": "Family connections and employment skills are lecture examples.",
+      "contrast": "These class concepts do not establish the current legal status of a particular applicant.",
+      "source": {
+        "deck": "migration",
+        "slide": 100
+      }
+    }
+  ],
+  "stages": [
+    {
+      "n": 1,
+      "name": "Low growth",
+      "births": "High",
+      "deaths": "High",
+      "growth": "Little sustained increase",
+      "shape": "expanding",
+      "why": "Births and deaths largely offset one another. Famine and infectious disease contribute to high mortality in the historical model.",
+      "transition": "The major next change is a decline in deaths.",
+      "services": "High mortality limits sustained growth; do not assume a broad base alone proves this stage.",
+      "slide": 96,
+      "migration": "High daily or seasonal mobility in the slide’s migration-transition diagram."
+    },
+    {
+      "n": 2,
+      "name": "Rapid growth",
+      "births": "High",
+      "deaths": "Falling rapidly",
+      "growth": "High natural increase",
+      "shape": "expanding",
+      "why": "Sanitation, nutrition, and medical improvements lower deaths before births decline. The gap between the two rates becomes large.",
+      "transition": "The next shift is declining fertility and births.",
+      "services": "Large younger cohorts often create high youth dependency and demand for schools.",
+      "slide": 96,
+      "migration": "Zelinsky’s slide diagram shows high emigration and rural-to-urban movement."
+    },
+    {
+      "n": 3,
+      "name": "Slowing growth",
+      "births": "Falling",
+      "deaths": "Low / declining",
+      "growth": "Positive, but slowing",
+      "shape": "stable",
+      "why": "Family planning and social and economic changes contribute to smaller families. Births still exceed deaths, so population can keep growing.",
+      "transition": "The birth–death gap narrows toward the low rates of stage 4.",
+      "services": "A growing working-age share may lower dependency, depending on age structure.",
+      "slide": 99,
+      "migration": "The lecture diagram associates this stage with immigration and city-to-suburb movement."
+    },
+    {
+      "n": 4,
+      "name": "Low growth",
+      "births": "Low",
+      "deaths": "Low",
+      "growth": "Low or near zero",
+      "shape": "stable",
+      "why": "Low fertility and mortality leave a small natural gap. Changes in women’s opportunities and access to family planning help explain low fertility.",
+      "transition": "If births stay below deaths, a possible stage 5 pattern may develop.",
+      "services": "Aging can increase elderly dependency. Migration can still raise total population.",
+      "slide": 101,
+      "migration": "The lecture diagram continues the stage 3 pattern of immigration and intraregional movement."
+    },
+    {
+      "n": 5,
+      "name": "Possible natural decrease",
+      "births": "Very low",
+      "deaths": "Above births",
+      "growth": "Negative natural increase",
+      "shape": "aging",
+      "why": "Births fall below deaths in an aging population. Small younger cohorts may contribute to a future workforce shortage.",
+      "transition": "The slides describe a possible fifth stage, which is not universally agreed.",
+      "services": "More retirement and elderly health services may be needed relative to available workers.",
+      "slide": 105,
+      "migration": "Immigration may offset natural decrease; stage alone does not determine a country’s total change."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "distribution",
+      "title": "Where people live",
+      "subtitle": "Distribution, physical setting, and three kinds of density",
+      "slides": [
+        11,
+        13,
+        15,
+        21,
+        32,
+        38
+      ],
+      "takeaway": "A national average can hide crowded clusters and sparsely settled areas.",
+      "sections": [
+        [
+          "Read the pattern",
+          "Population distribution describes where people live; concentration describes clustering. Your slides identify East Asia, South Asia, Southeast Asia, and Western Europe as major clusters. Fertile, lower-lying places and connections to water routes can attract settlement."
+        ],
+        [
+          "Choose the right density",
+          "Arithmetic density compares all people with all land. Physiological density compares all people with arable land. Agricultural density compares farmers with arable land. The denominator and numerator change the question being answered."
+        ],
+        [
+          "Apply it",
+          "Two countries can have the same arithmetic density but different physiological densities if one has much less farmland. High physiological density signals pressure on arable land; it does not by itself prove that a country cannot feed itself."
+        ]
+      ],
+      "confusions": [
+        [
+          "Site",
+          "Features at a place, such as fertile soil.",
+          "Situation",
+          "Connections and relative location, such as access to an ocean."
+        ],
+        [
+          "Distribution",
+          "The spatial pattern.",
+          "Density",
+          "Population compared with an area."
+        ]
+      ]
+    },
+    {
+      "id": "rates",
+      "title": "What the measures mean",
+      "subtitle": "CBR, CDR, NIR, TFR, IMR, and population momentum",
+      "slides": [
+        43,
+        52,
+        54,
+        56,
+        61,
+        71
+      ],
+      "takeaway": "Most questions ask what a measure means or what pattern it suggests—not a long calculation.",
+      "sections": [
+        [
+          "Spell out the rates",
+          "CBR is crude birth rate: annual live births per 1,000 residents. CDR is crude death rate: annual deaths per 1,000 residents. NIR is natural increase rate: annual change from births minus deaths, expressed as a percent. Migration is separate."
+        ],
+        [
+          "Keep the units separate",
+          "TFR is children per woman, while IMR is deaths before age one per 1,000 live births. Do not substitute one for another. Replacement-level fertility is about 2.1 children per woman in low-mortality settings; it is not a 2.1% NIR."
+        ],
+        [
+          "Interpret rather than memorize a number",
+          "A larger positive birth–death gap means faster natural growth and usually a shorter doubling time. A large younger generation can keep births high even after fertility falls—population momentum. An older country may have a high CDR because age structure affects crude rates."
+        ]
+      ],
+      "confusions": [
+        [
+          "CBR",
+          "Births in one year per 1,000 people.",
+          "TFR",
+          "Children per woman over childbearing years."
+        ],
+        [
+          "CDR",
+          "Deaths across all ages per 1,000 people.",
+          "IMR",
+          "Infant deaths per 1,000 live births."
+        ]
+      ]
+    },
+    {
+      "id": "dtm",
+      "title": "Explain the DTM",
+      "subtitle": "Know the rates, transitions, and why growth changes",
+      "slides": [
+        94,
+        95,
+        96,
+        99,
+        101,
+        105,
+        106
+      ],
+      "takeaway": "Deaths fall first in stage 2; births fall in stage 3. Low growth can occur for very different reasons.",
+      "sections": [
+        [
+          "Stages 1 and 2",
+          "Stage 1 has high births and high deaths, with little sustained natural increase. Your slides classify no present-day country as stage 1. Stage 2 begins as mortality falls while births remain high, creating rapid growth."
+        ],
+        [
+          "Stages 3 and 4",
+          "In stage 3, births decline and the gap narrows, but population still grows if births exceed deaths. In stage 4, both rates are low and natural increase is small. Net immigration can still increase total population."
+        ],
+        [
+          "Possible stage 5 and model limits",
+          "The proposed fifth stage has births below deaths and high elderly dependency. The DTM has a Western European historical basis. Different countries can follow different timelines; a higher stage is not a score of a country’s value."
+        ]
+      ],
+      "confusions": [
+        [
+          "Stage 1",
+          "High births + high deaths.",
+          "Stage 4",
+          "Low births + low deaths."
+        ],
+        [
+          "Stage 3",
+          "Growth slows but may stay positive.",
+          "Possible stage 5",
+          "Deaths exceed births: natural decrease."
+        ]
+      ]
+    },
+    {
+      "id": "pyramids",
+      "title": "Read population pyramids",
+      "subtitle": "Age, sex composition, and high or low dependency",
+      "slides": [
+        78,
+        80,
+        81,
+        84,
+        103,
+        105
+      ],
+      "takeaway": "Look at the base, middle, and top before drawing conclusions.",
+      "sections": [
+        [
+          "Read the axes",
+          "Youngest cohorts appear at the bottom and older cohorts above them. Males are normally left and females right. Bars can show percent or count; always read the labels. Age groups are often five-year cohorts."
+        ],
+        [
+          "Recognize the shapes",
+          "A broad base means large younger cohorts and often high youth dependency. A more rectangular structure has more similarly sized younger and working-age cohorts. A narrow base with a relatively large older population suggests aging and potential elderly dependency."
+        ],
+        [
+          "Connect shape with services",
+          "A youthful population may need schools and child care. An older population may need retirement and elderly health services. The ratio compares dependent ages with working ages, not dependents with the whole population. Migration can create local bulges, such as a college-age population."
+        ]
+      ],
+      "confusions": [
+        [
+          "High youth dependency",
+          "Many children relative to working ages.",
+          "High elderly dependency",
+          "Many older adults relative to working ages."
+        ],
+        [
+          "A pyramid’s shape",
+          "Age and sex composition.",
+          "A guaranteed DTM stage",
+          "Requires additional birth/death and historical information."
+        ]
+      ]
+    },
+    {
+      "id": "policies",
+      "title": "Population policies",
+      "subtitle": "Intent, effects, and the changing role of women",
+      "slides": [
+        101,
+        107,
+        108,
+        111
+      ],
+      "takeaway": "Classify a policy by what it encourages, then explain its likely demographic effect.",
+      "sections": [
+        [
+          "Pro or anti?",
+          "Pronatalist policies encourage births; examples include financial benefits for parents. Antinatalist approaches seek lower fertility. Family planning, education, health care, and access to contraception are approaches in the slides."
+        ],
+        [
+          "Why policy varies",
+          "A low-fertility, aging country may encourage births to support a future workforce. A country seeking slower growth may expand family planning. Cultural and religious attitudes, economic conditions, and access affect outcomes."
+        ],
+        [
+          "Consider timing and consequences",
+          "Policies do not change age structure immediately. A large younger generation creates momentum; low fertility over time can contribute to aging. Education, employment, and reproductive choices influence family decisions, but a single rate does not prove every individual’s situation."
+        ]
+      ],
+      "confusions": [
+        [
+          "Pronatalist",
+          "Encourage births.",
+          "Antinatalist",
+          "Discourage births or lower fertility."
+        ],
+        [
+          "Intent",
+          "What the policy tries to do.",
+          "Outcome",
+          "What actually happens, often with a delay."
+        ]
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Population, resources & health",
+      "subtitle": "Malthus and critics, epidemiologic stages, and health care",
+      "slides": [
+        119,
+        120,
+        121,
+        125,
+        126,
+        128,
+        129,
+        133,
+        143
+      ],
+      "takeaway": "Keep population-growth theories separate from models of changing health threats.",
+      "sections": [
+        [
+          "Compare the theories",
+          "Malthus argued that geometric population growth could outpace arithmetic food growth. Cornucopian critics emphasize innovation and expanding resources. Boserup links population pressure with agricultural improvements. Neo-Malthusians extend scarcity concerns beyond food."
+        ],
+        [
+          "Follow changing health threats",
+          "Epidemiologic stage 1 concerns infectious disease and famine. Stage 2 features receding infectious mortality through sanitation, nutrition, and medicine. Stage 3 emphasizes degenerative diseases; stage 4 delays deaths from them through treatment."
+        ],
+        [
+          "Explain variation",
+          "Drug resistance, poverty, and increased travel help explain the proposed reemergence of infectious disease. Resources and access to care differ among regions. John Snow’s cholera map illustrates how geographic patterns can help investigate a contaminated water source."
+        ]
+      ],
+      "confusions": [
+        [
+          "DTM",
+          "Births, deaths, and natural increase.",
+          "Epidemiologic transition",
+          "Changing health threats and causes of death."
+        ],
+        [
+          "Stage 3 health pattern",
+          "Degenerative disease becomes prominent.",
+          "Stage 4 health pattern",
+          "Treatment delays deaths from those conditions."
+        ]
+      ]
+    },
+    {
+      "id": "migration",
+      "title": "Explain migration",
+      "subtitle": "Reasons, routes, obstacles, and effects on origins and destinations",
+      "slides": [
+        8,
+        9,
+        10,
+        11,
+        18,
+        20,
+        21,
+        22,
+        27,
+        42,
+        44,
+        53,
+        58,
+        62,
+        73,
+        90,
+        98,
+        100
+      ],
+      "deck": "migration",
+      "takeaway": "Identify the origin, destination, reason, and scale before naming the type of movement.",
+      "sections": [
+        [
+          "Start with the vocabulary",
+          "Migration changes permanent residence; circulation is short-term or repetitive mobility. Immigration is arrival and emigration is departure. International migration crosses a country border; internal migration includes interregional and intraregional moves."
+        ],
+        [
+          "Explain the decision and route",
+          "Push factors occur at the origin and pull factors attract people to a destination. Economic, environmental, and political factors can combine. An obstacle hinders a move; an intervening opportunity offers an alternative along the way. Step migration uses intermediate locations; chain migration uses earlier migrants’ networks."
+        ],
+        [
+          "Distinguish displaced people",
+          "Refugees cross national borders after being forced to flee; IDPs stay inside their country. Asylum seekers request refugee protection. Categories answer different questions: a route can be both step migration and international migration."
+        ],
+        [
+          "Connect models and places",
+          "Ravenstein’s generalizations and the gravity model help explain distance and economic centers. Zelinsky connects migration to DTM stages. The slides trace rural-to-urban, city-to-suburb, counterurban, and interregional patterns in several countries."
+        ],
+        [
+          "Consider both sides",
+          "Guest workers respond to labor demand. Brain drain removes skilled workers from sending areas, while remittances send money home. Family reunification and skills-based preferences are examples of selective policy. Treat the lecture’s historical policy cases as historical, rather than assuming they describe current law."
+        ]
+      ],
+      "confusions": [
+        [
+          "Immigrant",
+          "Arriving at the destination.",
+          "Emigrant",
+          "Leaving the origin."
+        ],
+        [
+          "Step migration",
+          "A sequence of locations.",
+          "Chain migration",
+          "Social or family networks support movement."
+        ],
+        [
+          "Refugee",
+          "Crosses an international border.",
+          "IDP",
+          "Remains within the home country."
+        ]
+      ]
+    }
+  ]
+}

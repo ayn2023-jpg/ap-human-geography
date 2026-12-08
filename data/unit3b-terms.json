@@ -1,0 +1,1841 @@
+[
+  {
+    "id": "3b-term-ethnicity",
+    "name": "Ethnicity",
+    "definition": "A shared identity based on cultural heritage, ancestry, or traditions.",
+    "example": "A family maintains a heritage language and annual festivals.",
+    "contrast": "Nationality can refer to belonging to a country or national community.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          12,
+          13
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-race",
+    "name": "Race",
+    "definition": "A social category often based on perceived physical traits.",
+    "example": "Racial categories in a census can change over time.",
+    "contrast": "Race does not predict someone’s language, religion, or behavior.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          12,
+          13,
+          25
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-nationality",
+    "name": "Nationality",
+    "definition": "A sense of belonging to a country or national community. In the citizenship comparison, it includes a legal tie to a state.",
+    "example": "A passport documents a legal connection to a country.",
+    "contrast": "Ethnicity is more closely tied to cultural heritage.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          105
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-racism",
+    "name": "Racism",
+    "definition": "Beliefs, actions, or systems that create or maintain racial hierarchy and unequal treatment.",
+    "example": "Discriminatory housing rules can keep families out of a neighborhood.",
+    "contrast": "Segregation is one way racism can shape space.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          25,
+          85
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-racist",
+    "name": "Racist",
+    "definition": "Describes a belief, action, or policy that expresses or reinforces racial hierarchy. It can also describe a person holding such views.",
+    "example": "A claim that one racial group is inherently superior is racist.",
+    "contrast": "Racist describes the view or person. Racism names the broader belief or pattern.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          25,
+          85
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-ethnic-enclave",
+    "name": "Ethnic enclave",
+    "definition": "An area where a particular ethnic group is concentrated within a larger area.",
+    "example": "A neighborhood’s heritage-language shops and organizations make its cultural identity visible.",
+    "contrast": "An ethnoburb is a suburban form of concentration.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          38,
+          39
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-enclave",
+    "name": "Enclave",
+    "definition": "In cultural geography, a concentration within a wider population. In political geography, a territory fully surrounded by another state.",
+    "example": "A culturally distinct neighborhood is an ethnic enclave.",
+    "contrast": "An exclave is defined by separation from its own state’s main territory.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          38,
+          39
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-exclave",
+    "name": "Exclave",
+    "definition": "A piece of a state’s territory separated from its main territory.",
+    "example": "Before Bangladesh became independent, India separated East Pakistan from West Pakistan.",
+    "contrast": "An exclave need not be completely surrounded by one foreign state.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          126,
+          127
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-ethnoburb",
+    "name": "Ethnoburb",
+    "definition": "A suburban area with a significant concentration of an ethnic group within a diverse population.",
+    "example": "A suburb has a cluster of businesses serving one heritage community.",
+    "contrast": "An ethnic neighborhood can be in the central city.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 39, 40",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          39,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3b-term-ethnic-mosaic",
+    "name": "Ethnic mosaic",
+    "definition": "A society in which groups live alongside one another and maintain distinct cultural traits.",
+    "example": "Different neighborhoods keep recognizable heritage traditions.",
+    "contrast": "A melting pot suggests blending into a more shared culture.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 35, 39",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          35,
+          39
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-ghetto",
+    "name": "Ghetto",
+    "definition": "A neighborhood where a minority population is concentrated, often under economic pressure or discriminatory restrictions.",
+    "example": "Housing discrimination limits a group’s ability to move out of a district.",
+    "contrast": "A voluntary enclave can form through social ties and shared resources.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          78
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-segregation",
+    "name": "Segregation",
+    "definition": "Separation of groups across spaces or institutions, such as schools or neighborhoods.",
+    "example": "A law requires racially separate public facilities.",
+    "contrast": "Residential clustering can also arise voluntarily.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          85,
+          89
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-apartheid",
+    "name": "Apartheid",
+    "definition": "South Africa’s former system of legally enforced racial separation and unequal rights.",
+    "example": "Rules limited where people classified into different racial groups could live or own property.",
+    "contrast": "Jim Crow was a distinct U.S. system that also enforced racial segregation.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          89,
+          92
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-jim-crow",
+    "name": "Jim Crow",
+    "definition": "Laws and practices that enforced racial segregation and inequality in the United States, especially in the South.",
+    "example": "A law required racially separate railcars.",
+    "contrast": "Brown v. Board held that separate public schools are inherently unequal.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 85, 86",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          85,
+          86
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-sharecropper",
+    "name": "Sharecropper",
+    "definition": "A farmer who pays for the use of land by giving its owner part of the crop.",
+    "example": "A farmer gives the owner part of the harvest rather than fixed cash rent.",
+    "contrast": "A sharecropper works the land and does not own it.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          74
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-triangular-slave-trade",
+    "name": "Triangular slave trade",
+    "definition": "A historical network connecting Europe, Africa, and the Americas, including the forced transportation of enslaved Africans.",
+    "example": "Routes carried manufactured goods, enslaved people, and plantation products.",
+    "contrast": "The Middle Passage refers to the forced crossing from Africa to the Americas.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          64,
+          66
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-middle-passage",
+    "name": "Middle Passage",
+    "definition": "The forced transatlantic voyage of enslaved Africans to the Americas.",
+    "example": "A ship carried captive people from West Africa to the Caribbean.",
+    "contrast": "It was one part of the larger Atlantic trading network.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 64, 66",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          64,
+          66
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-great-migration",
+    "name": "Great Migration",
+    "definition": "The large-scale movement of Black Americans from the U.S. South to cities elsewhere, especially during the twentieth century.",
+    "example": "A family moved north for industrial work and to escape Jim Crow.",
+    "contrast": "Moving between neighborhoods inside the destination city is intraregional.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 74, 75, 76",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          74,
+          75,
+          76
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-white-flight",
+    "name": "White flight",
+    "definition": "A pattern of white residents moving away from places undergoing racial change, often from cities to suburbs.",
+    "example": "Many white households leave a city neighborhood for nearby suburbs.",
+    "contrast": "Blockbusting describes agents’ discriminatory sales tactics.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 78, 80, 82",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          78,
+          80,
+          82
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-blockbusting",
+    "name": "Blockbusting",
+    "definition": "A practice in which real estate agents use fears of racial change to encourage low-price sales and profit on resale.",
+    "example": "An agent pressures homeowners to sell cheaply by stoking racial fears.",
+    "contrast": "White flight describes residents’ movement.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          78,
+          80
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-tipping-point",
+    "name": "Tipping point",
+    "definition": "A threshold in a neighborhood-change model after which the pace of change increases.",
+    "example": "Departures and arrivals accelerate after a threshold is reached.",
+    "contrast": "The threshold varies by context and does not define a universal percentage.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          78,
+          80
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-acculturation",
+    "name": "Acculturation",
+    "definition": "Adopting some traits from another culture through contact.",
+    "example": "A household learns the local language and keeps speaking its heritage language at home.",
+    "contrast": "Assimilation often includes replacement or loss of original traits.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          39
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-assimilation",
+    "name": "Assimilation",
+    "definition": "Becoming more similar to a dominant culture, often losing some earlier cultural traits.",
+    "example": "Later generations adopt the dominant language and stop using the heritage language.",
+    "contrast": "Acculturation can add practices while older ones continue.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          39
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-adaptation",
+    "name": "Adaptation",
+    "definition": "Adjusting a practice or way of life to new conditions.",
+    "example": "A community changes the season of a festival to fit its new climate.",
+    "contrast": "The practice can change while its core meaning remains.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          39
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-nation",
+    "name": "Nation",
+    "definition": "A people who share an identity and often a sense of political belonging.",
+    "example": "Kurds share a national identity across several countries.",
+    "contrast": "A state is a governed political territory.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 103, 105",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          105
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-state",
+    "name": "State",
+    "definition": "A territory with an established government and sovereignty.",
+    "example": "India is a state with its own government and territory.",
+    "contrast": "A nation is a community of people.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 103, 112",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          112
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-nation-state",
+    "name": "Nation-state",
+    "definition": "A state whose territory largely corresponds to a nation.",
+    "example": "Japan is often used as a model because its state and major national identity broadly overlap.",
+    "contrast": "A nation-state can still include minorities.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          112,
+          113
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-multiethnic-state",
+    "name": "Multiethnic state",
+    "definition": "A state with more than one ethnic group.",
+    "example": "A country includes several groups with different cultural heritages.",
+    "contrast": "Multinational emphasizes distinct national communities.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-multinational-state",
+    "name": "Multinational state",
+    "definition": "One sovereign state containing more than one national community.",
+    "example": "British citizenship can coexist with Scottish and Welsh national identities.",
+    "contrast": "A multiethnic state contains more than one ethnic group.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          109
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-stateless-nation",
+    "name": "Stateless nation",
+    "definition": "A nation without a sovereign state of its own.",
+    "example": "Kurdish communities span several states.",
+    "contrast": "A nation can maintain an identity even without its own independent territory.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 129, 130",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          129,
+          130
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-nationalism",
+    "name": "Nationalism",
+    "definition": "Loyalty and devotion to a nation.",
+    "example": "People rally around shared national symbols.",
+    "contrast": "Ethnonationalism makes ethnic heritage central to national belonging.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          103,
+          114
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-ethnonationalism",
+    "name": "Ethnonationalism",
+    "definition": "A form of nationalism that defines national belonging through ethnic identity.",
+    "example": "A movement treats one ancestry as the basis for full national membership.",
+    "contrast": "Ethnocentrism is judging other cultures by the standards of one’s own.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 114, 145",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          114,
+          145
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-subnationalism",
+    "name": "Subnationalism",
+    "definition": "Political identification with a distinct nation or region within a larger state.",
+    "example": "A regional national movement seeks more control over local affairs.",
+    "contrast": "Its focus is a community within the state.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 102, 109",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          102,
+          109
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3b-term-self-determination",
+    "name": "Self-determination",
+    "definition": "A people’s ability to decide its political status and how it is governed.",
+    "example": "A national community seeks autonomy or independence.",
+    "contrast": "It can involve autonomy within a state or the creation of a state.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          129,
+          131
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-centripetal-force",
+    "name": "Centripetal force",
+    "definition": "A force that strengthens unity among people or regions.",
+    "example": "Shared institutions help communities work together.",
+    "contrast": "A centrifugal force increases division.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          114,
+          116
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-centrifugal-force",
+    "name": "Centrifugal force",
+    "definition": "A force that weakens unity and increases division.",
+    "example": "Excluding a group from political power fuels pressure for separation.",
+    "contrast": "The same policy can unify some people and divide others.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 114, 116",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          114,
+          116
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-balkanization",
+    "name": "Balkanization",
+    "definition": "The breakup of a larger political area into smaller, often competing units.",
+    "example": "Yugoslavia fragmented into successor states.",
+    "contrast": "Balkanized describes the resulting fragmented condition.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          120,
+          121
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-balkanized",
+    "name": "Balkanized",
+    "definition": "Fragmented into smaller, often competing political units.",
+    "example": "A former federation becomes several separate states.",
+    "contrast": "Balkanization is the process. Balkanized describes the result.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          120,
+          121
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-ethnocentrism",
+    "name": "Ethnocentrism",
+    "definition": "Judging other cultures by the standards of one’s own, often treating one’s own culture as superior.",
+    "example": "Someone calls another tradition inferior because it differs from their own.",
+    "contrast": "Xenophobia specifically involves fear or hostility toward perceived outsiders.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          145
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-xenophobia",
+    "name": "Xenophobia",
+    "definition": "Fear of or hostility toward foreigners or perceived outsiders.",
+    "example": "Newcomers are blamed because residents see them as foreign.",
+    "contrast": "Ethnocentrism uses one’s own culture as the standard for judging others.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slide 145",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          145
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-ethnic-cleansing",
+    "name": "Ethnic cleansing",
+    "definition": "The forced removal of an ethnic group from a territory to change who lives there.",
+    "example": "A militia drives families from a district to make it more homogeneous.",
+    "contrast": "Genocide requires intent to destroy a protected group, in whole or in part.",
+    "sourceLabel": "Chapter 7 vocabulary worksheet",
+    "sourceUrl": "https://docs.google.com/document/d/1wRDcjDxWdVrR2o6G7FDRKOkLIBe8xFyjyizvFhwwLpA/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          147,
+          149
+        ]
+      },
+      {
+        "key": "glossary",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-genocide",
+    "name": "Genocide",
+    "definition": "Acts committed with intent to destroy a national, ethnic, racial, or religious group, in whole or in part.",
+    "example": "The 1994 genocide targeted Tutsis in Rwanda.",
+    "contrast": "Ethnic cleansing focuses on removal from territory. The two can overlap.",
+    "sourceLabel": "Chapter 7 · Ethnicity slides · slides 147, 154, 161",
+    "sourceUrl": "https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit",
+    "source": [
+      {
+        "key": "e",
+        "slides": [
+          147,
+          154,
+          161
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ],
+    "verificationUrl": "https://www.un.org/en/genocide-prevention/definition"
+  },
+  {
+    "id": "3b-term-universalizing-religion",
+    "name": "Universalizing religion",
+    "definition": "A religion that seeks or welcomes adherents across cultures and places.",
+    "example": "Christianity, Islam, and Buddhism spread widely beyond their hearths.",
+    "contrast": "Ethnic religions are often rooted in a particular cultural community.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 9, 50",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          9,
+          50
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-ethnic-religion",
+    "name": "Ethnic religion",
+    "definition": "A religion strongly tied to a cultural group or homeland.",
+    "example": "Hinduism is concentrated in South Asia and is also practiced abroad.",
+    "contrast": "Migration can spread an ethnic religion without widespread missionary activity.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 9, 50, 53",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          9,
+          50,
+          53
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-branch",
+    "name": "Branch",
+    "definition": "A major division within a religion.",
+    "example": "Protestantism is a branch of Christianity.",
+    "contrast": "A denomination is usually a smaller division.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 16, 19",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          16,
+          19
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-denomination",
+    "name": "Denomination",
+    "definition": "A religious organization that groups local congregations within a broader tradition.",
+    "example": "Methodist denominations organize many local churches.",
+    "contrast": "A congregation is one local group.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 16, 22",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          16,
+          22
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-congregation",
+    "name": "Congregation",
+    "definition": "A local community that gathers for worship.",
+    "example": "People attending one local church form a congregation.",
+    "contrast": "A denomination may contain many congregations.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 16",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3b-term-sect",
+    "name": "Sect",
+    "definition": "In the class model, a smaller group that breaks away from an established denomination.",
+    "example": "Members leave an organization and form a separate religious group.",
+    "contrast": "A branch is a major division within the wider religion.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 16, 24",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          16,
+          24
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-monotheism",
+    "name": "Monotheism",
+    "definition": "Belief in one god.",
+    "example": "Judaism, Christianity, and Islam are monotheistic traditions.",
+    "contrast": "Polytheism refers to belief in multiple gods.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 65",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          65
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-polytheism",
+    "name": "Polytheism",
+    "definition": "Belief in or worship of multiple gods.",
+    "example": "An ancient community worships several gods associated with different parts of life.",
+    "contrast": "Monotheism refers to belief in one god.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 65",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          65
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-atheism",
+    "name": "Atheism",
+    "definition": "Lack of belief in any god, or the belief that no gods exist.",
+    "example": "A person says they do not believe in a god.",
+    "contrast": "Agnosticism concerns what can be known.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          9
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-agnosticism",
+    "name": "Agnosticism",
+    "definition": "The view that whether a god exists is unknown or unknowable.",
+    "example": "A person says they do not know whether any god exists.",
+    "contrast": "Atheism concerns lack of belief.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 9",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          9
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-abrahamic-religions",
+    "name": "Abrahamic religions",
+    "definition": "Judaism, Christianity, and Islam, each of which connects its tradition to Abraham.",
+    "example": "All three attach religious meaning to places in Jerusalem.",
+    "contrast": "Shared roots do not make their beliefs or practices identical.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 65, 170, 171",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          65,
+          170,
+          171
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-christianity",
+    "name": "Christianity",
+    "definition": "A universalizing religion based on the teachings of Jesus that arose in the eastern Mediterranean.",
+    "example": "Missionaries and adoption by rulers helped spread it across the Roman Empire.",
+    "contrast": "Roman Catholic, Protestant, and Eastern Orthodox are broad branches.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 19, 20, 80, 83",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          19,
+          20,
+          80,
+          83
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-islam",
+    "name": "Islam",
+    "definition": "A monotheistic, universalizing religion that arose in Arabia and follows teachings associated with Muhammad.",
+    "example": "Daily prayer and the Hajj are among the Five Pillars.",
+    "contrast": "Sunni and Shia are its two largest branches.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 37, 80, 93, 130",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          37,
+          80,
+          93,
+          130
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-five-pillars-of-islam",
+    "name": "Five Pillars of Islam",
+    "definition": "Core practices of Islam: profession of faith, prayer, charity, fasting in Ramadan, and pilgrimage for those able to make it.",
+    "example": "The Hajj is pilgrimage to Makkah.",
+    "contrast": "Ramadan is a month during which fasting is observed, not the pilgrimage.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 37, 129, 143",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          37,
+          129,
+          143
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-sunni-and-shia",
+    "name": "Sunni and Shia",
+    "definition": "The two largest branches of Islam. Their historical split concerned leadership after Muhammad’s death.",
+    "example": "Sunni is larger globally. Iran is a major Shia center.",
+    "contrast": "Religious branch and ethnicity are different categories.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 37, 41",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          37,
+          41
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-buddhism",
+    "name": "Buddhism",
+    "definition": "A universalizing religion based on the teachings of Siddhartha Gautama, originating on the Indian subcontinent.",
+    "example": "Missionaries and trade helped spread Buddhism across Asia.",
+    "contrast": "Its major branches have different regional concentrations.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 43, 79, 100",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          43,
+          79,
+          100
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-mahayana-theravada-and-vajrayana",
+    "name": "Mahayana, Theravada, and Vajrayana",
+    "definition": "Three major Buddhist traditions with different regional patterns.",
+    "example": "Mahayana is common in East Asia, Theravada in mainland Southeast Asia and Sri Lanka, and Vajrayana in Tibet and Mongolia.",
+    "contrast": "These are broad patterns with overlap.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 43, 44",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          43,
+          44
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-hinduism",
+    "name": "Hinduism",
+    "definition": "A diverse set of traditions rooted in South Asia and classified as an ethnic religion in class.",
+    "example": "The Ganges has sacred significance and is a site of pilgrimage.",
+    "contrast": "Hinduism developed over time without one known founder.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 53, 105, 133",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          53,
+          105,
+          133
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-judaism",
+    "name": "Judaism",
+    "definition": "A monotheistic tradition connected to Jewish peoplehood and ancestral traditions.",
+    "example": "Long-established Jewish diaspora communities live far from the religion’s hearth.",
+    "contrast": "The ethnic classification describes its connection to a people, even with communities worldwide.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 65, 66, 106",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          65,
+          66,
+          106
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-syncretism",
+    "name": "Syncretism",
+    "definition": "The blending of religious or cultural traditions.",
+    "example": "Some households observe Buddhist, Confucian, and Daoist practices.",
+    "contrast": "Relocation describes movement, while syncretism describes blending.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 56, 59",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          56,
+          59
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-confucianism",
+    "name": "Confucianism",
+    "definition": "An East Asian tradition emphasizing ethical behavior and social relationships.",
+    "example": "A teaching emphasizes responsibility within families and communities.",
+    "contrast": "Daoism often emphasizes harmony with the Dao and the natural world.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 56, 59",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          56,
+          59
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-daoism-taoism",
+    "name": "Daoism (Taoism)",
+    "definition": "A tradition rooted in China that emphasizes living in harmony with the Dao.",
+    "example": "Some sacred sites are connected to mountains or other features.",
+    "contrast": "The class notes discuss both its local roots and its ability to travel.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 59, 107",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          59,
+          107
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-shinto-and-kami",
+    "name": "Shinto and kami",
+    "definition": "Shinto is a tradition rooted in Japan. Kami are sacred presences associated with places, beings, or natural features.",
+    "example": "A shrine honors a kami connected to a mountain.",
+    "contrast": "Shinto practices can coexist with Buddhist traditions.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 107, 108",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          107,
+          108
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-animism",
+    "name": "Animism",
+    "definition": "Beliefs that spirits or spiritual agency are present in parts of the natural world.",
+    "example": "A community treats a river or tree as spiritually significant.",
+    "contrast": "Indigenous traditions vary and should not be treated as one identical faith.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 56, 62",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          56,
+          62
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-primal-or-indigenous-religions",
+    "name": "Primal or Indigenous religions",
+    "definition": "Diverse traditions rooted in the histories and places of Indigenous communities.",
+    "example": "A community’s ceremonies mark a relationship with its ancestral landscape.",
+    "contrast": "Animism is a concept that may describe some beliefs within different traditions.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 56, 61, 62",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          56,
+          61,
+          62
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-sikhism",
+    "name": "Sikhism",
+    "definition": "A religion founded by Guru Nanak in South Asia. The class groups it among universalizing religions.",
+    "example": "The Golden Temple in Amritsar is an important Sikh sacred place.",
+    "contrast": "Its roots in Punjab do not make it a branch of Hinduism or Islam.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 109, 135",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          109,
+          135
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-bah-faith",
+    "name": "Baháʼí Faith",
+    "definition": "A universalizing religion founded by Baháʼu’lláh in nineteenth-century Persia.",
+    "example": "It is an example of a faith that formed at a known hearth and spread beyond it.",
+    "contrast": "It is a distinct religion.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 109, 111",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          109,
+          111
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3b-term-religious-hearth",
+    "name": "Religious hearth",
+    "definition": "A place or region where a religion originated.",
+    "example": "The Arabian Peninsula is the hearth of Islam.",
+    "contrast": "A modern cluster can lie far from a hearth.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 79, 80, 105",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          79,
+          80,
+          105
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-relocation-diffusion",
+    "name": "Relocation diffusion",
+    "definition": "Spread that occurs as people move and carry beliefs or practices with them.",
+    "example": "Missionaries travel to new places and bring their religion.",
+    "contrast": "Hierarchical diffusion spreads through influential people or places.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 83, 93, 106",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          83,
+          93,
+          106
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-hierarchical-diffusion",
+    "name": "Hierarchical diffusion",
+    "definition": "Spread through influential people or centers.",
+    "example": "An emperor’s adoption of a religion helps it reach more followers.",
+    "contrast": "Hierarchical organization describes authority within a religion.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 83, 84",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          83,
+          84
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-diaspora",
+    "name": "Diaspora",
+    "definition": "Dispersion of a people from a homeland and the communities formed elsewhere.",
+    "example": "Jewish diaspora communities maintained traditions in many regions.",
+    "contrast": "A diaspora can preserve its identity across generations.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 106",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          106
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-cosmogony",
+    "name": "Cosmogony",
+    "definition": "An account or belief about the origin of the universe.",
+    "example": "A creation narrative describes how the world began.",
+    "contrast": "A religious hearth describes where the religion itself originated.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 143",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          143
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-sacred-site",
+    "name": "Sacred site",
+    "definition": "A place given special meaning within a religious tradition.",
+    "example": "Bodh Gaya is associated with the Buddha’s enlightenment.",
+    "contrast": "Sacredness can come from historic events, physical features, or other beliefs.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 127, 130, 133",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          127,
+          130,
+          133
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-pilgrimage",
+    "name": "Pilgrimage",
+    "definition": "A journey undertaken for a religious purpose.",
+    "example": "Hindu pilgrims visit and bathe in the sacred Ganges.",
+    "contrast": "Pilgrims can return home after their journey.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 127, 129, 133",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          127,
+          129,
+          133
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-hajj-and-kaaba",
+    "name": "Hajj and Kaaba",
+    "definition": "The Hajj is the Islamic pilgrimage to Makkah. The Kaaba is the sacred structure at its center.",
+    "example": "Pilgrims circle the Kaaba as part of the Hajj.",
+    "contrast": "Madinah is associated with Muhammad’s tomb.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 129, 130",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          129,
+          130
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-cremation",
+    "name": "Cremation",
+    "definition": "The practice of reducing a deceased body to ashes through burning.",
+    "example": "Cremation is common in Hindu funeral rites.",
+    "contrast": "Burial is another way communities organize space around death.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 136",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          136
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-cultural-landscape",
+    "name": "Cultural landscape",
+    "definition": "Visible features of a place shaped by human beliefs and practices.",
+    "example": "A mosque in China combines its religious function with local roof styles.",
+    "contrast": "A cultural landscape includes buildings, place names, and other visible marks.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 90, 94, 140",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          90,
+          94,
+          140
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-toponym",
+    "name": "Toponym",
+    "definition": "A place name, which can preserve evidence of a group’s influence.",
+    "example": "A town name honors a saint recognized by settlers.",
+    "contrast": "A toponym is part of a cultural landscape.",
+    "sourceLabel": "Chapter 6 · Religion slides · slide 140",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          140
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-hierarchical-religion",
+    "name": "Hierarchical religion",
+    "definition": "A religion with levels of authority and often territorial units that report upward.",
+    "example": "Roman Catholic parishes are grouped within dioceses.",
+    "contrast": "Locally autonomous groups have more local control.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 145, 147, 149",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          145,
+          147,
+          149
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-locally-autonomous-religion",
+    "name": "Locally autonomous religion",
+    "definition": "A religion or denomination in which local communities largely manage their own affairs.",
+    "example": "Some Protestant congregations govern themselves.",
+    "contrast": "Autonomy can coexist with shared teachings or cooperation.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 145, 150, 152",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          145,
+          150,
+          152
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-religious-fundamentalism",
+    "name": "Religious fundamentalism",
+    "definition": "A movement emphasizing strict adherence to what its followers see as foundational religious teachings.",
+    "example": "A movement calls for laws that follow its strict reading of religious principles.",
+    "contrast": "Religious observance by itself does not imply fundamentalism.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 159, 161",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          159,
+          161
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  },
+  {
+    "id": "3b-term-secular",
+    "name": "Secular",
+    "definition": "Separate from religious authority or religious institutions.",
+    "example": "A secular government grounds public laws in civil authority.",
+    "contrast": "Individuals can practice religion in a secular state.",
+    "sourceLabel": "Chapter 6 · Religion slides · slides 161, 164",
+    "sourceUrl": "https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit",
+    "source": [
+      {
+        "key": "r",
+        "slides": [
+          161,
+          164
+        ]
+      },
+      {
+        "key": "review",
+        "slides": []
+      }
+    ]
+  }
+]

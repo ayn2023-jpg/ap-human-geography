@@ -1,0 +1,3632 @@
+[
+  {
+    "id": "1-core-001",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Reference map",
+    "prompt": "Which map is best for locating roads, towns, and rivers?",
+    "hint": "Consider whether the goal is locating features or comparing one topic.",
+    "explanation": "Reference maps locate features and help with orientation. Thematic maps emphasize a particular subject, such as rainfall or unemployment.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Decide whether you need locations or one selected pattern.",
+    "choices": [
+      "A reference map",
+      "A rainfall isoline map",
+      "An income choropleth map",
+      "A population cartogram"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "map-purpose",
+      "title": "Match the map to the question",
+      "rule": "Reference maps locate features; thematic maps emphasize a topic.",
+      "example": "A road map helps find a route. A shaded map of internet access helps compare an access pattern.",
+      "mixUp": "The map’s purpose matters more than whether it looks detailed.",
+      "practicePrompt": "You want to compare household access rates, not locate roads. Which broad map category fits?",
+      "practiceAnswer": "A thematic map focused on the access rate."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-003",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Choropleth map",
+    "prompt": "Which method represents a rate by shading whole geographic areas?",
+    "hint": "Look for shading inside administrative boundaries.",
+    "explanation": "A choropleth map fills areas according to a variable. Rates or proportions often allow fairer comparisons than raw counts across differently sized populations.",
+    "visual": {
+      "type": "map",
+      "variant": "choropleth",
+      "caption": "Illustrative unemployment-rate map",
+      "legend": "Darker shade = higher unemployment rate"
+    },
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Notice whether the symbol fills a whole area or marks a specific point.",
+    "choices": [
+      "Dot-distribution mapping",
+      "Choropleth mapping",
+      "Isoline mapping",
+      "Proportional-symbol mapping"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "map-types",
+      "title": "Look at how the variable is drawn",
+      "rule": "Shaded areas, repeated dots, lines of equal value, and arrows communicate different information.",
+      "example": "Choropleths shade areas; dot maps distribute a quantity; isolines connect equal values; flow maps connect movement.",
+      "mixUp": "A symbol’s meaning comes from the legend, not its color alone.",
+      "practicePrompt": "A map joins places that share one temperature. Which drawing method is that?",
+      "practiceAnswer": "Isolines, because each line connects equal values."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-004",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Dot-distribution map",
+    "prompt": "A map uses one dot to represent a fixed number of residents. Which method is this?",
+    "hint": "Look at how individual symbols represent quantities.",
+    "explanation": "A dot-distribution map uses repeated dots to show a quantity and its distribution. A dot may represent many people, so its exact position need not be a household location.",
+    "visual": {
+      "type": "map",
+      "variant": "dots",
+      "caption": "Illustrative population distribution",
+      "legend": "Each dot represents the same number of residents"
+    },
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Focus on what each repeated symbol stands for.",
+    "choices": [
+      "Choropleth mapping",
+      "Isoline mapping",
+      "Dot-distribution mapping",
+      "Proportional-symbol mapping"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "map-types",
+      "title": "Look at how the variable is drawn",
+      "rule": "Shaded areas, repeated dots, lines of equal value, and arrows communicate different information.",
+      "example": "Choropleths shade areas; dot maps distribute a quantity; isolines connect equal values; flow maps connect movement.",
+      "mixUp": "A symbol’s meaning comes from the legend, not its color alone.",
+      "practicePrompt": "A map joins places that share one temperature. Which drawing method is that?",
+      "practiceAnswer": "Isolines, because each line connects equal values."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-005",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Isoline map",
+    "prompt": "Lines connect places with equal temperature. What type of mapping is used?",
+    "hint": "The key clue is equal values connected by lines.",
+    "explanation": "Isolines join points with equal values, such as temperature or elevation. They differ from boundaries around political areas with a single assigned rate.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Look at the relationship between places joined by the same line.",
+    "choices": [
+      "Choropleth mapping",
+      "Proportional-symbol mapping",
+      "Flow mapping",
+      "Isoline mapping"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "map-types",
+      "title": "Look at how the variable is drawn",
+      "rule": "Shaded areas, repeated dots, lines of equal value, and arrows communicate different information.",
+      "example": "Choropleths shade areas; dot maps distribute a quantity; isolines connect equal values; flow maps connect movement.",
+      "mixUp": "A symbol’s meaning comes from the legend, not its color alone.",
+      "practicePrompt": "A map joins places that share one temperature. Which drawing method is that?",
+      "practiceAnswer": "Isolines, because each line connects equal values."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-006",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Flow map",
+    "prompt": "On this flow map, what do arrow direction and width represent?",
+    "hint": "The arrows link origins and destinations.",
+    "explanation": "Flow maps show movement such as shipments, travel, or migration. Arrow direction shows the route, while width can indicate the amount.",
+    "visual": {
+      "type": "map",
+      "variant": "flow",
+      "caption": "Illustrative travel between centers",
+      "legend": "Wider arrows represent larger flows"
+    },
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Read the key for each visual property separately.",
+    "choices": [
+      "Direction and amount of movement",
+      "The total population at each destination",
+      "Differences in land elevation",
+      "The boundaries of service regions"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "map-types",
+      "title": "Look at how the variable is drawn",
+      "rule": "Shaded areas, repeated dots, lines of equal value, and arrows communicate different information.",
+      "example": "Choropleths shade areas; dot maps distribute a quantity; isolines connect equal values; flow maps connect movement.",
+      "mixUp": "A symbol’s meaning comes from the legend, not its color alone.",
+      "practicePrompt": "A map joins places that share one temperature. Which drawing method is that?",
+      "practiceAnswer": "Isolines, because each line connects equal values."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-007",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Cartogram",
+    "prompt": "Countries are resized according to internet users rather than land area. What is this?",
+    "hint": "The drawing changes the size of areas to match a variable.",
+    "explanation": "A cartogram resizes geographic units by a chosen quantity. The distorted shapes or sizes communicate that variable rather than actual land area.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Ask what variable controls the shapes you see.",
+    "choices": [
+      "A choropleth map",
+      "A cartogram",
+      "A dot-distribution map",
+      "A proportional-symbol map"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "map-types",
+      "title": "Look at how the variable is drawn",
+      "rule": "Shaded areas, repeated dots, lines of equal value, and arrows communicate different information.",
+      "example": "Choropleths shade areas; dot maps distribute a quantity; isolines connect equal values; flow maps connect movement.",
+      "mixUp": "A symbol’s meaning comes from the legend, not its color alone.",
+      "practicePrompt": "A map joins places that share one temperature. Which drawing method is that?",
+      "practiceAnswer": "Isolines, because each line connects equal values."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-008",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Proportional symbols",
+    "prompt": "Cities have circles whose sizes represent total sales. How should you read them?",
+    "hint": "Read the symbol legend rather than assuming the circle is a boundary.",
+    "explanation": "Proportional symbols scale with a variable. A symbol’s area represents the mapped amount; it is not the city’s physical boundary.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Check which visual property changes from city to city.",
+    "choices": [
+      "Larger circles mark larger city land areas.",
+      "Circle colors, rather than sizes, represent sales.",
+      "Larger circles represent larger sales totals.",
+      "Each circle represents the same sales amount."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "map-types",
+      "title": "Look at how the variable is drawn",
+      "rule": "Shaded areas, repeated dots, lines of equal value, and arrows communicate different information.",
+      "example": "Choropleths shade areas; dot maps distribute a quantity; isolines connect equal values; flow maps connect movement.",
+      "mixUp": "A symbol’s meaning comes from the legend, not its color alone.",
+      "practicePrompt": "A map joins places that share one temperature. Which drawing method is that?",
+      "practiceAnswer": "Isolines, because each line connects equal values."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-009",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Map legend",
+    "prompt": "What should you check before interpreting a map’s colors and symbols?",
+    "hint": "Find the explanation of symbols and categories.",
+    "explanation": "The legend explains what colors and symbols mean. Different maps can use the same color for different values, so the meaning cannot be assumed.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Start with the part of the map that explains its symbols.",
+    "choices": [
+      "The scale bar",
+      "The north arrow",
+      "The data-collection date",
+      "The legend"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "map-reading",
+      "title": "Read the key before the pattern",
+      "rule": "Check the variable, legend, date, and units before drawing a conclusion.",
+      "example": "A circle can show sales rather than land area. The legend tells you what size means.",
+      "mixUp": "The same color can mean different things on different maps.",
+      "practicePrompt": "Two maps both use red. Can you assume red means the same value on both?",
+      "practiceAnswer": "No. Read each map’s legend and variable."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-010",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Map scale and detail",
+    "prompt": "Which map normally shows the most local detail?",
+    "hint": "A larger scale usually covers a smaller area in greater detail.",
+    "explanation": "Large-scale maps show a smaller area with more detail. Small-scale maps cover larger areas and generalize more features. The words large and small refer to the map-to-ground ratio.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Picture how much ground each map includes.",
+    "choices": [
+      "A large-scale neighborhood map",
+      "A small-scale world map",
+      "A regional map covering several states",
+      "A national map showing major cities"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "map-scale",
+      "title": "Large scale means more local detail",
+      "rule": "Map scale is a ratio of map distance to ground distance. A larger ratio usually shows a smaller area in more detail.",
+      "example": "A neighborhood map is usually larger-scale than a world map.",
+      "mixUp": "A larger paper sheet does not automatically mean a larger map scale.",
+      "practicePrompt": "Which usually includes minor streets: a neighborhood map or a world overview?",
+      "practiceAnswer": "The neighborhood map, because its scale allows more local detail."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-011",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Comparing representative fractions",
+    "prompt": "Which scale is larger?",
+    "hint": "Compare these as fractions: the smaller denominator produces the larger ratio.",
+    "explanation": "1:10,000 is the largest fraction and map scale listed. It represents a smaller ground area per unit on the map, usually allowing more detail.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Imagine the ground distance represented by the same length on each map.",
+    "choices": [
+      "1:100,000",
+      "1:10,000",
+      "1:1,000,000",
+      "1:10,000,000"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "map-scale",
+      "title": "Large scale means more local detail",
+      "rule": "Map scale is a ratio of map distance to ground distance. A larger ratio usually shows a smaller area in more detail.",
+      "example": "A neighborhood map is usually larger-scale than a world map.",
+      "mixUp": "A larger paper sheet does not automatically mean a larger map scale.",
+      "practicePrompt": "Which usually includes minor streets: a neighborhood map or a world overview?",
+      "practiceAnswer": "The neighborhood map, because its scale allows more local detail."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-012",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Map generalization",
+    "prompt": "Why might a world map omit many small roads?",
+    "hint": "Consider what is useful and readable at that scale.",
+    "explanation": "All maps select and simplify information. Omitting small roads can make a world map readable for its purpose without implying that the roads do not exist.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Think about the space available to show small features.",
+    "choices": [
+      "The projection removes roads near the equator.",
+      "Every missing road was built after the map was made.",
+      "Small features are simplified to suit the map’s scale.",
+      "A larger sheet of paper would remove the need to simplify."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "map-scale",
+      "title": "Large scale means more local detail",
+      "rule": "Map scale is a ratio of map distance to ground distance. A larger ratio usually shows a smaller area in more detail.",
+      "example": "A neighborhood map is usually larger-scale than a world map.",
+      "mixUp": "A larger paper sheet does not automatically mean a larger map scale.",
+      "practicePrompt": "Which usually includes minor streets: a neighborhood map or a world overview?",
+      "practiceAnswer": "The neighborhood map, because its scale allows more local detail."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-013",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Projection distortion",
+    "prompt": "Why do flat world maps distort some spatial relationships?",
+    "hint": "Think about transferring a curved surface to a plane.",
+    "explanation": "A projection transfers Earth’s curved surface to a flat map. Shape, area, distance, and direction involve trade-offs; no flat world projection preserves every property everywhere.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Compare the shape of the original surface with the display surface.",
+    "choices": [
+      "Distortion results mainly from outdated population data.",
+      "Distortion occurs when a map has no north arrow.",
+      "Using a smaller paper size removes projection distortion.",
+      "Flattening a curved surface requires spatial trade-offs."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "projections",
+      "title": "Every flat world map makes trade-offs",
+      "rule": "Flattening a curved surface distorts some combination of area, shape, distance, or direction.",
+      "example": "An equal-area projection preserves area but can distort shape. Mercator greatly enlarges high-latitude areas.",
+      "mixUp": "A useful projection for one task may be misleading for another.",
+      "practicePrompt": "To compare continental area, should preserving local angles be your only priority?",
+      "practiceAnswer": "No. Preserving relative areas is more relevant to that comparison."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-014",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Equal-area projection",
+    "prompt": "Which property does an equal-area projection preserve?",
+    "hint": "The name identifies the property prioritized.",
+    "explanation": "Equal-area projections preserve relative area, while shapes may be distorted. They can help compare the sizes of regions without treating enlarged polar areas as proportionally larger.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Separate the properties a projection can preserve.",
+    "choices": [
+      "Relative areas",
+      "Local angles",
+      "All point-to-point distances",
+      "Directions from every point"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "projections",
+      "title": "Every flat world map makes trade-offs",
+      "rule": "Flattening a curved surface distorts some combination of area, shape, distance, or direction.",
+      "example": "An equal-area projection preserves area but can distort shape. Mercator greatly enlarges high-latitude areas.",
+      "mixUp": "A useful projection for one task may be misleading for another.",
+      "practicePrompt": "To compare continental area, should preserving local angles be your only priority?",
+      "practiceAnswer": "No. Preserving relative areas is more relevant to that comparison."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-015",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Mercator distortion",
+    "prompt": "Why can a Mercator world map mislead comparisons of land area?",
+    "hint": "Distortion increases toward the poles.",
+    "explanation": "Mercator preserves local angles but greatly enlarges areas toward the poles. Its usefulness for some navigation purposes does not make it suitable for every area comparison.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Think about whether shapes keep the same relative size everywhere.",
+    "choices": [
+      "High-latitude areas appear too small.",
+      "High-latitude areas appear too large.",
+      "Relative areas are preserved but all shapes change.",
+      "Area distortion is greatest near the equator."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "projections",
+      "title": "Every flat world map makes trade-offs",
+      "rule": "Flattening a curved surface distorts some combination of area, shape, distance, or direction.",
+      "example": "An equal-area projection preserves area but can distort shape. Mercator greatly enlarges high-latitude areas.",
+      "mixUp": "A useful projection for one task may be misleading for another.",
+      "practicePrompt": "To compare continental area, should preserving local angles be your only priority?",
+      "practiceAnswer": "No. Preserving relative areas is more relevant to that comparison."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-016",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Latitude and longitude",
+    "prompt": "Which pair can specify an absolute location?",
+    "hint": "Look for a fixed coordinate reference.",
+    "explanation": "Latitude and longitude locate positions using a shared coordinate system. Relative descriptions instead locate a place in relation to something else.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Look for a position that can be specified independently of nearby landmarks.",
+    "choices": [
+      "Travel time and transport cost",
+      "Distance and direction from a city",
+      "Latitude and longitude",
+      "Local reputation and personal meaning"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "location-tools",
+      "title": "Fixed reference or relationship?",
+      "rule": "Addresses and coordinates can identify absolute location; nearby features and travel conditions describe relationships.",
+      "example": "Latitude and longitude provide a shared coordinate reference.",
+      "mixUp": "A coordinate does not by itself explain why a location matters to people.",
+      "practicePrompt": "A shop is described as near a busy station. Is that an absolute coordinate?",
+      "practiceAnswer": "No. It is a relative description connecting the shop to another place."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-017",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Absolute and relative distance",
+    "prompt": "Two places are 50 kilometers apart, but the trip takes two hours. Which description is correct?",
+    "hint": "Separate physical separation from the effort of getting there.",
+    "explanation": "Absolute distance uses fixed physical units. Relative distance can express time, cost, or perceived effort, which may change with transport conditions.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Distinguish the measurement of separation from the experience of the trip.",
+    "choices": [
+      "Kilometers: relative; travel time: absolute",
+      "Both describe fixed physical separation",
+      "Both describe a place’s personal meaning",
+      "Kilometers: absolute; travel time: relative"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "map-reading",
+      "title": "Read the key before the pattern",
+      "rule": "Check the variable, legend, date, and units before drawing a conclusion.",
+      "example": "A circle can show sales rather than land area. The legend tells you what size means.",
+      "mixUp": "The same color can mean different things on different maps.",
+      "practicePrompt": "Two maps both use red. Can you assume red means the same value on both?",
+      "practiceAnswer": "No. Read each map’s legend and variable."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-018",
+    "sectionId": "maps",
+    "topic": "1.1 Maps & map interpretation",
+    "deck": "framework",
+    "slides": [
+      37
+    ],
+    "focus": "Choosing a map for a question",
+    "prompt": "You want to compare the share of households with internet access across counties. Which display fits best?",
+    "hint": "Choose a display that compares the requested proportion.",
+    "explanation": "A choropleth of percentages can reveal regional differences in access. Raw household counts would be affected by county population size and answer a different question.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Identify whether the question compares counts or shares across areas.",
+    "choices": [
+      "County shading based on household percentages",
+      "County shading based on total connected households",
+      "Equal dots representing connected households",
+      "Circles representing each county’s total population"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "map-purpose",
+      "title": "Match the map to the question",
+      "rule": "Reference maps locate features; thematic maps emphasize a topic.",
+      "example": "A road map helps find a route. A shaded map of internet access helps compare an access pattern.",
+      "mixUp": "The map’s purpose matters more than whether it looks detailed.",
+      "practicePrompt": "You want to compare household access rates, not locate roads. Which broad map category fits?",
+      "practiceAnswer": "A thematic map focused on the access rate."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        37
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.1 · PDF page 37",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=37"
+  },
+  {
+    "id": "1-core-019",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "Field observation",
+    "prompt": "A student records land uses while walking through a neighborhood. What method is used?",
+    "hint": "The researcher observes the place directly.",
+    "explanation": "Field observation collects evidence directly in the study area. Notes, sketches, photographs, and counts can document what the observer encounters.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Ask how the information was gathered firsthand.",
+    "choices": [
+      "Remote sensing",
+      "Field observation",
+      "A census questionnaire",
+      "Personal interviews"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "collect-data",
+      "title": "Choose a method for the evidence you need",
+      "rule": "Observations record what happens; interviews explore experiences and explanations.",
+      "example": "Counting buses gives a quantity. Interviewing riders can reveal barriers the count misses.",
+      "mixUp": "Qualitative evidence is not automatically less useful than numerical evidence.",
+      "practicePrompt": "You know a bus stop exists but want to understand why residents avoid it. What could add useful evidence?",
+      "practiceAnswer": "Interviews or field observations can reveal safety, timing, or accessibility concerns."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-020",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "Personal interviews",
+    "prompt": "Which method best explores why residents feel attached to a place?",
+    "hint": "The question concerns meaning and personal experience.",
+    "explanation": "Interviews can reveal experiences, explanations, and perceptions that simple counts may miss. Their value depends on careful questions and attention to whose views are represented.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Consider what kind of evidence can capture personal reasons.",
+    "choices": [
+      "Counting building entrances along each street",
+      "Recording household totals from census tables",
+      "Interviewing residents about their experiences",
+      "Measuring distances on a transport map"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "collect-data",
+      "title": "Choose a method for the evidence you need",
+      "rule": "Observations record what happens; interviews explore experiences and explanations.",
+      "example": "Counting buses gives a quantity. Interviewing riders can reveal barriers the count misses.",
+      "mixUp": "Qualitative evidence is not automatically less useful than numerical evidence.",
+      "practicePrompt": "You know a bus stop exists but want to understand why residents avoid it. What could add useful evidence?",
+      "practiceAnswer": "Interviews or field observations can reveal safety, timing, or accessibility concerns."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-021",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "Qualitative evidence",
+    "prompt": "Which is qualitative geographic evidence?",
+    "hint": "Look for descriptions and meanings rather than numerical measurements.",
+    "explanation": "Qualitative evidence includes descriptions, experiences, and interpretations. It can complement quantitative measures instead of being less useful simply because it is not a number.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Compare descriptions with numerical measurements.",
+    "choices": [
+      "The number of homes on each street",
+      "Distance to a bus stop in meters",
+      "The percentage of land used for parks",
+      "Residents’ descriptions of neighborhood identity"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "collect-data",
+      "title": "Choose a method for the evidence you need",
+      "rule": "Observations record what happens; interviews explore experiences and explanations.",
+      "example": "Counting buses gives a quantity. Interviewing riders can reveal barriers the count misses.",
+      "mixUp": "Qualitative evidence is not automatically less useful than numerical evidence.",
+      "practicePrompt": "You know a bus stop exists but want to understand why residents avoid it. What could add useful evidence?",
+      "practiceAnswer": "Interviews or field observations can reveal safety, timing, or accessibility concerns."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-022",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "Quantitative evidence",
+    "prompt": "Which example is quantitative data?",
+    "hint": "Look for a count or numerical measurement.",
+    "explanation": "Quantitative data use numbers to measure or count something. They can show patterns, while other evidence helps explain what those patterns mean.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Look for an observation expressed as a measurable quantity.",
+    "choices": [
+      "The number of passengers using each bus stop",
+      "A resident’s account of feeling welcome",
+      "A diary describing a place’s atmosphere",
+      "An interview about neighborhood reputation"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "collect-data",
+      "title": "Choose a method for the evidence you need",
+      "rule": "Observations record what happens; interviews explore experiences and explanations.",
+      "example": "Counting buses gives a quantity. Interviewing riders can reveal barriers the count misses.",
+      "mixUp": "Qualitative evidence is not automatically less useful than numerical evidence.",
+      "practicePrompt": "You know a bus stop exists but want to understand why residents avoid it. What could add useful evidence?",
+      "practiceAnswer": "Interviews or field observations can reveal safety, timing, or accessibility concerns."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-023",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "Remote sensing",
+    "prompt": "A satellite records images of land cover. Which technology gathers this information?",
+    "hint": "The sensor observes from a distance.",
+    "explanation": "Remote sensing gathers information without direct contact, often from satellites or aircraft. The imagery can then be analyzed alongside other geographic data.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Separate collecting an image from locating a receiver or analyzing layers.",
+    "choices": [
+      "GPS positioning",
+      "Remote sensing",
+      "Field interviews",
+      "Census enumeration"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "geotech",
+      "title": "GPS, remote sensing, and GIS do different jobs",
+      "rule": "GPS determines position. Remote sensing observes from a distance. GIS organizes and analyzes spatial layers.",
+      "example": "Satellite imagery records land cover; field GPS points locate observations; GIS compares the two.",
+      "mixUp": "These technologies can work together without being the same tool.",
+      "practicePrompt": "A planner overlays schools with flood zones. Is finding a single GPS coordinate enough?",
+      "practiceAnswer": "No. Comparing layers calls for GIS analysis."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-024",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "GPS",
+    "prompt": "Which tool is designed to determine a receiver’s location using satellite signals?",
+    "hint": "Think about finding coordinates rather than comparing layers.",
+    "explanation": "GPS uses satellite signals to determine position. GIS is different: it stores and analyzes geographically referenced information from many possible sources.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Ask which tool measures position rather than comparing patterns.",
+    "choices": [
+      "GIS layer analysis",
+      "Remote-sensing imagery",
+      "GPS",
+      "Census enumeration"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "geotech",
+      "title": "GPS, remote sensing, and GIS do different jobs",
+      "rule": "GPS determines position. Remote sensing observes from a distance. GIS organizes and analyzes spatial layers.",
+      "example": "Satellite imagery records land cover; field GPS points locate observations; GIS compares the two.",
+      "mixUp": "These technologies can work together without being the same tool.",
+      "practicePrompt": "A planner overlays schools with flood zones. Is finding a single GPS coordinate enough?",
+      "practiceAnswer": "No. Comparing layers calls for GIS analysis."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-025",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "GIS layers",
+    "prompt": "A planner combines roads, flood zones, and hospital locations in one analysis. Which tool fits?",
+    "hint": "The task combines several layers of spatial information.",
+    "explanation": "A geographic information system organizes, combines, and analyzes spatial data. A GPS receiver may provide location data, but it does not by itself perform this layered analysis.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Focus on what the planner does with several kinds of information together.",
+    "choices": [
+      "A GPS receiver",
+      "A satellite image alone",
+      "A household questionnaire",
+      "GIS"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "geotech",
+      "title": "GPS, remote sensing, and GIS do different jobs",
+      "rule": "GPS determines position. Remote sensing observes from a distance. GIS organizes and analyzes spatial layers.",
+      "example": "Satellite imagery records land cover; field GPS points locate observations; GIS compares the two.",
+      "mixUp": "These technologies can work together without being the same tool.",
+      "practicePrompt": "A planner overlays schools with flood zones. Is finding a single GPS coordinate enough?",
+      "practiceAnswer": "No. Comparing layers calls for GIS analysis."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-026",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "GPS versus GIS",
+    "prompt": "A phone records field coordinates, then software compares them with land-use layers. Which pairing fits?",
+    "hint": "One task finds positions; the other compares spatial information.",
+    "explanation": "GPS determines location, while GIS can analyze those positions with other layers. The technologies can work together without being interchangeable.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Identify the job performed at each step separately.",
+    "choices": [
+      "GPS records positions; GIS compares spatial layers.",
+      "GIS records satellite signals; GPS compares layers.",
+      "GPS collects land-cover images; GIS interviews residents.",
+      "Both tools mainly measure personal feelings about places."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "geotech",
+      "title": "GPS, remote sensing, and GIS do different jobs",
+      "rule": "GPS determines position. Remote sensing observes from a distance. GIS organizes and analyzes spatial layers.",
+      "example": "Satellite imagery records land cover; field GPS points locate observations; GIS compares the two.",
+      "mixUp": "These technologies can work together without being the same tool.",
+      "practicePrompt": "A planner overlays schools with flood zones. Is finding a single GPS coordinate enough?",
+      "practiceAnswer": "No. Comparing layers calls for GIS analysis."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-027",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "Census data",
+    "prompt": "Which source is best for comparing population totals and age groups across districts?",
+    "hint": "Look for systematic records about the people living in each area.",
+    "explanation": "Census records describe the population and its characteristics by area. Images show visible land features; interviews or diaries add experiences, but serve a different purpose.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Think about which source systematically counts a population.",
+    "choices": [
+      "Satellite photographs",
+      "Census records",
+      "Road reference maps",
+      "Travel diaries"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "data-quality",
+      "title": "Ask who, when, and what is missing",
+      "rule": "A dataset reflects its collection methods, definitions, date, and coverage.",
+      "example": "A survey at one expensive mall may miss people who do not shop there.",
+      "mixUp": "A precise number can still come from a biased sample.",
+      "practicePrompt": "A map contains old but accurately recorded land use. Must it be suitable for a current construction decision?",
+      "practiceAnswer": "No. Accurate historical evidence can be out of date for that purpose."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-028",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "Sampling bias",
+    "prompt": "A survey interviews only shoppers at an expensive mall. What concern arises if it represents the entire city?",
+    "hint": "Who is unlikely to appear at that location?",
+    "explanation": "A sample from one setting may exclude important parts of the population. Results can be biased even if every answer collected there is recorded correctly.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Compare the people reached by the survey with the people it describes.",
+    "choices": [
+      "The survey is representative because it has one location.",
+      "Accurately recorded answers remove selection bias.",
+      "People who do not use that mall may be missed.",
+      "Mapping the responses removes the coverage problem."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "data-quality",
+      "title": "Ask who, when, and what is missing",
+      "rule": "A dataset reflects its collection methods, definitions, date, and coverage.",
+      "example": "A survey at one expensive mall may miss people who do not shop there.",
+      "mixUp": "A precise number can still come from a biased sample.",
+      "practicePrompt": "A map contains old but accurately recorded land use. Must it be suitable for a current construction decision?",
+      "practiceAnswer": "No. Accurate historical evidence can be out of date for that purpose."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-029",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "Data date",
+    "prompt": "Why check when a map’s land-use data were collected?",
+    "hint": "Consider change between observation and use.",
+    "explanation": "The date identifies when the evidence applied. A reliable old map may still be unsuitable for a decision about recent construction or current land use.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Ask whether the map represents the place at the time you need.",
+    "choices": [
+      "A recent printing date guarantees recent observations.",
+      "Old data cannot be useful for historical comparison.",
+      "The same legend guarantees unchanged land use.",
+      "Land use may have changed since the observations."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "data-quality",
+      "title": "Ask who, when, and what is missing",
+      "rule": "A dataset reflects its collection methods, definitions, date, and coverage.",
+      "example": "A survey at one expensive mall may miss people who do not shop there.",
+      "mixUp": "A precise number can still come from a biased sample.",
+      "practicePrompt": "A map contains old but accurately recorded land use. Must it be suitable for a current construction decision?",
+      "practiceAnswer": "No. Accurate historical evidence can be out of date for that purpose."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-031",
+    "sectionId": "geographic-data",
+    "topic": "1.2 Collecting geographic data",
+    "deck": "framework",
+    "slides": [
+      38
+    ],
+    "focus": "Landscape analysis",
+    "prompt": "A geographer studies street layouts, building styles, and signs. Which approach is this?",
+    "hint": "The evidence is the visible human landscape.",
+    "explanation": "Landscape analysis uses visible features to investigate activities, history, and identity. Those features provide clues; they do not establish every resident’s motives or circumstances.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Focus on what visible evidence is being interpreted.",
+    "choices": [
+      "Landscape analysis",
+      "Census enumeration",
+      "GPS positioning",
+      "Personal interviewing"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "collect-data",
+      "title": "Choose a method for the evidence you need",
+      "rule": "Observations record what happens; interviews explore experiences and explanations.",
+      "example": "Counting buses gives a quantity. Interviewing riders can reveal barriers the count misses.",
+      "mixUp": "Qualitative evidence is not automatically less useful than numerical evidence.",
+      "practicePrompt": "You know a bus stop exists but want to understand why residents avoid it. What could add useful evidence?",
+      "practiceAnswer": "Interviews or field observations can reveal safety, timing, or accessibility concerns."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        38
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.2 · PDF page 38",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=38"
+  },
+  {
+    "id": "1-core-033",
+    "sectionId": "power-data",
+    "topic": "1.3 Using geographic information",
+    "deck": "framework",
+    "slides": [
+      39
+    ],
+    "focus": "Public-service planning",
+    "prompt": "A city wants a clinic accessible to residents who currently lack care. What evidence is most useful?",
+    "hint": "Match the data to the people and service being studied.",
+    "explanation": "Combining population, clinic locations, and travel access can reveal underserved areas. A good decision also considers needs and practical conditions that may require further evidence.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Connect the planning goal with the evidence needed to locate a useful site.",
+    "choices": [
+      "Existing clinic locations and their building sizes",
+      "Population needs, existing clinics, and travel access",
+      "Road lengths and the city’s overall population total",
+      "Neighborhood land areas and average property prices"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "use-data",
+      "title": "Use spatial evidence for a specific decision",
+      "rule": "Choose data that connect the people, locations, and conditions relevant to the decision.",
+      "example": "A clinic plan needs population and travel-access information, not only total national income.",
+      "mixUp": "Data support decisions; they do not guarantee the best outcome without interpretation.",
+      "practicePrompt": "Two neighborhoods are equally close to a clinic, but only one has transport. Should access be treated as identical?",
+      "practiceAnswer": "No. Travel routes, cost, and mobility affect practical access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        39
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.3 · PDF page 39",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=39"
+  },
+  {
+    "id": "1-core-034",
+    "sectionId": "power-data",
+    "topic": "1.3 Using geographic information",
+    "deck": "framework",
+    "slides": [
+      39
+    ],
+    "focus": "Business location",
+    "prompt": "Why might a grocery company map customers, roads, and competing stores?",
+    "hint": "Think about how location affects customers and competitors.",
+    "explanation": "Geographic information helps businesses compare access, demand, and competition. It supports a decision rather than guaranteeing success.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Think about which relationships could influence a location decision.",
+    "choices": [
+      "Choose the largest site regardless of its connections",
+      "Locate at the exact geographic center of the region",
+      "Compare customer demand, access, and competition",
+      "Use national sales totals to rank every local site"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "use-data",
+      "title": "Use spatial evidence for a specific decision",
+      "rule": "Choose data that connect the people, locations, and conditions relevant to the decision.",
+      "example": "A clinic plan needs population and travel-access information, not only total national income.",
+      "mixUp": "Data support decisions; they do not guarantee the best outcome without interpretation.",
+      "practicePrompt": "Two neighborhoods are equally close to a clinic, but only one has transport. Should access be treated as identical?",
+      "practiceAnswer": "No. Travel routes, cost, and mobility affect practical access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        39
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.3 · PDF page 39",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=39"
+  },
+  {
+    "id": "1-core-035",
+    "sectionId": "power-data",
+    "topic": "1.3 Using geographic information",
+    "deck": "framework",
+    "slides": [
+      39
+    ],
+    "focus": "Personal navigation",
+    "prompt": "A traveler chooses a route using current traffic information. What is being used?",
+    "hint": "The information links conditions to alternative routes.",
+    "explanation": "Individuals use spatial information in everyday decisions, including route selection. Travel conditions can change relative distance even when physical distances stay the same.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Distinguish current geographic information from a map’s fixed appearance.",
+    "choices": [
+      "A survey collecting travelers’ opinions",
+      "A census counting residents along the route",
+      "A projection comparing the areas of destinations",
+      "Geographic information for an individual decision"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "use-data",
+      "title": "Use spatial evidence for a specific decision",
+      "rule": "Choose data that connect the people, locations, and conditions relevant to the decision.",
+      "example": "A clinic plan needs population and travel-access information, not only total national income.",
+      "mixUp": "Data support decisions; they do not guarantee the best outcome without interpretation.",
+      "practicePrompt": "Two neighborhoods are equally close to a clinic, but only one has transport. Should access be treated as identical?",
+      "practiceAnswer": "No. Travel routes, cost, and mobility affect practical access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        39
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.3 · PDF page 39",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=39"
+  },
+  {
+    "id": "1-core-036",
+    "sectionId": "power-data",
+    "topic": "1.3 Using geographic information",
+    "deck": "framework",
+    "slides": [
+      39
+    ],
+    "focus": "Hazard planning",
+    "prompt": "Which set of map layers best supports evacuation planning for a city’s flood-prone area?",
+    "hint": "Plan for both the hazard and people’s ability to leave.",
+    "explanation": "Overlaying exposure and access helps identify routes and groups needing support. A plan should consider who may not be able to use a route independently.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Work backward from what people need to leave the affected area safely.",
+    "choices": [
+      "Flood exposure, residents, and evacuation routes",
+      "Average rainfall and national population totals",
+      "Property prices and distance from the city center",
+      "District boundaries and their total land areas"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "use-data",
+      "title": "Use spatial evidence for a specific decision",
+      "rule": "Choose data that connect the people, locations, and conditions relevant to the decision.",
+      "example": "A clinic plan needs population and travel-access information, not only total national income.",
+      "mixUp": "Data support decisions; they do not guarantee the best outcome without interpretation.",
+      "practicePrompt": "Two neighborhoods are equally close to a clinic, but only one has transport. Should access be treated as identical?",
+      "practiceAnswer": "No. Travel routes, cost, and mobility affect practical access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        39
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.3 · PDF page 39",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=39"
+  },
+  {
+    "id": "1-core-037",
+    "sectionId": "power-data",
+    "topic": "1.3 Using geographic information",
+    "deck": "framework",
+    "slides": [
+      39
+    ],
+    "focus": "Service accessibility",
+    "prompt": "Two neighborhoods are equally far from a hospital, but only one has a direct bus. What should a planner consider?",
+    "hint": "Equal straight-line distance does not guarantee equal access.",
+    "explanation": "Transport networks, schedules, and mobility needs influence access. Relative distance and practical connections can matter more than straight-line separation.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Compare straight-line distance with how the actual trip works.",
+    "choices": [
+      "Straight-line distance as a complete access measure",
+      "Travel time, available routes, and transport options",
+      "The hospital’s position in the national road network",
+      "Each neighborhood’s total land area"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "use-data",
+      "title": "Use spatial evidence for a specific decision",
+      "rule": "Choose data that connect the people, locations, and conditions relevant to the decision.",
+      "example": "A clinic plan needs population and travel-access information, not only total national income.",
+      "mixUp": "Data support decisions; they do not guarantee the best outcome without interpretation.",
+      "practicePrompt": "Two neighborhoods are equally close to a clinic, but only one has transport. Should access be treated as identical?",
+      "practiceAnswer": "No. Travel routes, cost, and mobility affect practical access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        39
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.3 · PDF page 39",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=39"
+  },
+  {
+    "id": "1-core-038",
+    "sectionId": "power-data",
+    "topic": "1.3 Using geographic information",
+    "deck": "framework",
+    "slides": [
+      39
+    ],
+    "focus": "Spatial association versus cause",
+    "prompt": "A map shows healthier residents in areas with more parks. What does this evidence establish?",
+    "hint": "A shared pattern is different from a proven cause.",
+    "explanation": "The map shows an association between the variables. It does not establish the direction of cause or rule out other influences, such as income, access to care, or who chooses to live there.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Separate a shared spatial pattern from a tested explanation for it.",
+    "choices": [
+      "Parks explain the entire health difference.",
+      "Better health is what caused the parks to appear.",
+      "The two mapped patterns are associated.",
+      "Income and health-care access can be ruled out."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "evidence",
+      "title": "A visible relationship needs interpretation",
+      "rule": "Maps reveal patterns, but causes, missing groups, and privacy need attention.",
+      "example": "A park–health association could also involve income, selection, or service access.",
+      "mixUp": "Correlation is not proof of a single cause, and missing reports are not proof of no activity.",
+      "practicePrompt": "A digital map has no reports from a village. What should you check before calling it inactive?",
+      "practiceAnswer": "Coverage, connectivity, sampling, and other possible evidence."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        39
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.3 · PDF page 39",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=39"
+  },
+  {
+    "id": "1-core-039",
+    "sectionId": "power-data",
+    "topic": "1.3 Using geographic information",
+    "deck": "framework",
+    "slides": [
+      39
+    ],
+    "focus": "Missing data",
+    "prompt": "A digital activity map contains no reports from a remote village. What is the safest conclusion?",
+    "hint": "Distinguish absence of reports from absence of people.",
+    "explanation": "Missing records can reflect connectivity, sampling, or collection choices. A data gap should be investigated before treating it as proof that nothing occurs there.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Consider how the information was collected before interpreting an empty space.",
+    "choices": [
+      "Activity there is lower than the national average.",
+      "The village has fewer residents than census records show.",
+      "The app’s reports represent all village residents.",
+      "Reporting gaps could explain the missing activity."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "evidence",
+      "title": "A visible relationship needs interpretation",
+      "rule": "Maps reveal patterns, but causes, missing groups, and privacy need attention.",
+      "example": "A park–health association could also involve income, selection, or service access.",
+      "mixUp": "Correlation is not proof of a single cause, and missing reports are not proof of no activity.",
+      "practicePrompt": "A digital map has no reports from a village. What should you check before calling it inactive?",
+      "practiceAnswer": "Coverage, connectivity, sampling, and other possible evidence."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        39
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.3 · PDF page 39",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=39"
+  },
+  {
+    "id": "1-core-040",
+    "sectionId": "power-data",
+    "topic": "1.3 Using geographic information",
+    "deck": "framework",
+    "slides": [
+      39
+    ],
+    "focus": "Privacy and location data",
+    "prompt": "A map identifies people’s homes and daily routes. Which change best protects their privacy?",
+    "hint": "Consider whether a person could still be identified.",
+    "explanation": "Combining observations can show useful patterns without exposing identifiable routines. Changing colors or removing background labels does not itself remove personal location information.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Ask which features could still identify an individual after publication.",
+    "choices": [
+      "Publish combined patterns without identifiable routes.",
+      "Remove street labels but retain each person’s exact route.",
+      "Change the map colors but retain names and addresses.",
+      "Round travel times but retain exact home locations."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "evidence",
+      "title": "A visible relationship needs interpretation",
+      "rule": "Maps reveal patterns, but causes, missing groups, and privacy need attention.",
+      "example": "A park–health association could also involve income, selection, or service access.",
+      "mixUp": "Correlation is not proof of a single cause, and missing reports are not proof of no activity.",
+      "practicePrompt": "A digital map has no reports from a village. What should you check before calling it inactive?",
+      "practiceAnswer": "Coverage, connectivity, sampling, and other possible evidence."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        39
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.3 · PDF page 39",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=39"
+  },
+  {
+    "id": "1-core-042",
+    "sectionId": "power-data",
+    "topic": "1.3 Using geographic information",
+    "deck": "framework",
+    "slides": [
+      39
+    ],
+    "focus": "Map classification choices",
+    "prompt": "Two maps use the same rates but different class breaks. Why can they look different?",
+    "hint": "Look at how values are divided into color categories.",
+    "explanation": "Class breaks influence contrast and apparent similarity. Check the underlying values and legends before interpreting visual differences as changes in the real world.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Compare how the same numbers are grouped before comparing the colors.",
+    "choices": [
+      "The locations gained residents when the colors changed.",
+      "Different class breaks group the rates differently.",
+      "Changing a legend changes the measured rates.",
+      "The map with more colors must have newer data."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "evidence",
+      "title": "A visible relationship needs interpretation",
+      "rule": "Maps reveal patterns, but causes, missing groups, and privacy need attention.",
+      "example": "A park–health association could also involve income, selection, or service access.",
+      "mixUp": "Correlation is not proof of a single cause, and missing reports are not proof of no activity.",
+      "practicePrompt": "A digital map has no reports from a village. What should you check before calling it inactive?",
+      "practiceAnswer": "Coverage, connectivity, sampling, and other possible evidence."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        39
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.3 · PDF page 39",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=39"
+  },
+  {
+    "id": "1-core-043",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Absolute location",
+    "prompt": "Which description gives an absolute location?",
+    "hint": "Look for a fixed reference rather than a relationship.",
+    "explanation": "An address or coordinate pair identifies absolute location. Relative location describes position in relation to other places or travel conditions.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Ask whether the location depends on another place for its description.",
+    "choices": [
+      "Ten minutes from a station",
+      "Beside a busy shopping area",
+      "A fixed street address",
+      "Across the river from a school"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "spatial-location",
+      "title": "Location is a starting point",
+      "rule": "Absolute location identifies where; relative location connects where to other places.",
+      "example": "A street address locates a warehouse; its position by transport routes helps explain its role.",
+      "mixUp": "A place’s importance can change even if its coordinates do not.",
+      "practicePrompt": "A port gains a fast rail connection while staying in the same spot. Which description changed most directly?",
+      "practiceAnswer": "Its relative connections and accessibility changed, while absolute location stayed the same."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-044",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Relative location",
+    "prompt": "A warehouse is beside a highway junction and near a port. What is emphasized?",
+    "hint": "The description relates the warehouse to connections and places.",
+    "explanation": "Relative location helps explain accessibility and interaction. Nearby routes and ports may influence the warehouse’s role beyond its absolute coordinates.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Notice which relationships are used to describe the location.",
+    "choices": [
+      "Absolute coordinates",
+      "Local land use",
+      "Perceptual identity",
+      "Relative location"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "spatial-location",
+      "title": "Location is a starting point",
+      "rule": "Absolute location identifies where; relative location connects where to other places.",
+      "example": "A street address locates a warehouse; its position by transport routes helps explain its role.",
+      "mixUp": "A place’s importance can change even if its coordinates do not.",
+      "practicePrompt": "A port gains a fast rail connection while staying in the same spot. Which description changed most directly?",
+      "practiceAnswer": "Its relative connections and accessibility changed, while absolute location stayed the same."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-045",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Place",
+    "prompt": "What does the geographic idea of place emphasize?",
+    "hint": "Think about what makes somewhere distinctive.",
+    "explanation": "Place includes physical and human characteristics and meanings. Space concerns arrangements and relationships, while place helps explain a location’s distinctiveness.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Think about the characteristics that give one location its identity.",
+    "choices": [
+      "A location’s characteristics and meanings",
+      "The arrangement of features across an area",
+      "Movement linking an origin and destination",
+      "Physical separation measured in kilometers"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "place-space",
+      "title": "Distinctiveness and arrangement",
+      "rule": "Place emphasizes characteristics and meaning; space emphasizes arrangement and relationships.",
+      "example": "A market’s local identity concerns place. The distribution of markets across a city concerns space.",
+      "mixUp": "Both ideas can help explain the same landscape.",
+      "practicePrompt": "You study what makes a neighborhood meaningful to residents. Which idea is especially relevant?",
+      "practiceAnswer": "Place, including its characteristics, history, and lived meanings."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-046",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Space",
+    "prompt": "A geographer asks how shops are arranged across a city. Which idea is central?",
+    "hint": "The question concerns where features sit in relation to one another.",
+    "explanation": "Space concerns locations, arrangements, and relationships. Examining the arrangement of shops can reveal clusters, gaps, or connections.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Focus on the arrangement being studied.",
+    "choices": [
+      "A place’s personal meaning",
+      "Space and spatial arrangement",
+      "An individual’s sense of belonging",
+      "The legal membership of an administrative region"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "place-space",
+      "title": "Distinctiveness and arrangement",
+      "rule": "Place emphasizes characteristics and meaning; space emphasizes arrangement and relationships.",
+      "example": "A market’s local identity concerns place. The distribution of markets across a city concerns space.",
+      "mixUp": "Both ideas can help explain the same landscape.",
+      "practicePrompt": "You study what makes a neighborhood meaningful to residents. Which idea is especially relevant?",
+      "practiceAnswer": "Place, including its characteristics, history, and lived meanings."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-047",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Clustered pattern",
+    "prompt": "Which pattern does this schematic show?",
+    "hint": "Are most points concentrated close together?",
+    "explanation": "Clustering means features concentrate in a smaller area. Identifying a pattern comes before explaining why it occurs.",
+    "visual": {
+      "type": "map",
+      "variant": "clustered",
+      "caption": "Distribution of service locations",
+      "legend": "Each point is one service location"
+    },
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Describe the spacing of the points before choosing a label.",
+    "choices": [
+      "Evenly dispersed",
+      "Linear",
+      "Clustered",
+      "Randomly scattered"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "patterns",
+      "title": "Describe before explaining",
+      "rule": "Clustered means concentrated; dispersed means spread out; linear means arranged along a corridor.",
+      "example": "Shops can cluster near a station because passenger traffic creates demand.",
+      "mixUp": "The pattern describes where; the process explains why.",
+      "practicePrompt": "Points form a narrow line beside a road. Is calling them linear already an explanation of their cause?",
+      "practiceAnswer": "No. It describes the arrangement; evidence is needed to explain why the road attracts them."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-048",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Dispersed pattern",
+    "prompt": "Service locations are spread far apart across an area. Which term fits?",
+    "hint": "Compare the separation among the features.",
+    "explanation": "A dispersed pattern spreads features across space rather than concentrating them together. It describes arrangement, not by itself the cause.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Picture the spacing between the locations.",
+    "choices": [
+      "Clustered",
+      "Linear",
+      "Concentrated around one node",
+      "Dispersed"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "patterns",
+      "title": "Describe before explaining",
+      "rule": "Clustered means concentrated; dispersed means spread out; linear means arranged along a corridor.",
+      "example": "Shops can cluster near a station because passenger traffic creates demand.",
+      "mixUp": "The pattern describes where; the process explains why.",
+      "practicePrompt": "Points form a narrow line beside a road. Is calling them linear already an explanation of their cause?",
+      "practiceAnswer": "No. It describes the arrangement; evidence is needed to explain why the road attracts them."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-049",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Linear pattern",
+    "prompt": "Settlements follow a narrow river corridor. Which spatial pattern fits?",
+    "hint": "Look for an arrangement along a line or route.",
+    "explanation": "A linear pattern follows a corridor such as a river, road, or coast. The pattern can suggest a connection to transport or resources that deserves investigation.",
+    "visual": {
+      "type": "map",
+      "variant": "linear",
+      "caption": "Settlement positions within a region",
+      "legend": "Points represent settlements"
+    },
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Sketch the arrangement described by the corridor.",
+    "choices": [
+      "Linear",
+      "Clustered around a central node",
+      "Evenly spread across the area",
+      "Randomly scattered"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "patterns",
+      "title": "Describe before explaining",
+      "rule": "Clustered means concentrated; dispersed means spread out; linear means arranged along a corridor.",
+      "example": "Shops can cluster near a station because passenger traffic creates demand.",
+      "mixUp": "The pattern describes where; the process explains why.",
+      "practicePrompt": "Points form a narrow line beside a road. Is calling them linear already an explanation of their cause?",
+      "practiceAnswer": "No. It describes the arrangement; evidence is needed to explain why the road attracts them."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-050",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Pattern versus explanation",
+    "prompt": "A map shows shops clustered near a station. Which statement adds an explanation?",
+    "hint": "An explanation tells why, not just where.",
+    "explanation": "Describing a cluster identifies the arrangement. Explaining it links the pattern to a process, such as demand from passengers.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Distinguish describing a pattern from explaining why it formed.",
+    "choices": [
+      "The shops are close together on the map.",
+      "Passenger traffic creates demand near the station.",
+      "Several symbols appear next to the station.",
+      "The shops form a clustered pattern."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "patterns",
+      "title": "Describe before explaining",
+      "rule": "Clustered means concentrated; dispersed means spread out; linear means arranged along a corridor.",
+      "example": "Shops can cluster near a station because passenger traffic creates demand.",
+      "mixUp": "The pattern describes where; the process explains why.",
+      "practicePrompt": "Points form a narrow line beside a road. Is calling them linear already an explanation of their cause?",
+      "practiceAnswer": "No. It describes the arrangement; evidence is needed to explain why the road attracts them."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-051",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Flows",
+    "prompt": "Which example is a geographic flow?",
+    "hint": "Look for movement linking places.",
+    "explanation": "Flows connect places through movement of people, goods, money, or information. A fixed feature can influence a flow without itself being a flow.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Look for movement rather than a fixed location.",
+    "choices": [
+      "Ports serving as transport centers",
+      "Territories sharing similar climate",
+      "Goods shipped between ports",
+      "Warehouses at fixed addresses"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "connections",
+      "title": "Follow flows through a network",
+      "rule": "Flows are movements; networks connect nodes and routes.",
+      "example": "Goods, information, money, and people can connect distant places strongly.",
+      "mixUp": "Nearness alone does not guarantee the strongest connection.",
+      "practicePrompt": "A distant city has direct flights while a nearby town has no easy route. Could interaction be stronger with the distant city?",
+      "practiceAnswer": "Yes. Network connections can outweigh simple physical proximity."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-052",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Networks",
+    "prompt": "Cities are connected by airline routes. What do the routes form?",
+    "hint": "Cities act as nodes and routes connect them.",
+    "explanation": "Networks consist of connections among nodes. Studying the network can reveal central places and unequal access, rather than just distances on a map.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Consider the relationship between connection points and links.",
+    "choices": [
+      "A region defined by shared climate",
+      "A region based on a common cultural image",
+      "A set of unconnected point locations",
+      "A network of nodes and links"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "connections",
+      "title": "Follow flows through a network",
+      "rule": "Flows are movements; networks connect nodes and routes.",
+      "example": "Goods, information, money, and people can connect distant places strongly.",
+      "mixUp": "Nearness alone does not guarantee the strongest connection.",
+      "practicePrompt": "A distant city has direct flights while a nearby town has no easy route. Could interaction be stronger with the distant city?",
+      "practiceAnswer": "Yes. Network connections can outweigh simple physical proximity."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-053",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Distance decay",
+    "prompt": "Customers visit a store less often as travel distance increases. Which concept fits?",
+    "hint": "Interaction weakens as separation grows.",
+    "explanation": "Distance decay describes declining interaction with increasing distance or travel difficulty, other things equal. Strong attractions and networks can modify the pattern.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Focus on how interaction changes as separation grows.",
+    "choices": [
+      "Distance decay",
+      "Time-space compression",
+      "Regional aggregation",
+      "Absolute location"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "distance",
+      "title": "Separation has costs",
+      "rule": "Absolute distance is physical separation; relative distance includes time, cost, or effort. Interaction often declines as those costs rise.",
+      "example": "A mountain route can make a short trip difficult.",
+      "mixUp": "Distance decay is a tendency, not a rule that every farther place has less interaction.",
+      "practicePrompt": "Two equally distant trips require very different times. Are their relative distances identical?",
+      "practiceAnswer": "No. Their physical distances can match while their travel difficulty differs."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-054",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Friction of distance",
+    "prompt": "Why can a short trip across a difficult mountain pass involve high relative distance?",
+    "hint": "Relative distance can express difficulty rather than kilometers.",
+    "explanation": "Difficult terrain can increase the cost or effort of interaction. Relative distance can be high even when absolute separation is small.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Separate physical length from the effort required to travel it.",
+    "choices": [
+      "Relative distance is determined by kilometers alone.",
+      "The route requires substantial travel time and effort.",
+      "A short physical trip always has low travel costs.",
+      "The number of settlements determines its direction."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "distance",
+      "title": "Separation has costs",
+      "rule": "Absolute distance is physical separation; relative distance includes time, cost, or effort. Interaction often declines as those costs rise.",
+      "example": "A mountain route can make a short trip difficult.",
+      "mixUp": "Distance decay is a tendency, not a rule that every farther place has less interaction.",
+      "practicePrompt": "Two equally distant trips require very different times. Are their relative distances identical?",
+      "practiceAnswer": "No. Their physical distances can match while their travel difficulty differs."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-055",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Time-space compression",
+    "prompt": "Video calls allow distant teams to communicate almost instantly. Which concept fits?",
+    "hint": "Technology reduces the time needed for distant interaction.",
+    "explanation": "Time-space compression means technology reduces the effective time or effort of connecting places. Physical distance remains, and access to technology is not equal everywhere.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Compare how much time distance adds to the interaction.",
+    "choices": [
+      "Distance decay",
+      "Spatial clustering",
+      "Time-space compression",
+      "Regional aggregation"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "compression",
+      "title": "Technology changes effective distance",
+      "rule": "Faster transport and communication reduce the time or effort needed to connect places.",
+      "example": "A video call links distant people quickly without moving their locations closer together.",
+      "mixUp": "Time-space compression is uneven because access to technology differs.",
+      "practicePrompt": "A new train cuts travel time in half. Did absolute distance have to shrink?",
+      "practiceAnswer": "No. Time-based relative distance fell while physical separation could stay the same."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-056",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Transport and compression",
+    "prompt": "A faster rail line reduces a journey from hours to minutes. What changed?",
+    "hint": "The cities stayed put, but travel became easier.",
+    "explanation": "Faster travel reduces time-based relative distance. The route’s physical length can remain unchanged while interaction becomes easier.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Hold the places fixed and identify what the new route changes.",
+    "choices": [
+      "Physical distance decreased; travel time stayed similar.",
+      "Both cities changed their absolute coordinates.",
+      "The route changed from relative to absolute location.",
+      "Travel-time distance decreased; physical distance stayed similar."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "compression",
+      "title": "Technology changes effective distance",
+      "rule": "Faster transport and communication reduce the time or effort needed to connect places.",
+      "example": "A video call links distant people quickly without moving their locations closer together.",
+      "mixUp": "Time-space compression is uneven because access to technology differs.",
+      "practicePrompt": "A new train cuts travel time in half. Did absolute distance have to shrink?",
+      "practiceAnswer": "No. Time-based relative distance fell while physical separation could stay the same."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-057",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Unequal connectivity",
+    "prompt": "Two equally distant towns have different internet access. Why might their online interactions differ?",
+    "hint": "Distance is one influence, not the only one.",
+    "explanation": "Infrastructure, cost, and access affect connections. Time-space compression can benefit places unevenly, so physical distance alone does not explain every flow.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Think about access to a connection as well as distance.",
+    "choices": [
+      "Access affects how easily the towns communicate.",
+      "Equal physical distances produce equal communication.",
+      "Internet access changes the towns’ absolute positions.",
+      "Physical distance explains the full interaction pattern."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "connections",
+      "title": "Follow flows through a network",
+      "rule": "Flows are movements; networks connect nodes and routes.",
+      "example": "Goods, information, money, and people can connect distant places strongly.",
+      "mixUp": "Nearness alone does not guarantee the strongest connection.",
+      "practicePrompt": "A distant city has direct flights while a nearby town has no easy route. Could interaction be stronger with the distant city?",
+      "practiceAnswer": "Yes. Network connections can outweigh simple physical proximity."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-058",
+    "sectionId": "spatial-concepts",
+    "topic": "1.4 Spatial concepts & patterns",
+    "deck": "framework",
+    "slides": [
+      40
+    ],
+    "focus": "Physical proximity versus connection",
+    "prompt": "A city trades more with a distant port than with a nearby village. What can explain this?",
+    "hint": "A network can connect distant places strongly.",
+    "explanation": "Interaction depends on connections, demand, and activities as well as distance. Distance-decay tendencies allow exceptions where other factors are strong.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Look for connections that physical proximity alone cannot describe.",
+    "choices": [
+      "A shorter straight-line distance to the distant port",
+      "Direct transport links and complementary activities",
+      "Identical access from every origin to every destination",
+      "A change in the village’s absolute location"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "connections",
+      "title": "Follow flows through a network",
+      "rule": "Flows are movements; networks connect nodes and routes.",
+      "example": "Goods, information, money, and people can connect distant places strongly.",
+      "mixUp": "Nearness alone does not guarantee the strongest connection.",
+      "practicePrompt": "A distant city has direct flights while a nearby town has no easy route. Could interaction be stronger with the distant city?",
+      "practiceAnswer": "Yes. Network connections can outweigh simple physical proximity."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        40
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.4 · PDF page 40",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=40"
+  },
+  {
+    "id": "1-core-061",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Environmental determinism",
+    "prompt": "Which claim illustrates environmental determinism?",
+    "hint": "Look for a claim that the environment fixes human outcomes.",
+    "explanation": "Environmental determinism assigns decisive control to physical conditions. Modern geographic explanations examine environmental influences together with human choices, institutions, and history.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Identify how much choice the claim allows human societies.",
+    "choices": [
+      "People choose different responses to physical limits.",
+      "Technology changes how people use resources.",
+      "Climate determines a society’s development.",
+      "Institutions influence how water is allocated."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "environment-theory",
+      "title": "Constraints do not remove choice",
+      "rule": "Determinism treats physical conditions as decisive; possibilism recognizes constraints and different human responses.",
+      "example": "Two dry places can manage water differently because technology and institutions differ.",
+      "mixUp": "Possibilism does not mean people can ignore every physical limit.",
+      "practicePrompt": "A dry region uses irrigation. Does that prove the environment has no influence?",
+      "practiceAnswer": "No. It shows a response to a constraint, with costs and limits that still matter."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-062",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Possibilism",
+    "prompt": "Which statement best reflects possibilism?",
+    "hint": "Keep both constraints and choice in the explanation.",
+    "explanation": "Possibilism recognizes environmental constraints while allowing human choices and technology to shape responses. It does not claim that people have unlimited power over nature.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Compare environmental limits with the choices people can make.",
+    "choices": [
+      "Similar climates produce the same social outcomes.",
+      "Technology removes environmental constraints completely.",
+      "Human decisions operate independently of physical conditions.",
+      "Environmental limits allow a range of human responses."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "environment-theory",
+      "title": "Constraints do not remove choice",
+      "rule": "Determinism treats physical conditions as decisive; possibilism recognizes constraints and different human responses.",
+      "example": "Two dry places can manage water differently because technology and institutions differ.",
+      "mixUp": "Possibilism does not mean people can ignore every physical limit.",
+      "practicePrompt": "A dry region uses irrigation. Does that prove the environment has no influence?",
+      "practiceAnswer": "No. It shows a response to a constraint, with costs and limits that still matter."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-063",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Applying possibilism",
+    "prompt": "Two dry regions use different water-management systems. What does this support?",
+    "hint": "Compare shared conditions with different decisions.",
+    "explanation": "Different responses to similar conditions support possibilist reasoning. Technology, resources, institutions, and priorities can shape choices within environmental limits.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Notice what is held similar and what differs between the two places.",
+    "choices": [
+      "Similar constraints can lead to different choices.",
+      "The climate requires one particular management system.",
+      "Different systems prove water availability is unimportant.",
+      "Either system removes the need to consider water limits."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "environment-theory",
+      "title": "Constraints do not remove choice",
+      "rule": "Determinism treats physical conditions as decisive; possibilism recognizes constraints and different human responses.",
+      "example": "Two dry places can manage water differently because technology and institutions differ.",
+      "mixUp": "Possibilism does not mean people can ignore every physical limit.",
+      "practicePrompt": "A dry region uses irrigation. Does that prove the environment has no influence?",
+      "practiceAnswer": "No. It shows a response to a constraint, with costs and limits that still matter."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-065",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Natural resources",
+    "prompt": "Why can a material become more valuable as a resource over time?",
+    "hint": "Resources are connected to human uses and capabilities.",
+    "explanation": "A natural material becomes useful through demand, knowledge, and technology. Resource value can change without the material’s physical location changing.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Think about how knowledge and needs affect the usefulness of a material.",
+    "choices": [
+      "Its value is fixed by how much of it exists.",
+      "New technology or demand creates useful applications.",
+      "Its distance from consumers determines every possible use.",
+      "A material becomes renewable whenever demand increases."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "resources-land",
+      "title": "Connect materials and land with human uses",
+      "rule": "Resource value depends partly on demand and technology; land use describes what people do with land.",
+      "example": "A new technology can make a previously unused material valuable. Housing construction changes land use.",
+      "mixUp": "A material’s location and its value are different characteristics.",
+      "practicePrompt": "A substance becomes valuable for new batteries. Must its physical location have changed?",
+      "practiceAnswer": "No. Its human use and value changed."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-066",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Renewable resource limits",
+    "prompt": "Why can a renewable resource still be depleted locally?",
+    "hint": "Compare withdrawal with replenishment.",
+    "explanation": "Renewable resources can regenerate, but extraction may exceed renewal. Sustainability depends on rates of use, ecosystem conditions, and management.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Compare the pace of use with the pace of replacement.",
+    "choices": [
+      "Renewable resources replenish immediately.",
+      "A renewable label means extraction has no lasting effects.",
+      "Use can exceed replenishment.",
+      "Supply is determined by demand rather than renewal rates."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "sustainability",
+      "title": "Consider use, renewal, and future effects",
+      "rule": "Sustainability considers whether systems can continue meeting needs as resources are used.",
+      "example": "A renewable water source can be depleted if withdrawals exceed replenishment.",
+      "mixUp": "A project can have benefits and costs at the same time.",
+      "practicePrompt": "A dam supplies water but displaces households. Should only water output be assessed?",
+      "practiceAnswer": "No. A geographic evaluation includes social and environmental consequences as well as benefits."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-067",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Nonrenewable resources",
+    "prompt": "Which characteristic makes a resource nonrenewable on human time scales?",
+    "hint": "Focus on the time needed to replace the supply.",
+    "explanation": "Nonrenewable resources do not replenish at a useful rate on human time scales. Recycling and efficiency can reduce demand without making the original supply infinite.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Consider the time needed for the resource to form again.",
+    "choices": [
+      "Replacement occurs each growing season.",
+      "Protection restores the supply within a few years.",
+      "Annual biological growth replaces what is removed.",
+      "Replacement is much slower than use."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "resources-land",
+      "title": "Connect materials and land with human uses",
+      "rule": "Resource value depends partly on demand and technology; land use describes what people do with land.",
+      "example": "A new technology can make a previously unused material valuable. Housing construction changes land use.",
+      "mixUp": "A material’s location and its value are different characteristics.",
+      "practicePrompt": "A substance becomes valuable for new batteries. Must its physical location have changed?",
+      "practiceAnswer": "No. Its human use and value changed."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-068",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Land use",
+    "prompt": "A forest is cleared for housing and roads. What has changed most directly?",
+    "hint": "The question concerns how people use the land.",
+    "explanation": "Land use describes human activities and purposes assigned to land. Converting a forest to housing can also affect runoff, habitat, and other environmental conditions.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Describe how people are using the area before and after the change.",
+    "choices": [
+      "Land use",
+      "Absolute location",
+      "Map projection",
+      "Regional climate"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "resources-land",
+      "title": "Connect materials and land with human uses",
+      "rule": "Resource value depends partly on demand and technology; land use describes what people do with land.",
+      "example": "A new technology can make a previously unused material valuable. Housing construction changes land use.",
+      "mixUp": "A material’s location and its value are different characteristics.",
+      "practicePrompt": "A substance becomes valuable for new batteries. Must its physical location have changed?",
+      "practiceAnswer": "No. Its human use and value changed."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-069",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Environmental modification",
+    "prompt": "Building terraces on a hillside illustrates what?",
+    "hint": "The land’s form is deliberately changed for an activity.",
+    "explanation": "Terracing modifies slopes to support cultivation and manage water or erosion. The example shows a human response to terrain rather than the removal of every constraint.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Ask what people physically changed in their surroundings.",
+    "choices": [
+      "Relocating farming away from the hillside",
+      "Modifying slopes to support farming",
+      "Extracting fuel from beneath the hillside",
+      "Preserving the slope without human changes"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "resources-land",
+      "title": "Connect materials and land with human uses",
+      "rule": "Resource value depends partly on demand and technology; land use describes what people do with land.",
+      "example": "A new technology can make a previously unused material valuable. Housing construction changes land use.",
+      "mixUp": "A material’s location and its value are different characteristics.",
+      "practicePrompt": "A substance becomes valuable for new batteries. Must its physical location have changed?",
+      "practiceAnswer": "No. Its human use and value changed."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-070",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Environmental adaptation",
+    "prompt": "Homes built on raised foundations in a flood-prone area illustrate what?",
+    "hint": "People adjust their built environment to expected conditions.",
+    "explanation": "Raised construction can reduce exposure to flooding. It is an adaptation, not a guarantee of safety or evidence that all communities have equal resources to respond.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Ask how the design responds to a local condition.",
+    "choices": [
+      "Reducing the river’s chance of flooding",
+      "Relocating residents away from the floodplain",
+      "Adapting the building to expected flooding",
+      "Leaving the site without further development"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "resources-land",
+      "title": "Connect materials and land with human uses",
+      "rule": "Resource value depends partly on demand and technology; land use describes what people do with land.",
+      "example": "A new technology can make a previously unused material valuable. Housing construction changes land use.",
+      "mixUp": "A material’s location and its value are different characteristics.",
+      "practicePrompt": "A substance becomes valuable for new batteries. Must its physical location have changed?",
+      "practiceAnswer": "No. Its human use and value changed."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-071",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Sustainability",
+    "prompt": "Which goal best expresses sustainability?",
+    "hint": "Consider both current needs and longer-term effects.",
+    "explanation": "Sustainability considers whether environmental and social systems can continue supporting needs. It involves resource use and long-term consequences, not simply zero human activity.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Include both present needs and the effects on later generations.",
+    "choices": [
+      "Use resources as quickly as current demand allows.",
+      "Replace resource management with confidence in technology.",
+      "Judge projects by immediate output rather than later effects.",
+      "Meet current needs while maintaining future capacity."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "sustainability",
+      "title": "Consider use, renewal, and future effects",
+      "rule": "Sustainability considers whether systems can continue meeting needs as resources are used.",
+      "example": "A renewable water source can be depleted if withdrawals exceed replenishment.",
+      "mixUp": "A project can have benefits and costs at the same time.",
+      "practicePrompt": "A dam supplies water but displaces households. Should only water output be assessed?",
+      "practiceAnswer": "No. A geographic evaluation includes social and environmental consequences as well as benefits."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-072",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Resource-use trade-offs",
+    "prompt": "A new dam supplies water but floods habitats and displaces residents. What should analysis include?",
+    "hint": "Different effects can occur at the same time.",
+    "explanation": "Human–environment analysis considers trade-offs across places and groups. A project can provide benefits while creating costs that need evidence and evaluation.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "List the different benefits and costs before judging the project.",
+    "choices": [
+      "Water benefits, displacement, and habitat loss",
+      "Water output and construction costs alone",
+      "Downstream water demand without upstream effects",
+      "Energy production without effects on nearby residents"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "sustainability",
+      "title": "Consider use, renewal, and future effects",
+      "rule": "Sustainability considers whether systems can continue meeting needs as resources are used.",
+      "example": "A renewable water source can be depleted if withdrawals exceed replenishment.",
+      "mixUp": "A project can have benefits and costs at the same time.",
+      "practicePrompt": "A dam supplies water but displaces households. Should only water output be assessed?",
+      "practiceAnswer": "No. A geographic evaluation includes social and environmental consequences as well as benefits."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-073",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Consumption and impact",
+    "prompt": "Two equally sized populations use very different amounts of energy. What follows?",
+    "hint": "How people use resources matters alongside how many people there are.",
+    "explanation": "Consumption patterns and production technologies influence resource demand. Population size is one part of an environmental explanation, not the whole explanation.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Consider what a population count alone cannot tell you about impact.",
+    "choices": [
+      "Equal population size implies equal resource demand.",
+      "Population size alone does not explain resource demand.",
+      "The higher-use population must also have more people.",
+      "The two populations must have the same environmental impact."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "sustainability",
+      "title": "Consider use, renewal, and future effects",
+      "rule": "Sustainability considers whether systems can continue meeting needs as resources are used.",
+      "example": "A renewable water source can be depleted if withdrawals exceed replenishment.",
+      "mixUp": "A project can have benefits and costs at the same time.",
+      "practicePrompt": "A dam supplies water but displaces households. Should only water output be assessed?",
+      "practiceAnswer": "No. A geographic evaluation includes social and environmental consequences as well as benefits."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-074",
+    "sectionId": "human-environment",
+    "topic": "1.5 People & environment",
+    "deck": "framework",
+    "slides": [
+      41
+    ],
+    "focus": "Human-environment feedback",
+    "prompt": "Paving land increases runoff, prompting new drainage construction. What does this illustrate?",
+    "hint": "Follow the change, its effect, and the next response.",
+    "explanation": "Human actions can modify environmental processes and create new needs or risks. Examining feedback helps explain why an intervention may have effects beyond its original goal.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Follow the chain from a human action to an environmental response.",
+    "choices": [
+      "The drainage project caused the original paving decision.",
+      "Paving responds to runoff without changing water movement.",
+      "Land-use changes affect runoff and prompt a response.",
+      "The drainage system determines the region’s climate."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "sustainability",
+      "title": "Consider use, renewal, and future effects",
+      "rule": "Sustainability considers whether systems can continue meeting needs as resources are used.",
+      "example": "A renewable water source can be depleted if withdrawals exceed replenishment.",
+      "mixUp": "A project can have benefits and costs at the same time.",
+      "practicePrompt": "A dam supplies water but displaces households. Should only water output be assessed?",
+      "practiceAnswer": "No. A geographic evaluation includes social and environmental consequences as well as benefits."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        41
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.5 · PDF page 41",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=41"
+  },
+  {
+    "id": "1-core-075",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "Global scale",
+    "prompt": "A study compares a pattern across the entire world. What scale is this?",
+    "hint": "Identify the geographic extent of the comparison.",
+    "explanation": "Global analysis examines worldwide patterns. It is useful for broad relationships but may conceal important differences within countries and communities.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Identify the geographic extent of the study.",
+    "choices": [
+      "National",
+      "Regional",
+      "Local",
+      "Global"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "analysis-scale",
+      "title": "Match the level to the question",
+      "rule": "Global, regional, national, and local scales reveal different parts of a pattern.",
+      "example": "A neighborhood walking-route decision needs local streets, even if national transport statistics add context.",
+      "mixUp": "Map scale is a representation ratio; scale of analysis is the level studied.",
+      "practicePrompt": "A worldwide average cannot locate a safe crossing near a school. What level of information is missing?",
+      "practiceAnswer": "Local evidence about streets, crossings, and people’s access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-076",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "National scale",
+    "prompt": "A table gives one average value for each country. What scale do these values represent?",
+    "hint": "Look at the geographic unit represented by each value.",
+    "explanation": "Each value summarizes an entire country, so it represents the national scale. A national average can still conceal differences among regions and neighborhoods.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Ask which geographic unit each average represents.",
+    "choices": [
+      "National",
+      "Global",
+      "Regional within a country",
+      "Local within a city"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "analysis-scale",
+      "title": "Match the level to the question",
+      "rule": "Global, regional, national, and local scales reveal different parts of a pattern.",
+      "example": "A neighborhood walking-route decision needs local streets, even if national transport statistics add context.",
+      "mixUp": "Map scale is a representation ratio; scale of analysis is the level studied.",
+      "practicePrompt": "A worldwide average cannot locate a safe crossing near a school. What level of information is missing?",
+      "practiceAnswer": "Local evidence about streets, crossings, and people’s access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-077",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "Local scale",
+    "prompt": "A city compares bus access among its neighborhoods. Which scale is most directly used?",
+    "hint": "Look at how narrowly the study is focused.",
+    "explanation": "Local analysis examines places such as a city or its neighborhoods. It can reveal practical access differences that broader summaries miss.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Identify the units being compared, rather than the topic alone.",
+    "choices": [
+      "National",
+      "Local",
+      "Regional across neighboring countries",
+      "Global"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "analysis-scale",
+      "title": "Match the level to the question",
+      "rule": "Global, regional, national, and local scales reveal different parts of a pattern.",
+      "example": "A neighborhood walking-route decision needs local streets, even if national transport statistics add context.",
+      "mixUp": "Map scale is a representation ratio; scale of analysis is the level studied.",
+      "practicePrompt": "A worldwide average cannot locate a safe crossing near a school. What level of information is missing?",
+      "practiceAnswer": "Local evidence about streets, crossings, and people’s access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-078",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "Regional scale",
+    "prompt": "A study compares connected countries in one world region. Which scale fits?",
+    "hint": "The study covers a group of places smaller than the world.",
+    "explanation": "Regional analysis considers an area defined by a shared characteristic or connection. A region can cross national borders or exist within one country.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Think about the extent between one country and the entire world.",
+    "choices": [
+      "Global",
+      "National within one country",
+      "Regional",
+      "Local within one city"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "analysis-scale",
+      "title": "Match the level to the question",
+      "rule": "Global, regional, national, and local scales reveal different parts of a pattern.",
+      "example": "A neighborhood walking-route decision needs local streets, even if national transport statistics add context.",
+      "mixUp": "Map scale is a representation ratio; scale of analysis is the level studied.",
+      "practicePrompt": "A worldwide average cannot locate a safe crossing near a school. What level of information is missing?",
+      "practiceAnswer": "Local evidence about streets, crossings, and people’s access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-079",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "Averages hide variation",
+    "prompt": "A country has high average income. What can you conclude about each household?",
+    "hint": "A group average does not describe every member.",
+    "explanation": "Aggregation combines different observations. A high national average can coexist with low-income households and substantial local inequality.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Compare a group summary with what is known about each member.",
+    "choices": [
+      "The average is the income of a typical individual household.",
+      "Every district has the same average as the country.",
+      "The national rate reveals each household’s exact income.",
+      "Household incomes can vary within the high average."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "aggregation",
+      "title": "An average does not describe every member",
+      "rule": "Combining places or people can hide important internal variation.",
+      "example": "A stable national rate can include rising rates in some cities and falling rates in others.",
+      "mixUp": "Do not assign an area’s average or majority behavior to every individual.",
+      "practicePrompt": "A wealthy district includes some low-income households. Does that contradict its high average income?",
+      "practiceAnswer": "No. The average combines households with different circumstances."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-080",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "Changing the level of detail",
+    "prompt": "Why examine neighborhood data after viewing a national map?",
+    "hint": "A broad pattern and a local pattern can both be accurate.",
+    "explanation": "Changing scale can expose variation within larger areas. More local detail adds a different view rather than automatically disproving the broader summary.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Ask what a closer view could show that a larger-area summary hides.",
+    "choices": [
+      "To reveal variation inside the national summary",
+      "To replace all national patterns with one local example",
+      "To assign the national average to each neighborhood",
+      "To compare individual households using country totals"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "aggregation",
+      "title": "An average does not describe every member",
+      "rule": "Combining places or people can hide important internal variation.",
+      "example": "A stable national rate can include rising rates in some cities and falling rates in others.",
+      "mixUp": "Do not assign an area’s average or majority behavior to every individual.",
+      "practicePrompt": "A wealthy district includes some low-income households. Does that contradict its high average income?",
+      "practiceAnswer": "No. The average combines households with different circumstances."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-081",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "Map scale versus analysis scale",
+    "prompt": "How do map scale and scale of analysis differ?",
+    "hint": "Separate representation size from the level of the question.",
+    "explanation": "Map scale relates map distance to ground distance. Scale of analysis concerns levels such as local, national, or global; the two ideas are connected but not interchangeable.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Distinguish a map’s display ratio from the units used in a study.",
+    "choices": [
+      "Map scale is the level studied; analysis scale is a ratio.",
+      "Map scale is a ratio; analysis scale is the level studied.",
+      "Both terms describe the physical size of the printed sheet.",
+      "Both terms describe the number of categories in a legend."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "analysis-scale",
+      "title": "Match the level to the question",
+      "rule": "Global, regional, national, and local scales reveal different parts of a pattern.",
+      "example": "A neighborhood walking-route decision needs local streets, even if national transport statistics add context.",
+      "mixUp": "Map scale is a representation ratio; scale of analysis is the level studied.",
+      "practicePrompt": "A worldwide average cannot locate a safe crossing near a school. What level of information is missing?",
+      "practiceAnswer": "Local evidence about streets, crossings, and people’s access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-083",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "Different patterns at different scales",
+    "prompt": "A national rate is stable while some cities rise and others fall. Is this possible?",
+    "hint": "Aggregated change can combine opposing local changes.",
+    "explanation": "A stable national summary can conceal substantial local change. Examining several scales avoids mistaking the overall trend for every place’s experience.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Consider whether opposing local changes could balance in a larger summary.",
+    "choices": [
+      "No; a stable national rate means stable local rates.",
+      "No; changing local rates make a national summary invalid.",
+      "Yes; opposing local changes can offset nationally.",
+      "Yes; national data omit places with changing rates."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "aggregation",
+      "title": "An average does not describe every member",
+      "rule": "Combining places or people can hide important internal variation.",
+      "example": "A stable national rate can include rising rates in some cities and falling rates in others.",
+      "mixUp": "Do not assign an area’s average or majority behavior to every individual.",
+      "practicePrompt": "A wealthy district includes some low-income households. Does that contradict its high average income?",
+      "practiceAnswer": "No. The average combines households with different circumstances."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-084",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "Comparable units",
+    "prompt": "What should you check before comparing two regional rates?",
+    "hint": "A fair comparison requires consistent measurement.",
+    "explanation": "Differences in dates, boundaries, or definitions can affect comparisons. Similar-looking maps do not automatically measure the same thing in the same way.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Check whether both rates measure the same thing in the same way.",
+    "choices": [
+      "The maps use the same number of colors.",
+      "The places have similar names and land areas.",
+      "The printed maps are the same physical size.",
+      "The dates, definitions, and geographic units match."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "aggregation",
+      "title": "An average does not describe every member",
+      "rule": "Combining places or people can hide important internal variation.",
+      "example": "A stable national rate can include rising rates in some cities and falling rates in others.",
+      "mixUp": "Do not assign an area’s average or majority behavior to every individual.",
+      "practicePrompt": "A wealthy district includes some low-income households. Does that contradict its high average income?",
+      "practiceAnswer": "No. The average combines households with different circumstances."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-085",
+    "sectionId": "scale-analysis",
+    "topic": "1.6 Scales of analysis",
+    "deck": "framework",
+    "slides": [
+      42
+    ],
+    "focus": "Multiscale explanation",
+    "prompt": "A local business closes after a global supply disruption. Which approach helps explain it?",
+    "hint": "A process at one level can have consequences at another.",
+    "explanation": "Geographic explanation connects local outcomes with regional, national, and global processes where relevant. Scales are linked rather than isolated from one another.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Trace how a process at one level reaches a place at another level.",
+    "choices": [
+      "Connect the local outcome with wider supply networks.",
+      "Treat a local business as independent of outside connections.",
+      "Use the global trend as an exact description of every shop.",
+      "Explain the closure from its street address alone."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "analysis-scale",
+      "title": "Match the level to the question",
+      "rule": "Global, regional, national, and local scales reveal different parts of a pattern.",
+      "example": "A neighborhood walking-route decision needs local streets, even if national transport statistics add context.",
+      "mixUp": "Map scale is a representation ratio; scale of analysis is the level studied.",
+      "practicePrompt": "A worldwide average cannot locate a safe crossing near a school. What level of information is missing?",
+      "practiceAnswer": "Local evidence about streets, crossings, and people’s access."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        42
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.6 · PDF page 42",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=42"
+  },
+  {
+    "id": "1-core-087",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Formal region",
+    "prompt": "A region is defined by a shared official boundary or measurable characteristic. Which type fits?",
+    "hint": "Look for a common defining trait across the area.",
+    "explanation": "A formal region is defined by a shared characteristic, such as administrative membership or a measurable environmental trait. The criterion does not require every detail of life to be identical.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Identify the basis used to draw the region.",
+    "choices": [
+      "A functional region connected by activity",
+      "A formal region sharing a defined trait",
+      "A perceptual region based on common images",
+      "A transition zone between different traits"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "regions",
+      "title": "Ask what unifies the area",
+      "rule": "Formal regions share a criterion; functional regions share connections to a center; perceptual regions share an idea of identity.",
+      "example": "A state is formal under jurisdiction; a commuting area is functional; an imagined cultural area is perceptual.",
+      "mixUp": "These categories can overlap on the same land.",
+      "practicePrompt": "A town belongs to a state and a commuting area. Must one regional definition be wrong?",
+      "practiceAnswer": "No. They use different criteria for different questions."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-088",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Functional region",
+    "prompt": "An area is organized around a city by commuting flows. Which type fits?",
+    "hint": "A node and linked activity organize the area.",
+    "explanation": "A functional region is organized around connections to a node. Commuting helps define a city’s reach even when it crosses formal administrative boundaries.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Look for what connects the surrounding area to its center.",
+    "choices": [
+      "Formal based on jurisdiction",
+      "Formal based on climate",
+      "Functional",
+      "Perceptual"
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "regions",
+      "title": "Ask what unifies the area",
+      "rule": "Formal regions share a criterion; functional regions share connections to a center; perceptual regions share an idea of identity.",
+      "example": "A state is formal under jurisdiction; a commuting area is functional; an imagined cultural area is perceptual.",
+      "mixUp": "These categories can overlap on the same land.",
+      "practicePrompt": "A town belongs to a state and a commuting area. Must one regional definition be wrong?",
+      "practiceAnswer": "No. They use different criteria for different questions."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-089",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Perceptual region",
+    "prompt": "People disagree about where a familiar cultural region begins and ends. Which type fits?",
+    "hint": "The boundaries depend on shared ideas and perceptions.",
+    "explanation": "Perceptual regions reflect how people imagine or identify an area. Their boundaries may differ between individuals and communities.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Ask what kind of evidence makes the boundary meaningful to people.",
+    "choices": [
+      "Functional around a transport hub",
+      "Formal based on administrative membership",
+      "Formal based on a measured climate range",
+      "Perceptual or vernacular"
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "regions",
+      "title": "Ask what unifies the area",
+      "rule": "Formal regions share a criterion; functional regions share connections to a center; perceptual regions share an idea of identity.",
+      "example": "A state is formal under jurisdiction; a commuting area is functional; an imagined cultural area is perceptual.",
+      "mixUp": "These categories can overlap on the same land.",
+      "practicePrompt": "A town belongs to a state and a commuting area. Must one regional definition be wrong?",
+      "practiceAnswer": "No. They use different criteria for different questions."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-090",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Functional node",
+    "prompt": "What is the node of a functional region?",
+    "hint": "Think about the hub of a connected area.",
+    "explanation": "A node is a focus of activity, such as a city, station, or service center. The region’s extent reflects connections to that center.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Think about the role of the central point in the region’s connections.",
+    "choices": [
+      "The center around which activity is organized",
+      "The boundary where two formal regions meet",
+      "The shared characteristic of a formal region",
+      "The outer area with the weakest connection"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "functional",
+      "title": "The connections define the reach",
+      "rule": "A functional region is organized around a node and its links.",
+      "example": "Delivery, commuting, or patient flows can connect surrounding places with a center.",
+      "mixUp": "Functional boundaries need not match official administrative boundaries.",
+      "practicePrompt": "A new transport link extends a city’s commuting flows. Can the functional region change without city limits changing?",
+      "practiceAnswer": "Yes. Activity connections can change independently of formal boundaries."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-092",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Administrative region",
+    "prompt": "A state is grouped as a region because it shares one jurisdiction. Which description fits?",
+    "hint": "The common criterion is membership in an official jurisdiction.",
+    "explanation": "An administrative territory is a formal region under that criterion. It may also contain other functional or perceptual regions.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Focus on why the state is being treated as one region.",
+    "choices": [
+      "A functional region based on commuting links",
+      "A formal region based on shared administration",
+      "A perceptual region based on cultural images",
+      "A transition zone between environmental traits"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "regions",
+      "title": "Ask what unifies the area",
+      "rule": "Formal regions share a criterion; functional regions share connections to a center; perceptual regions share an idea of identity.",
+      "example": "A state is formal under jurisdiction; a commuting area is functional; an imagined cultural area is perceptual.",
+      "mixUp": "These categories can overlap on the same land.",
+      "practicePrompt": "A town belongs to a state and a commuting area. Must one regional definition be wrong?",
+      "practiceAnswer": "No. They use different criteria for different questions."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-093",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Criterion determines the region",
+    "prompt": "Why can two geographers draw different valid regions on the same land?",
+    "hint": "A region is a way of organizing space for a question.",
+    "explanation": "Different questions produce different regions. Climate, administrative boundaries, commuting, and identity can each organize the same space differently.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Ask whether the geographers started with the same defining characteristic.",
+    "choices": [
+      "One must be using the wrong absolute coordinates.",
+      "Every kind of region should follow the same borders.",
+      "They may be using different defining criteria.",
+      "The same land cannot be analyzed using different traits."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "boundaries",
+      "title": "Regional edges depend on criteria and context",
+      "rule": "Regions can overlap, change gradually, and have disputed edges.",
+      "example": "A climate transition may be gradual; a cultural identity may have different perceived boundaries.",
+      "mixUp": "Regions are tools for analysis, not proof that all traits inside them are identical.",
+      "practicePrompt": "Two researchers map regions using climate and commuting. Why can their boundaries differ?",
+      "practiceAnswer": "They organize space using different defining characteristics and relationships."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-094",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Overlapping regions",
+    "prompt": "A town belongs to a state, a commuting zone, and a cultural region. What does this show?",
+    "hint": "The categories describe different relationships.",
+    "explanation": "Regional membership is not exclusive. Formal, functional, and perceptual regions can overlap while identifying different features of a place.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Consider whether a place must belong to only one kind of region.",
+    "choices": [
+      "Every regional definition must share one boundary.",
+      "One of the three regions must exclude the town.",
+      "A functional region replaces formal regional membership.",
+      "Different regional definitions can overlap."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "boundaries",
+      "title": "Regional edges depend on criteria and context",
+      "rule": "Regions can overlap, change gradually, and have disputed edges.",
+      "example": "A climate transition may be gradual; a cultural identity may have different perceived boundaries.",
+      "mixUp": "Regions are tools for analysis, not proof that all traits inside them are identical.",
+      "practicePrompt": "Two researchers map regions using climate and commuting. Why can their boundaries differ?",
+      "practiceAnswer": "They organize space using different defining characteristics and relationships."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-095",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Transitional boundaries",
+    "prompt": "A language or climate pattern changes gradually across an area. What kind of regional edge may result?",
+    "hint": "Some characteristics change by degrees.",
+    "explanation": "Many regional boundaries are gradual transitions rather than abrupt divisions. A drawn line simplifies that change and depends on the chosen criterion.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Picture how a gradual change would appear on a map.",
+    "choices": [
+      "A zone of gradual transition",
+      "A sharp border matching a state line",
+      "A boundary determined by one central node",
+      "An area unrelated to the chosen characteristic"
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "boundaries",
+      "title": "Regional edges depend on criteria and context",
+      "rule": "Regions can overlap, change gradually, and have disputed edges.",
+      "example": "A climate transition may be gradual; a cultural identity may have different perceived boundaries.",
+      "mixUp": "Regions are tools for analysis, not proof that all traits inside them are identical.",
+      "practicePrompt": "Two researchers map regions using climate and commuting. Why can their boundaries differ?",
+      "practiceAnswer": "They organize space using different defining characteristics and relationships."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-096",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Contested regional identity",
+    "prompt": "Residents disagree over whether their town belongs to a named cultural region. What does this show?",
+    "hint": "Different groups may understand the same place differently.",
+    "explanation": "A cultural region’s identity may be debated because perceptions and histories differ. Disagreement is part of regional analysis rather than proof that regions are useless.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Think about what the disagreement reveals about how the region is defined.",
+    "choices": [
+      "The town’s absolute coordinates differ among residents.",
+      "The region’s perceived boundaries differ among people.",
+      "The region must instead be defined by commuting alone.",
+      "The disagreement determines a new official border."
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "boundaries",
+      "title": "Regional edges depend on criteria and context",
+      "rule": "Regions can overlap, change gradually, and have disputed edges.",
+      "example": "A climate transition may be gradual; a cultural identity may have different perceived boundaries.",
+      "mixUp": "Regions are tools for analysis, not proof that all traits inside them are identical.",
+      "practicePrompt": "Two researchers map regions using climate and commuting. Why can their boundaries differ?",
+      "practiceAnswer": "They organize space using different defining characteristics and relationships."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-097",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Changing functional boundaries",
+    "prompt": "A new rail route links more towns to a city’s jobs. What may happen to its commuting region?",
+    "hint": "Functional regions follow activity and connections.",
+    "explanation": "Transport improvements can extend a functional region by changing commuting patterns. Formal city limits need not expand at the same time.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Trace how a new connection could change the area linked to the center.",
+    "choices": [
+      "Its reach must remain at the old administrative boundary.",
+      "Its connections become irrelevant once the route is built.",
+      "Its reach may expand along the new connection.",
+      "It becomes a formal region defined by climate."
+    ],
+    "answer": 2,
+    "learning": {
+      "id": "functional",
+      "title": "The connections define the reach",
+      "rule": "A functional region is organized around a node and its links.",
+      "example": "Delivery, commuting, or patient flows can connect surrounding places with a center.",
+      "mixUp": "Functional boundaries need not match official administrative boundaries.",
+      "practicePrompt": "A new transport link extends a city’s commuting flows. Can the functional region change without city limits changing?",
+      "practiceAnswer": "Yes. Activity connections can change independently of formal boundaries."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-098",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Regions at different scales",
+    "prompt": "Can a region exist within a city as well as across several countries?",
+    "hint": "The definition depends on the characteristic and study question.",
+    "explanation": "Regions can be local, national, or broader. A shared trait or pattern of activity can unify areas at many scales.",
+    "math": false,
+    "difficulty": 1,
+    "nudge": "Separate the idea of a region from any one fixed size.",
+    "choices": [
+      "No; a region must be smaller than one country.",
+      "No; a region must include several countries.",
+      "Yes; but each scale must use the same boundaries.",
+      "Yes; a region can be defined at several scales."
+    ],
+    "answer": 3,
+    "learning": {
+      "id": "boundaries",
+      "title": "Regional edges depend on criteria and context",
+      "rule": "Regions can overlap, change gradually, and have disputed edges.",
+      "example": "A climate transition may be gradual; a cultural identity may have different perceived boundaries.",
+      "mixUp": "Regions are tools for analysis, not proof that all traits inside them are identical.",
+      "practicePrompt": "Two researchers map regions using climate and commuting. Why can their boundaries differ?",
+      "practiceAnswer": "They organize space using different defining characteristics and relationships."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-099",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Uniformity and variation",
+    "prompt": "A region is defined by one shared crop-growing condition. What must be true?",
+    "hint": "A defining criterion is narrower than complete sameness.",
+    "explanation": "A region groups places using selected characteristics. It still contains internal variation in characteristics that are not part of the definition.",
+    "math": false,
+    "difficulty": 3,
+    "nudge": "Distinguish the defining characteristic from every other feature of the area.",
+    "choices": [
+      "The chosen condition is shared; other traits can differ.",
+      "The shared condition means all human traits also match.",
+      "The chosen condition prevents any overlapping region.",
+      "Every local area must have the same economic activities."
+    ],
+    "answer": 0,
+    "learning": {
+      "id": "regions",
+      "title": "Ask what unifies the area",
+      "rule": "Formal regions share a criterion; functional regions share connections to a center; perceptual regions share an idea of identity.",
+      "example": "A state is formal under jurisdiction; a commuting area is functional; an imagined cultural area is perceptual.",
+      "mixUp": "These categories can overlap on the same land.",
+      "practicePrompt": "A town belongs to a state and a commuting area. Must one regional definition be wrong?",
+      "practiceAnswer": "No. They use different criteria for different questions."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  },
+  {
+    "id": "1-core-100",
+    "sectionId": "regional-analysis",
+    "topic": "1.7 Regions & regional analysis",
+    "deck": "framework",
+    "slides": [
+      43
+    ],
+    "focus": "Choosing a regional approach",
+    "prompt": "To study which hospital serves surrounding towns, which regional approach fits best?",
+    "hint": "Follow the activity linking a center with surrounding places.",
+    "explanation": "Patient flows and service connections can define a hospital’s functional region. It may cross formal boundaries and differ from the area people imagine as their home region.",
+    "math": false,
+    "difficulty": 2,
+    "nudge": "Start with the relationship the study is trying to map.",
+    "choices": [
+      "A formal region based on state membership",
+      "A functional region based on patient flows",
+      "A perceptual region based on local reputation",
+      "A formal region based on similar rainfall"
+    ],
+    "answer": 1,
+    "learning": {
+      "id": "functional",
+      "title": "The connections define the reach",
+      "rule": "A functional region is organized around a node and its links.",
+      "example": "Delivery, commuting, or patient flows can connect surrounding places with a center.",
+      "mixUp": "Functional boundaries need not match official administrative boundaries.",
+      "practicePrompt": "A new transport link extends a city’s commuting flows. Can the functional region change without city limits changing?",
+      "practiceAnswer": "Yes. Activity connections can change independently of formal boundaries."
+    },
+    "source": {
+      "deck": "framework",
+      "slides": [
+        43
+      ]
+    },
+    "sourceLabel": "AP framework · Topic 1.7 · PDF page 43",
+    "sourceUrl": "https://apcentral.collegeboard.org/media/pdf/ap-human-geography-course-and-exam-description.pdf#page=43"
+  }
+]

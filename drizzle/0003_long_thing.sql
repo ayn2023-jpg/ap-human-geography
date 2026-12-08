@@ -1,0 +1,1 @@
+CREATE INDEX `profiles_photo` ON `profiles` (`photo_key`);
