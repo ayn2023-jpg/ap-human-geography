@@ -1,0 +1,8 @@
+#mtree
+Atlas.app type=dir mode=0755
+Atlas.app/Contents type=dir mode=0755
+Atlas.app/Contents/Info.plist type=file mode=0644 contents=macos/Info.plist
+Atlas.app/Contents/MacOS type=dir mode=0755
+Atlas.app/Contents/MacOS/Atlas type=file mode=0755 contents=macos/Atlas
+Atlas.app/Contents/Resources type=dir mode=0755
+Atlas.app/Contents/Resources/atlas-complete.html type=file mode=0644 contents=public/downloads/atlas-complete.html

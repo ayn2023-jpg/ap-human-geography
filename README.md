@@ -9,6 +9,8 @@ Created by **Narayan Yadav** ([@ayn2023-jpg](https://github.com/ayn2023-jpg)).
 
 The [Windows EXE](https://github.com/ayn2023-jpg/ap-human-geography/releases/latest) opens offline practice in your default browser. Rebuild it on Windows with the script in the windows folder.
 
+The [Mac app](https://github.com/ayn2023-jpg/ap-human-geography/releases/download/macos-v1.0.0/Atlas-macOS.zip) opens the same offline practice. Unzip it and open Atlas.app. To rebuild from the repository root, run `bsdtar -a -cf Atlas-macOS.zip @macos/bundle.mtree`.
+
 ## What you can do
 
 - Practice with **400 questions** across four units. Study mode offers hints and
