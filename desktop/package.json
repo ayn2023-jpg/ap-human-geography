@@ -1,0 +1,24 @@
+{
+  "name": "atlas-study",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Atlas AP Human Geography",
+  "author": "Narayan Yadav",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-builder --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "io.github.ayn2023-jpg.atlas",
+    "productName": "Atlas",
+    "files": ["main.cjs", "connection.html", "package.json"],
+    "artifactName": "Atlas-${version}-${os}-${arch}.${ext}",
+    "win": { "target": ["nsis"] },
+    "mac": { "target": ["zip"], "category": "public.app-category.education" }
+  }
+}

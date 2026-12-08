@@ -44,3 +44,5 @@ yarn-error.log*
 
 # OS metadata
 .DS_Store
+/desktop/node_modules/
+/desktop/dist/
