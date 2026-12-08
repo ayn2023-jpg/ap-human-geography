@@ -1,4 +1,0 @@
-#!/bin/sh
-set -eu
-resources="$(dirname "$0")/../Resources"
-exec /usr/bin/open "$resources/atlas-complete.html"

@@ -7,9 +7,11 @@ Created by **Narayan Yadav** ([@ayn2023-jpg](https://github.com/ayn2023-jpg)).
 
 **[Open Atlas](https://atlas.ayn2023.chatgpt.site/)** · **[Use Study Tools without an account](https://atlas.ayn2023.chatgpt.site/tools)** · **[Download offline practice](https://atlas.ayn2023.chatgpt.site/download)**
 
-The [Windows EXE](https://github.com/ayn2023-jpg/ap-human-geography/releases/latest) opens offline practice in your default browser. Rebuild it on Windows with the script in the windows folder.
+## Desktop app
 
-The [Mac app](https://github.com/ayn2023-jpg/ap-human-geography/releases/download/macos-v1.0.0/Atlas-macOS.zip) opens the same offline practice. Unzip it and open Atlas.app. To rebuild from the repository root, run `bsdtar -a -cf Atlas-macOS.zip @macos/bundle.mtree`.
+Atlas Desktop opens the live study platform in its own window and requires an internet connection. The [desktop release](https://github.com/ayn2023-jpg/ap-human-geography/releases/tag/desktop-v2.0.0) includes a Windows x64 installer and separate Mac downloads for Intel and Apple silicon. Unzip the Mac download to get Atlas.app.
+
+To build locally, run npm ci in the desktop folder, then npm run package with --win --x64, --mac --x64, or --mac --arm64 on the appropriate operating system.
 
 ## What you can do
 
