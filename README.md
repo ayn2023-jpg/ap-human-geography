@@ -9,7 +9,7 @@ Created by **Narayan Yadav** ([@ayn2023-jpg](https://github.com/ayn2023-jpg)).
 
 ## Desktop app
 
-Atlas Desktop opens the live study platform in its own window and requires an internet connection. The [desktop release](https://github.com/ayn2023-jpg/ap-human-geography/releases/tag/desktop-v2.0.1) includes a Windows x64 installer and separate Mac downloads for Intel and Apple silicon. Unzip the Mac download to get Atlas.app.
+Atlas Desktop opens the live study platform in its own window and requires an internet connection. The [desktop release](https://github.com/ayn2023-jpg/ap-human-geography/releases/tag/desktop-v2.0.2) includes a Windows x64 installer and separate Mac downloads for Intel and Apple silicon. Unzip the Mac download to get Atlas.app.
 
 To build locally, run npm ci in the desktop folder, then npm run package with --win --x64, --mac --x64, or --mac --arm64 on the appropriate operating system.
 
