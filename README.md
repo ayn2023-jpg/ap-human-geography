@@ -7,6 +7,8 @@ Created by **Narayan Yadav** ([@ayn2023-jpg](https://github.com/ayn2023-jpg)).
 
 **[Open Atlas](https://atlas.ayn2023.chatgpt.site/)** · **[Use Study Tools without an account](https://atlas.ayn2023.chatgpt.site/tools)** · **[Download offline practice](https://atlas.ayn2023.chatgpt.site/download)**
 
+The [Windows EXE](https://github.com/ayn2023-jpg/ap-human-geography/releases/latest) opens offline practice in your default browser. Rebuild it on Windows with the script in the windows folder.
+
 ## What you can do
 
 - Practice with **400 questions** across four units. Study mode offers hints and
