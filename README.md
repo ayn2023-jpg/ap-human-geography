@@ -3,6 +3,8 @@
 Atlas is a study hub for AP Human Geography. Practice with quizzes, review core
 concepts with flashcards, or look up a term while you study.
 
+Created by **Narayan Yadav** ([@ayn2023-jpg](https://github.com/ayn2023-jpg)).
+
 **[Open Atlas](https://atlas.ayn2023.chatgpt.site/)** · **[Use Study Tools without an account](https://atlas.ayn2023.chatgpt.site/tools)** · **[Download offline practice](https://atlas.ayn2023.chatgpt.site/download)**
 
 ## What you can do
@@ -61,5 +63,3 @@ dependencies and fonts retain their own licenses, including
 Class slides, third-party diagrams, and other referenced materials remain
 subject to their respective rights. The MIT license covers only material the
 project can license. Follow the source links in Atlas for class references.
-
-Made by Narayan Yadav.
