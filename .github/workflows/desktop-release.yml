@@ -25,6 +25,14 @@ jobs:
             target: --mac --arm64
             name: apple-silicon
             extension: zip
+          - runner: ubuntu-24.04
+            target: --linux --x64
+            name: linux-x64
+            deb_arch: amd64
+          - runner: ubuntu-24.04-arm
+            target: --linux --arm64
+            name: linux-arm64
+            deb_arch: arm64
     runs-on: ${{ matrix.runner }}
     defaults:
       run:
@@ -47,7 +55,30 @@ jobs:
           APPLE_ID: ${{ secrets.DESKTOP_APPLE_ID }}
           APPLE_APP_SPECIFIC_PASSWORD: ${{ secrets.DESKTOP_APPLE_APP_SPECIFIC_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.DESKTOP_APPLE_TEAM_ID }}
+      - name: Verify Linux packages
+        if: runner.os == 'Linux'
+        shell: bash
+        env:
+          DEB_ARCH: ${{ matrix.deb_arch }}
+        run: |
+          shopt -s nullglob
+          packages=(dist/*.deb)
+          images=(dist/*.AppImage)
+          test "${#packages[@]}" -eq 1
+          test "${#images[@]}" -eq 1
+          test "$(dpkg-deb -f "${packages[0]}" Architecture)" = "$DEB_ARCH"
+          test "$(dpkg-deb -f "${packages[0]}" Package)" = atlas-study
+          "${images[0]}" --appimage-offset
       - uses: actions/upload-artifact@v6
+        if: runner.os == 'Linux'
+        with:
+          name: ${{ matrix.name }}
+          path: |
+            desktop/dist/*.deb
+            desktop/dist/*.AppImage
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v6
+        if: runner.os != 'Linux'
         with:
           name: ${{ matrix.name }}
           path: desktop/dist/*.${{ matrix.extension }}
@@ -68,6 +99,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ github.ref_name }}
         run: |
-          test "$(find release -maxdepth 1 -type f | wc -l)" -eq 3
+          test "$(find release -maxdepth 1 -type f | wc -l)" -eq 7
           (cd release && sha256sum -- * > SHA256SUMS.txt)
-          gh release create "$RELEASE_TAG" release/* --repo "$GITHUB_REPOSITORY" --verify-tag --title "Atlas Desktop ${RELEASE_TAG#desktop-v}" --notes "Atlas opens in its own desktop window and connects to the live study platform. Download the Windows x64 installer, the Intel Mac x64 ZIP, or the Apple silicon Mac arm64 ZIP. On Mac, unzip the download and open Atlas.app. Builds without release signing credentials may trigger operating system warnings."
+          gh release create "$RELEASE_TAG" release/* --repo "$GITHUB_REPOSITORY" --verify-tag --title "Atlas Desktop ${RELEASE_TAG#desktop-v}" --notes "Atlas opens in its own desktop window and connects to the live study platform. Choose the Windows x64 installer, the Intel or Apple silicon Mac ZIP, or a Linux AppImage or Debian package for x64 or ARM64. On Mac, unzip the download and open Atlas.app. On Linux, install the .deb with your package manager or mark the AppImage executable and launch it. Builds without release signing credentials may trigger operating system warnings."

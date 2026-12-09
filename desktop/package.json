@@ -1,9 +1,10 @@
 {
   "name": "atlas-study",
-  "version": "2.0.2",
+  "version": "2.1.0",
   "private": true,
   "description": "Atlas AP Human Geography",
-  "author": "Narayan Yadav",
+  "author": { "name": "Narayan Yadav", "email": "ayn2023-jpg@users.noreply.github.com" },
+  "homepage": "https://atlas.ayn2023.chatgpt.site/",
   "main": "main.cjs",
   "scripts": {
     "start": "electron .",
@@ -19,6 +20,7 @@
     "files": ["main.cjs", "connection.html", "package.json"],
     "artifactName": "Atlas-${version}-${os}-${arch}.${ext}",
     "win": { "target": ["nsis"] },
-    "mac": { "target": ["zip"], "category": "public.app-category.education" }
+    "mac": { "target": ["zip"], "category": "public.app-category.education" },
+    "linux": { "target": ["AppImage", "deb"], "category": "Education" }
   }
 }

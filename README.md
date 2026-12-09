@@ -9,9 +9,12 @@ Created by **Narayan Yadav** ([@ayn2023-jpg](https://github.com/ayn2023-jpg)).
 
 ## Desktop app
 
-Atlas Desktop opens the live study platform in its own window and requires an internet connection. The [desktop release](https://github.com/ayn2023-jpg/ap-human-geography/releases/tag/desktop-v2.0.2) includes a Windows x64 installer and separate Mac downloads for Intel and Apple silicon. Unzip the Mac download to get Atlas.app.
+Atlas Desktop opens the live study platform in its own window and requires an internet connection. The [desktop release](https://github.com/ayn2023-jpg/ap-human-geography/releases/latest) includes a Windows x64 installer, Mac downloads for Intel and Apple silicon, and Linux downloads for x86-64 and ARM64. Unzip the Mac download to get Atlas.app.
 
-To build locally, run npm ci in the desktop folder, then npm run package with --win --x64, --mac --x64, or --mac --arm64 on the appropriate operating system.
+- **Linux on Ubuntu or Debian:** Install the matching .deb with your package manager, then open Atlas from your applications menu.
+- **Portable Linux:** Mark the matching AppImage executable and launch it. If it reports a missing FUSE runtime, see the [AppImage FUSE guide](https://docs.appimage.org/user-guide/troubleshooting/fuse.html).
+
+To build locally, run npm ci in the desktop folder, then npm run package with the appropriate target and architecture flags, such as --linux --x64 or --linux --arm64, on the appropriate operating system.
 
 ## What you can do
 
