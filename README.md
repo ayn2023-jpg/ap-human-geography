@@ -9,7 +9,7 @@ Created by **Narayan Yadav** ([@ayn2023-jpg](https://github.com/ayn2023-jpg)).
 
 ## Desktop app
 
-Atlas Desktop opens the live study platform in its own window and requires an internet connection. The [desktop release](https://github.com/ayn2023-jpg/ap-human-geography/releases/latest) includes a Windows x64 installer, Mac downloads for Intel and Apple silicon, and Linux downloads for x86-64 and ARM64. Unzip the Mac download to get Atlas.app.
+Atlas Desktop opens the live study platform in its own window and requires an internet connection. The [desktop release](https://github.com/ayn2023-jpg/ap-human-geography/releases/latest) includes a Windows x64 installer and Mac downloads for Intel and Apple silicon. [Download Atlas for Linux](https://github.com/ayn2023-jpg/ap-human-geography/releases/tag/linux-v2.1.0) for x86-64 or ARM64. Unzip the Mac download to get Atlas.app.
 
 - **Linux on Ubuntu or Debian:** Install the matching .deb with your package manager, then open Atlas from your applications menu.
 - **Portable Linux:** Mark the matching AppImage executable and launch it. If it reports a missing FUSE runtime, see the [AppImage FUSE guide](https://docs.appimage.org/user-guide/troubleshooting/fuse.html).

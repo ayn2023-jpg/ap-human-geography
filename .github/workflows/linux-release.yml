@@ -1,0 +1,45 @@
+name: Publish Linux packages
+
+on:
+  workflow_dispatch:
+    inputs:
+      desktop_tag:
+        description: Desktop build tag with verified Linux artifacts
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DESKTOP_TAG: ${{ inputs.desktop_tag }}
+    steps:
+      - name: Find Linux packages from the desktop build
+        id: build
+        run: |
+          [[ "$DESKTOP_TAG" =~ ^desktop-v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          run=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow desktop-release.yml --branch "$DESKTOP_TAG" --limit 1 --json databaseId --jq '.[0].databaseId')
+          test -n "$run" && test "$run" != null
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v7
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.build.outputs.run }}
+          pattern: linux-*
+          merge-multiple: true
+          path: release
+      - name: Publish the Linux release
+        run: |
+          shopt -s nullglob
+          images=(release/*.AppImage)
+          packages=(release/*.deb)
+          test "${#images[@]}" -eq 2 && test "${#packages[@]}" -eq 2
+          (cd release && sha256sum -- *.AppImage *.deb > SHA256SUMS.txt)
+          version="${DESKTOP_TAG#desktop-v}"
+          commit=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$DESKTOP_TAG" --jq '.object.sha')
+          gh release create "linux-v$version" "${images[@]}" "${packages[@]}" release/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$commit" --latest=false --title "Atlas for Linux $version" --notes "Atlas opens the live platform in its own window. Choose the x64 or ARM64 AppImage or Debian package. For Ubuntu or Debian, install the .deb and open Atlas from your applications menu."
