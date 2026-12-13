@@ -1,4 +1,4 @@
-import {updatePresence} from '../../../lib/live-presence';
+import {getDirectory,getPublicProfile,updatePresence} from '../../../lib/live-presence';
 import {saveProfile,getProfilePhoto} from '../../../lib/profile-service';
 import {progressEpoch} from '../../../lib/progress-reset';
 import {studyCollection} from '../../../lib/study-content';
@@ -28,10 +28,19 @@ async function handle(req:Request){try{
  }
  const auth=()=>{if(!uid)throw new HttpError(401,'Sign in with ChatGPT to unlock this feature.');return uid;};
  if(path[0]==='profile-photo'&&path.length===2&&req.method==='GET'){auth();return await getProfilePhoto(path[1]);}
+ if(path[0]==='presence'&&req.method==='GET'){
+  if(path[1]==='profiles'&&path.length===3)return json(await getPublicProfile(path[2]));
+  if(path[1]==='directory'&&path.length===2){
+   const params=new URL(req.url).searchParams;
+   const page=Number(params.get('page')??0);
+   if(!Number.isSafeInteger(page)||page<0||page>1000)throw new HttpError(400,'Invalid directory page.');
+   return json(await getDirectory(params.get('show')!=='all',page));
+  }
+ }
  if(path[0]==='presence'&&path.length===1&&req.method==='POST'){
   const present=req.headers.get('cookie')?.match(/(?:^|;\s*)atlas_presence=([0-9a-f-]{36})(?:;|$)/i)?.[1];
   const token=present||crypto.randomUUID();
-  const data=await updatePresence(uid?'account:'+uid:'guest:'+token,uid,body.includeNames===true);
+  const data=await updatePresence(uid?'account:'+uid:'guest:'+token,uid);
   return json(data,200,!uid&&!present?{'Set-Cookie':`atlas_presence=${token}; Path=/; HttpOnly; SameSite=Strict; Max-Age=86400${new URL(req.url).protocol==='https:'?'; Secure':''}`}:{});
  }
  const epoch=await progressEpoch();
