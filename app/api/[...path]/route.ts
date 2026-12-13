@@ -1,3 +1,4 @@
+import {updatePresence} from '../../../lib/live-presence';
 import {saveProfile,getProfilePhoto} from '../../../lib/profile-service';
 import {progressEpoch} from '../../../lib/progress-reset';
 import {studyCollection} from '../../../lib/study-content';
@@ -27,6 +28,12 @@ async function handle(req:Request){try{
  }
  const auth=()=>{if(!uid)throw new HttpError(401,'Sign in with ChatGPT to unlock this feature.');return uid;};
  if(path[0]==='profile-photo'&&path.length===2&&req.method==='GET'){auth();return await getProfilePhoto(path[1]);}
+ if(path[0]==='presence'&&path.length===1&&req.method==='POST'){
+  const present=req.headers.get('cookie')?.match(/(?:^|;\s*)atlas_presence=([0-9a-f-]{36})(?:;|$)/i)?.[1];
+  const token=present||crypto.randomUUID();
+  const data=await updatePresence(uid?'account:'+uid:'guest:'+token,uid,body.listed===true,body.includeNames===true);
+  return json(data,200,!uid&&!present?{'Set-Cookie':`atlas_presence=${token}; Path=/; HttpOnly; SameSite=Strict; Max-Age=86400${new URL(req.url).protocol==='https:'?'; Secure':''}`}:{});
+ }
  const epoch=await progressEpoch();
  if(path[0]==='bootstrap'&&req.method==='GET'){
   // Claim only the sample proved by the browser's HttpOnly cookie, once.

@@ -1,5 +1,5 @@
 {
-  "revision": "class-3b-review-v2",
+  "revision": "class-3b-review-v3",
   "title": "Religion & Ethnicity",
   "provenance": "class-slides",
   "questionCount": 112,
@@ -51,7 +51,7 @@
           ]
         }
       ],
-      "questionCount": 17
+      "questionCount": 21
     },
     {
       "id": "religion-diffusion",
@@ -72,7 +72,7 @@
           ]
         }
       ],
-      "questionCount": 15
+      "questionCount": 14
     },
     {
       "id": "sacred-space",
@@ -93,7 +93,7 @@
           ]
         }
       ],
-      "questionCount": 13
+      "questionCount": 10
     },
     {
       "id": "religion-conflict",
@@ -114,7 +114,7 @@
           ]
         }
       ],
-      "questionCount": 8
+      "questionCount": 9
     },
     {
       "id": "identity-distribution",
@@ -135,7 +135,7 @@
           ]
         }
       ],
-      "questionCount": 14
+      "questionCount": 12
     },
     {
       "id": "ethnic-migration",
@@ -156,7 +156,7 @@
           ]
         }
       ],
-      "questionCount": 15
+      "questionCount": 14
     },
     {
       "id": "nations-forces",
@@ -177,7 +177,7 @@
           ]
         }
       ],
-      "questionCount": 17
+      "questionCount": 18
     },
     {
       "id": "ethnic-conflict",
@@ -198,7 +198,7 @@
           ]
         }
       ],
-      "questionCount": 13
+      "questionCount": 14
     }
   ]
 }

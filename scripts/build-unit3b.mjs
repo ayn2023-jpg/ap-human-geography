@@ -42,7 +42,7 @@ const sectionTitles=new Map(sections.map(([id,title])=>[id,title]));
 // Equal distribution in the source bank. Atlas also shuffles choices at run time.
 const answerCycle=[1,3,0,2,2,0,3,1,3,2,1,0,0,1,2,3,3,0,2,1];
 const reviewMatches=new Set([5,6,8,9,10,11,12,14,15,18,19,22,27,28,29,31,32,36,37,39,40,41,42,43,44,45,46,47,48,49,51,52,53,55,57,60,62,63,65,66,68,69,71,72,74,75,76,78,79,80,81,83,84,86,87,89,90,91,92,93,94,96,97,98,99,100]);
-for(const line of [...read('unit3b-questions.txt'),...read('unit3b-blooket-practice.txt')]){
+for(const line of [...read('unit3b-questions.txt'),...read('unit3b-blooket-practice.txt'),...read('unit3b-class-practice.txt')]){
  if(line.startsWith('# ')){sectionId=line.slice(2);assert.ok(sectionTitles.has(sectionId));continue;}
  if(!line.trim())continue;
  const [reference,prompt,correct,...rest]=line.split('|');
@@ -54,9 +54,15 @@ for(const line of [...read('unit3b-questions.txt'),...read('unit3b-blooket-pract
  assert.equal(new Set(choices).size,4,id+' duplicate choices');
  assert.ok(hint&&explanation&&sectionId);
  assert.ok(!hint.toLowerCase().includes(correct.toLowerCase()),id+' hint contains correct option');
- bank.push({id,topic:sectionTitles.get(sectionId),sectionId,focus:slug(prompt),prompt,choices,answer,hint,explanation,...references(sourceField),...(figure?unit3bVisual(figure,id):{}),difficulty:recall.has(n)?1:connect.has(n)?3:2,math:false,...(reviewMatches.has(n)||sourceField==='b'?{reviewPriority:true}:{})});
+ bank.push({id,topic:sectionTitles.get(sectionId),sectionId,focus:slug(prompt),prompt,choices,answer,hint,explanation,...references(sourceField),...(figure?unit3bVisual(figure,id):{}),difficulty:recall.has(n)?1:connect.has(n)?3:2,math:false,...(reviewMatches.has(n)||sourceField==='b'||n>112?{reviewPriority:true}:{})});
 }
-assert.equal(bank.length,112);
+assert.equal(bank.length,130);
+const retired=new Set([7,13,23,25,26,30,33,34,35,38,50,56,57,59,61,64,70,85]);
+const archived=bank.filter(q=>retired.has(Number(q.id.slice(3))));
+const active=bank.filter(q=>!retired.has(Number(q.id.slice(3))));
+assert.equal(active.length,112);
+fs.mkdirSync('preserved/unit3b',{recursive:true});
+fs.writeFileSync('preserved/unit3b/retired-review.json',JSON.stringify(archived,null,2)+'\n');
 assert.equal(new Set(bank.map(q=>q.prompt)).size,bank.length);
 const termList=read('unit3b-terms.txt').map(line=>{
  const [name,source,definition,example,contrast]=line.split('|');
@@ -66,20 +72,20 @@ const termList=read('unit3b-terms.txt').map(line=>{
 });
 assert.equal(new Set(termList.map(t=>t.id)).size,termList.length);
 const curriculum={
- revision:'class-3b-review-v2',title:'Religion & Ethnicity',provenance:'class-slides',questionCount:bank.length,
+ revision:'class-3b-review-v3',title:'Religion & Ethnicity',provenance:'class-slides',questionCount:active.length,
  summary:'Start with the topics from your teacher’s Blooket, then practice the main ideas behind them with new questions, maps, and examples.',
  sources:Object.entries(sources).map(([key,{title,url}])=>({key,title,url})),
- sections:sections.map(([id,title,source,takeaway,concepts])=>({id,title,takeaway,concepts,...references(source),questionCount:bank.filter(q=>q.sectionId===id).length})),
+ sections:sections.map(([id,title,source,takeaway,concepts])=>({id,title,takeaway,concepts,...references(source),questionCount:active.filter(q=>q.sectionId===id).length})),
 };
 assert.ok(curriculum.sections.every(s=>s.questionCount>=8));
-for(const [name,value] of [['unit3b',bank],['unit3b-terms',termList],['unit3b-curriculum',curriculum]]){
+for(const [name,value] of [['unit3b',active],['unit3b-terms',termList],['unit3b-curriculum',curriculum]]){
  fs.writeFileSync('data/'+name+'.json',JSON.stringify(value,null,2)+'\n');
 }
 const deckFile='data/study-decks.json';
 const decks=JSON.parse(fs.readFileSync(deckFile,'utf8'));
-const reviewCards=bank.filter(q=>q.reviewPriority);
+const reviewCards=active.filter(q=>q.reviewPriority);
 const mustInclude=new Set([8,19,22,28,36,42,49,51,53,55,60,65,69,71,72,75,78,80,81,84,86,87,89,91,93,94,97,98,100].map(n=>'3b-'+String(n).padStart(3,'0')));
-const curated=reviewCards.filter(q=>mustInclude.has(q.id)||q.sourceUrl===sources.b.url);
+const curated=reviewCards.filter(q=>mustInclude.has(q.id)||Number(q.id.slice(3))>100);
 const selected=[...curated,...reviewCards.filter(q=>!curated.includes(q))].slice(0,50);
 decks.unit3b=selected.map(q=>q.id);
 fs.writeFileSync(deckFile,JSON.stringify(decks,null,2)+'\n');
@@ -87,5 +93,5 @@ const promptFile='data/study-prompts.json';
 const prompts=JSON.parse(fs.readFileSync(promptFile,'utf8'));
 for(const q of selected)if(!prompts[q.id])prompts[q.id]=q.prompt.replace(/^Which /,'What ');
 fs.writeFileSync(promptFile,JSON.stringify(prompts,null,2)+'\n');
-const visuals=bank.filter(q=>q.graphic||q.visual).length;
-console.log(`Unit 3B: ${bank.length} questions, ${visuals} visual questions, ${termList.length} glossary entries, ${curriculum.sections.length} class objectives.`);
+const visuals=active.filter(q=>q.graphic||q.visual).length;
+console.log(`Unit 3B: ${active.length} questions, ${visuals} visual questions, ${termList.length} glossary entries, ${curriculum.sections.length} class objectives.`);

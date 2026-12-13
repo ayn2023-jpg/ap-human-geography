@@ -14,6 +14,7 @@ type Props = {
  flipped:boolean;
  saved?:boolean;
  marked?:boolean;
+ topicIndex?:number;
  known?:boolean;
  onKnown?:()=>void;
  reviewOnly?:boolean;
@@ -25,7 +26,7 @@ type Props = {
  onReview?:()=>void;
 };
 
-export default function StudyFlashcards({question,position,total,unitLabel,flipped,saved,marked,known,onKnown,reviewOnly,busy,error,onSelect,onFlip,onSave,onReview}:Props){
+export default function StudyFlashcards({question,position,total,unitLabel,flipped,saved,marked,topicIndex,known,onKnown,reviewOnly,busy,error,onSelect,onFlip,onSave,onReview}:Props){
  const [expanded,setExpanded]=useState(false);
  const [inlineHeight,setInlineHeight]=useState(0);
  const dialog=useRef<HTMLDialogElement>(null);
@@ -105,7 +106,7 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
 
  const flashcard=<article className="flashcard" ref={card} aria-labelledby={cardTitle} onKeyDown={expanded?undefined:shortcut}>
   <div className="question-meta flashcard-meta">
-   <span>{question.topic}</span>
+   <span className="flash-topic" data-topic-color={topicIndex}>{question.topic}</span>
    <label className="flashcard-jump">
     <span className="sr-only">Go to flashcard</span>
     <select aria-label="Go to flashcard" value={position} onChange={event=>selectCard(Number(event.target.value))}>
