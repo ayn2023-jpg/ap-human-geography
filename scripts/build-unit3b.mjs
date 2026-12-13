@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import {unit3bVisual} from '../content/unit3b-visuals.mjs';
 
 const sources={
+ b:{title:'Teacher’s Unit 3B Blooket review',url:'https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb'},
  r:{title:'Chapter 6 · Religion slides',url:'https://docs.google.com/presentation/d/10lLhgBvQUmZZUIthbYL6sVCw8jVNUXF4ZpTGleOkcEo/edit',slides:187},
  e:{title:'Chapter 7 · Ethnicity slides',url:'https://docs.google.com/presentation/d/1Ib5Jkdtql4kSgWSQi4sRQOziTP1R9h5dKlXzleMVhI8/edit',slides:174},
  review:{title:'Unit 3B test review and map practice',url:'https://docs.google.com/document/d/1VyOb5Aa9QE6qoCmmxWN7KG5fNw9NOLaZ31bgDxfN9po/edit'},
@@ -40,7 +41,8 @@ let sectionId;
 const sectionTitles=new Map(sections.map(([id,title])=>[id,title]));
 // Equal distribution in the source bank. Atlas also shuffles choices at run time.
 const answerCycle=[1,3,0,2,2,0,3,1,3,2,1,0,0,1,2,3,3,0,2,1];
-for(const line of read('unit3b-questions.txt')){
+const reviewMatches=new Set([5,6,8,9,10,11,12,14,15,18,19,22,27,28,29,31,32,36,37,39,40,41,42,43,44,45,46,47,48,49,51,52,53,55,57,60,62,63,65,66,68,69,71,72,74,75,76,78,79,80,81,83,84,86,87,89,90,91,92,93,94,96,97,98,99,100]);
+for(const line of [...read('unit3b-questions.txt'),...read('unit3b-blooket-practice.txt')]){
  if(line.startsWith('# ')){sectionId=line.slice(2);assert.ok(sectionTitles.has(sectionId));continue;}
  if(!line.trim())continue;
  const [reference,prompt,correct,...rest]=line.split('|');
@@ -52,9 +54,9 @@ for(const line of read('unit3b-questions.txt')){
  assert.equal(new Set(choices).size,4,id+' duplicate choices');
  assert.ok(hint&&explanation&&sectionId);
  assert.ok(!hint.toLowerCase().includes(correct.toLowerCase()),id+' hint contains correct option');
- bank.push({id,topic:sectionTitles.get(sectionId),sectionId,focus:slug(prompt),prompt,choices,answer,hint,explanation,...references(sourceField),...(figure?unit3bVisual(figure,id):{}),difficulty:recall.has(n)?1:connect.has(n)?3:2,math:false});
+ bank.push({id,topic:sectionTitles.get(sectionId),sectionId,focus:slug(prompt),prompt,choices,answer,hint,explanation,...references(sourceField),...(figure?unit3bVisual(figure,id):{}),difficulty:recall.has(n)?1:connect.has(n)?3:2,math:false,...(reviewMatches.has(n)||sourceField==='b'?{reviewPriority:true}:{})});
 }
-assert.equal(bank.length,100);
+assert.equal(bank.length,112);
 assert.equal(new Set(bank.map(q=>q.prompt)).size,bank.length);
 const termList=read('unit3b-terms.txt').map(line=>{
  const [name,source,definition,example,contrast]=line.split('|');
@@ -64,8 +66,8 @@ const termList=read('unit3b-terms.txt').map(line=>{
 });
 assert.equal(new Set(termList.map(t=>t.id)).size,termList.length);
 const curriculum={
- revision:'class-3b-v1',title:'Religion & Ethnicity',provenance:'class-slides',questionCount:bank.length,
- summary:'Use the vocabulary to explain why religions and ethnic groups are distributed the way they are. Practice reading maps, diagrams, and tables alongside short examples from both chapters.',
+ revision:'class-3b-review-v2',title:'Religion & Ethnicity',provenance:'class-slides',questionCount:bank.length,
+ summary:'Start with the topics from your teacher’s Blooket, then practice the main ideas behind them with new questions, maps, and examples.',
  sources:Object.entries(sources).map(([key,{title,url}])=>({key,title,url})),
  sections:sections.map(([id,title,source,takeaway,concepts])=>({id,title,takeaway,concepts,...references(source),questionCount:bank.filter(q=>q.sectionId===id).length})),
 };
@@ -73,5 +75,17 @@ assert.ok(curriculum.sections.every(s=>s.questionCount>=8));
 for(const [name,value] of [['unit3b',bank],['unit3b-terms',termList],['unit3b-curriculum',curriculum]]){
  fs.writeFileSync('data/'+name+'.json',JSON.stringify(value,null,2)+'\n');
 }
+const deckFile='data/study-decks.json';
+const decks=JSON.parse(fs.readFileSync(deckFile,'utf8'));
+const reviewCards=bank.filter(q=>q.reviewPriority);
+const mustInclude=new Set([8,19,22,28,36,42,49,51,53,55,60,65,69,71,72,75,78,80,81,84,86,87,89,91,93,94,97,98,100].map(n=>'3b-'+String(n).padStart(3,'0')));
+const curated=reviewCards.filter(q=>mustInclude.has(q.id)||q.sourceUrl===sources.b.url);
+const selected=[...curated,...reviewCards.filter(q=>!curated.includes(q))].slice(0,50);
+decks.unit3b=selected.map(q=>q.id);
+fs.writeFileSync(deckFile,JSON.stringify(decks,null,2)+'\n');
+const promptFile='data/study-prompts.json';
+const prompts=JSON.parse(fs.readFileSync(promptFile,'utf8'));
+for(const q of selected)if(!prompts[q.id])prompts[q.id]=q.prompt.replace(/^Which /,'What ');
+fs.writeFileSync(promptFile,JSON.stringify(prompts,null,2)+'\n');
 const visuals=bank.filter(q=>q.graphic||q.visual).length;
 console.log(`Unit 3B: ${bank.length} questions, ${visuals} visual questions, ${termList.length} glossary entries, ${curriculum.sections.length} class objectives.`);

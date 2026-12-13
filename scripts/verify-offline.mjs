@@ -6,9 +6,9 @@ const html=fs.readFileSync('public/downloads/atlas-complete.html','utf8');
 const match=html.match(/<script type="application\/json" id="atlas-data">([\s\S]*?)<\/script>/);
 assert.ok(match,'Embedded complete data');
 const data=JSON.parse(match[1]);
-const units=['unit1','unit2','unit3a','unit3b'];
+const units=['unit1','unit2','unit3a','unit3b','unit4'];
 assert.deepEqual(data.courses.map(c=>c.id),units);
-assert.ok(data.courses.every(c=>c.bank.length===100));
+assert.deepEqual(data.courses.map(c=>c.bank.length),[100,100,100,112,52]);
 assert.equal(data.courses.reduce((n,c)=>n+c.terms.length,0),units.reduce((n,id)=>n+JSON.parse(fs.readFileSync('data/'+id+'-terms.json','utf8')).length,0));
 assert.equal(data.figures.length,3);
 assert.ok(data.figures.every(f=>f.data.startsWith('data:image/jpeg;base64,')));
@@ -23,7 +23,7 @@ function runtime(saved=null,blocked=false){
  vm.runInContext(script,context);return {run:s=>vm.runInContext(s,context),storage,key(key,extra={}){let prevented=false;listeners.get('keydown')?.({key,target:{closest:()=>null},preventDefault(){prevented=true},...extra});return prevented;}};
 }
 const r=runtime();
-for(const id of units){for(const count of [1,10,25,50,data.courses.find(c=>c.id===id).bank.length]){const questions=r.run(`sample('${id}',${count})`);assert.equal(questions.length,count);assert.equal(new Set(questions.map(x=>x.id)).size,count);assert.ok(questions.every(x=>new Set(x.options).size===4));const originals=data.courses.find(c=>c.id===id).bank;assert.ok(questions.filter(x=>originals.find(q=>q.id===x.id).math).length<=Math.floor(count/30));}}
+for(const id of units){for(const count of [1,10,25,50,Math.min(100,data.courses.find(c=>c.id===id).bank.length)]){const questions=r.run(`sample('${id}',${count})`);assert.equal(questions.length,count);assert.equal(new Set(questions.map(x=>x.id)).size,count);assert.ok(questions.every(x=>new Set(x.options).size===4));const originals=data.courses.find(c=>c.id===id).bank;assert.ok(questions.filter(x=>originals.find(q=>q.id===x.id).math).length<=Math.floor(count/30));}}
 r.run("unit='unit3a'; startSession(101,'learn',0)");assert.equal(r.run('state.session'),null,'Hard max of 100');
 r.run("unit='unit3a'; startSession(50,'learn',0)");assert.equal(r.run('state.session.deadline-state.session.started'),3600000,'50 questions always use 60 minutes');
 const deadline=r.run('state.session.deadline');r.run('state.session.items[0].hint=true; persist()');const resumed=runtime(r.storage.value);assert.equal(resumed.run('state.session.deadline'),deadline,'Refresh preserves deadline');assert.equal(resumed.run('state.session.items[0].hint'),true);
@@ -55,4 +55,4 @@ assert.equal(keyboard.key('Enter',{target:{closest:selector=>selector.startsWith
 const keyboardExam=runtime();keyboardExam.run("unit='unit2';startSession(2,'exam',0)");keyboardExam.key('1');keyboardExam.key('Enter');assert.ok(!keyboardExam.run("main.innerHTML.includes('class=\"solution\"')"),'Test explanations remain hidden before completion');keyboardExam.key('Enter');assert.equal(keyboardExam.run('state.session.index'),1);
 const keyboardFinal=runtime();keyboardFinal.run("unit='unit1';startSession(1,'learn',0)");keyboardFinal.key('3');keyboardFinal.key('Enter');assert.equal(keyboardFinal.run('state.session.done'),true);assert.equal(keyboardFinal.run('view'),'results');
 console.log('PASS: number/letter selection, Enter check then next, no empty-answer guessing or held-key skipping, input/control focus protection, Test feedback boundaries, and final-question completion.');
-console.log('PASS: all four units in the offline bundle, all current terms, matching visuals, 3 embedded class diagrams, no external runtime, revised canonical content, randomized choices, max 100, 50/60 timer, refresh persistence, grading, bookmarks, expiry, and blocked-storage fallback.');
+console.log('PASS: all five units in the offline bundle, all current terms, matching visuals, 3 embedded class diagrams, no external runtime, revised canonical content, randomized choices, max 100, 50/60 timer, refresh persistence, grading, bookmarks, expiry, and blocked-storage fallback.');

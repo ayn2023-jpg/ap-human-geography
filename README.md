@@ -18,7 +18,7 @@ To build locally, run npm ci in the desktop folder, then npm run package with th
 
 ## What you can do
 
-- Practice with **400 questions** across four units. Study mode offers hints and
+- Practice with **464 questions** across five study modules. Study mode offers hints and
   immediate explanations. Test mode shows the review when you finish.
 - Review **50 core flashcards per unit**. Filter by topic, shuffle the deck, or
   mark cards to review again. Full-screen cards support keyboard navigation.
@@ -31,7 +31,8 @@ To build locally, run npm ci in the desktop folder, then npm run package with th
 | 1 | Thinking Geographically |
 | 2 | Population and Migration |
 | 3A | Culture and Language |
-| 3B | Religion and Ethnicity |
+| 3B | Religion and Ethnicity, with Blooket-focused practice |
+| 4 | Political Geography, based on the Chapter 8 class slides |
 
 ## Run locally
 

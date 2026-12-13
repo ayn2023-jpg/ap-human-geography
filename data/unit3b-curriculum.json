@@ -1,10 +1,15 @@
 {
-  "revision": "class-3b-v1",
+  "revision": "class-3b-review-v2",
   "title": "Religion & Ethnicity",
   "provenance": "class-slides",
-  "questionCount": 100,
-  "summary": "Use the vocabulary to explain why religions and ethnic groups are distributed the way they are. Practice reading maps, diagrams, and tables alongside short examples from both chapters.",
+  "questionCount": 112,
+  "summary": "Start with the topics from your teacher’s Blooket, then practice the main ideas behind them with new questions, maps, and examples.",
   "sources": [
+    {
+      "key": "b",
+      "title": "Teacher’s Unit 3B Blooket review",
+      "url": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb"
+    },
     {
       "key": "r",
       "title": "Chapter 6 · Religion slides",
@@ -46,7 +51,7 @@
           ]
         }
       ],
-      "questionCount": 13
+      "questionCount": 17
     },
     {
       "id": "religion-diffusion",
@@ -67,7 +72,7 @@
           ]
         }
       ],
-      "questionCount": 13
+      "questionCount": 15
     },
     {
       "id": "sacred-space",
@@ -88,7 +93,7 @@
           ]
         }
       ],
-      "questionCount": 12
+      "questionCount": 13
     },
     {
       "id": "religion-conflict",
@@ -130,7 +135,7 @@
           ]
         }
       ],
-      "questionCount": 13
+      "questionCount": 14
     },
     {
       "id": "ethnic-migration",
@@ -151,7 +156,7 @@
           ]
         }
       ],
-      "questionCount": 14
+      "questionCount": 15
     },
     {
       "id": "nations-forces",
@@ -172,7 +177,7 @@
           ]
         }
       ],
-      "questionCount": 15
+      "questionCount": 17
     },
     {
       "id": "ethnic-conflict",
@@ -193,7 +198,7 @@
           ]
         }
       ],
-      "questionCount": 12
+      "questionCount": 13
     }
   ]
 }

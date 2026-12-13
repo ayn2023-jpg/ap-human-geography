@@ -1,3 +1,5 @@
+import unit4Terms from '../data/unit4-terms.json';
+import unit4Curriculum from '../data/unit4-curriculum.json';
 import unit1Terms from '../data/unit1-terms.json';
 import unit2Terms from '../data/unit2-terms.json';
 import unit3Terms from '../data/unit3a-terms.json';
@@ -15,6 +17,7 @@ export const STUDY_CONTENT:Record<string,{terms:any[];curriculum:any}>={
  unit2:{terms:unit2Terms,curriculum:unit2Curriculum},
  unit3a:{terms:unit3Terms,curriculum:unit3Curriculum},
  unit3b:{terms:unit3bTerms,curriculum:unit3bCurriculum},
+ unit4:{terms:unit4Terms,curriculum:unit4Curriculum},
 };
 
 export function studyCollection(course:{id:string;bank:Question[]}){

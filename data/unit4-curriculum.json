@@ -1,0 +1,68 @@
+{
+  "revision": "class-4-v1",
+  "title": "Political Geography",
+  "provenance": "class-slides",
+  "questionCount": 52,
+  "summary": "Work through the four key issues in your Chapter 8 slides, including maritime claims, government, boundary types, and elections.",
+  "sources": [
+    {
+      "key": "slides",
+      "title": "Chapter 8 Political Geography",
+      "url": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "states",
+      "title": "States & territorial claims",
+      "takeaway": "Review statehood and sovereignty, disputed territories, maritime zones.",
+      "concepts": [
+        "Statehood and sovereignty",
+        "Disputed territories",
+        "Maritime zones"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+      "sourceLabel": "Chapter 8 class slides",
+      "questionCount": 14
+    },
+    {
+      "id": "development",
+      "title": "Nations, state formation & colonialism",
+      "takeaway": "Review nation and state, decolonization, indirect influence.",
+      "concepts": [
+        "Nation and state",
+        "Decolonization",
+        "Indirect influence"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+      "sourceLabel": "Chapter 8 class slides",
+      "questionCount": 8
+    },
+    {
+      "id": "power",
+      "title": "Government, cooperation & conflict",
+      "takeaway": "Review federal and unitary systems, devolution and cooperation, political and military alliances.",
+      "concepts": [
+        "Federal and unitary systems",
+        "Devolution and cooperation",
+        "Political and military alliances"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+      "sourceLabel": "Chapter 8 class slides",
+      "questionCount": 13
+    },
+    {
+      "id": "boundaries",
+      "title": "Boundaries, state shapes & elections",
+      "takeaway": "Review boundary types, state shapes, electoral geography.",
+      "concepts": [
+        "Boundary types",
+        "State shapes",
+        "Electoral geography"
+      ],
+      "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+      "sourceLabel": "Chapter 8 class slides",
+      "questionCount": 17
+    }
+  ]
+}

@@ -149,7 +149,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-006",
@@ -179,7 +180,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-007",
@@ -260,7 +262,8 @@
       ]
     },
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-009",
@@ -289,7 +292,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-010",
@@ -318,7 +322,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-011",
@@ -348,7 +353,8 @@
     ],
     "graphic": "<figure><figcaption>Broad patterns in Asia · schematic</figcaption><svg viewBox=\"0 0 490 176\" role=\"img\" aria-label=\"Tibetan region: Vajrayana. East Asia: Mahayana. Mainland Southeast Asia: Theravada. These are broad patterns.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-011\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"25\" y=\"35\" width=\"154\" height=\"53\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"102\" y=\"56.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Tibetan region</text><text x=\"102\" y=\"76.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Vajrayana</text><rect x=\"282\" y=\"18\" width=\"186\" height=\"53\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"375\" y=\"39.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">East Asia</text><text x=\"375\" y=\"59.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Mahayana</text><rect x=\"254\" y=\"108\" width=\"214\" height=\"58\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"361\" y=\"132\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Mainland Southeast Asia</text><text x=\"361\" y=\"152\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Theravada</text></svg></figure>",
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-012",
@@ -377,7 +383,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-013",
@@ -456,7 +463,8 @@
       ]
     },
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-015",
@@ -486,7 +494,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-016",
@@ -578,7 +587,8 @@
     ],
     "graphic": "<figure><figcaption>Two broad routes from the Arabian hearth · schematic</figcaption><svg viewBox=\"0 0 490 160\" role=\"img\" aria-label=\"A westward route from Arabia toward North Africa and Iberia involves military expansion. An eastward route from Arabia toward South and Southeast Asia involves trade and missionary activity.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-018\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"8\" y=\"74\" width=\"132\" height=\"62\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"74\" y=\"100\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">North Africa</text><text x=\"74\" y=\"120\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">& Iberia</text><rect x=\"176\" y=\"74\" width=\"132\" height=\"62\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"242\" y=\"100\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Arabian</text><text x=\"242\" y=\"120\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Peninsula</text><rect x=\"345\" y=\"74\" width=\"137\" height=\"62\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"413.5\" y=\"100\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">South &</text><text x=\"413.5\" y=\"120\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Southeast Asia</text><line x1=\"172\" y1=\"106\" x2=\"143\" y2=\"106\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-018)\"/><line x1=\"311\" y1=\"106\" x2=\"342\" y2=\"106\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-018)\"/><text x=\"110\" y=\"48\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Conquest</text><text x=\"384\" y=\"48\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Trade & missions</text></svg></figure>",
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-019",
@@ -611,7 +621,8 @@
     ],
     "graphic": "<figure><figcaption>Two mosque styles in the review · schematic</figcaption><svg viewBox=\"0 0 490 155\" role=\"img\" aria-label=\"A mosque in Morocco has a tall tower beside its roofline. A mosque in China uses layered roofs with upturned edges.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-019\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M35 112V75h141v37M138 112V39h25v73M136 39l15-14 14 14M59 112V90h24v22M285 111h157M301 111V89h126v22M291 90q39-5 64-24 31 19 83 24M319 69V53h91v16M304 54q37-4 60-21 25 17 61 21\" fill=\"none\" stroke=\"#afc0de\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"103\" y=\"140\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Morocco</text><text x=\"364\" y=\"140\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">China</text></svg></figure>",
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-020",
@@ -704,7 +715,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-023",
@@ -852,7 +864,8 @@
     ],
     "graphic": "<figure><figcaption>Three structures from the class comparison · schematic</figcaption><svg viewBox=\"0 0 490 136\" role=\"img\" aria-label=\"A church is shown with a steeple, a mosque with a dome and tower, and a pagoda with tiered roofs.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-027\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M26 97V66l49-27 49 27v31ZM74 39V20m-9 9h19m-16 68V79h15v18M184 97V65h100v32m-86-32q36-57 71 0m16 32V39h14v58M340 98h119m-107-3V84h95v11m-105-11q39-6 58-20 23 14 57 20m-89-15V59h64v10m-73-10q27-6 40-17 13 11 44 17m-63-12V38h39v9m-46-10 26-15 26 15\" fill=\"none\" stroke=\"#afc0de\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"75\" y=\"124\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Church</text><text x=\"239\" y=\"124\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Mosque</text><text x=\"397\" y=\"124\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Pagoda</text></svg></figure>",
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-028",
@@ -891,7 +904,8 @@
       ]
     },
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-029",
@@ -925,7 +939,8 @@
     ],
     "graphic": "<figure><figcaption>A pilgrimage landscape inspired by the review · schematic</figcaption><svg viewBox=\"0 0 490 142\" role=\"img\" aria-label=\"Steps connect a settlement to the bank of the Ganges River. Pilgrims gather at the water.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-029\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M0 103Q76 68 155 97t160 0 175 4v40H0Z\" fill=\"#284c71\" stroke=\"#83bce1\" stroke-width=\"2\"/><path d=\"M55 45h106v14h25v14h25v15h25v16h-181z\" fill=\"#463958\" stroke=\"#c0addf\" stroke-width=\"2\"/><circle cx=\"204\" cy=\"70\" r=\"5\" fill=\"#f8ce97\"/><circle cx=\"226\" cy=\"85\" r=\"5\" fill=\"#f8ce97\"/><text x=\"111\" y=\"35\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Steps to the bank</text><text x=\"365\" y=\"125\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Ganges River</text><text x=\"311\" y=\"66\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Pilgrims</text></svg></figure>",
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-030",
@@ -991,7 +1006,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-032",
@@ -1019,7 +1035,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-033",
@@ -1172,7 +1189,8 @@
       ]
     },
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-037",
@@ -1202,7 +1220,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-038",
@@ -1261,7 +1280,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-040",
@@ -1295,7 +1315,8 @@
     ],
     "graphic": "<figure><figcaption>Sacred sites in and around the Old City · schematic</figcaption><svg viewBox=\"0 0 490 158\" role=\"img\" aria-label=\"The Western Wall, Dome of the Rock, and Church of the Holy Sepulchre are close to one another in Jerusalem.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-040\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M34 26H453V134H34Z\" rx=\"10\" fill=\"#192638\" stroke=\"#91a1bf\" stroke-dasharray=\"5 4\"/><rect x=\"54\" y=\"64\" width=\"174\" height=\"52\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"141\" y=\"85\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Holy Sepulchre</text><text x=\"141\" y=\"105\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">church</text><rect x=\"257\" y=\"39\" width=\"169\" height=\"33\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"341.5\" y=\"60.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Dome of the Rock</text><rect x=\"257\" y=\"87\" width=\"169\" height=\"33\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"341.5\" y=\"108.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Western Wall</text></svg></figure>",
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-041",
@@ -1325,7 +1346,8 @@
     ],
     "graphic": "<figure><figcaption>Historic residential patterns in Belfast · schematic</figcaption><svg viewBox=\"0 0 490 157\" role=\"img\" aria-label=\"Catholic neighborhoods were concentrated in the west, Protestant neighborhoods in the east. The schematic shows broad historical concentrations, with some mixed areas.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-041\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"19\" y=\"22\" width=\"452\" height=\"119\" rx=\"9\" fill=\"#1d2b40\" stroke=\"#91a1bf\"/><text x=\"245\" y=\"86.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\"></text><path d=\"M29 33h178l21 24-17 31 12 44H29Z\" fill=\"#4a3969\"/><path d=\"M459 33H289l-21 24 15 31-18 44h194Z\" fill=\"#245453\"/><path d=\"M246 26v112\" stroke=\"#9cb1c8\" stroke-dasharray=\"4 5\"/><text x=\"118\" y=\"58\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">West</text><text x=\"118\" y=\"94\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Catholic clusters</text><text x=\"371\" y=\"58\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">East</text><text x=\"371\" y=\"94\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Protestant clusters</text></svg></figure>",
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-042",
@@ -1358,7 +1380,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-043",
@@ -1387,7 +1410,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-044",
@@ -1420,7 +1444,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-045",
@@ -1452,7 +1477,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-046",
@@ -1484,7 +1510,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-047",
@@ -1517,7 +1544,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-048",
@@ -1551,7 +1579,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-049",
@@ -1584,7 +1613,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-050",
@@ -1647,7 +1677,8 @@
     ],
     "graphic": "<figure><figcaption>Selected regional concentrations in the U.S. · schematic</figcaption><svg viewBox=\"0 0 490 158\" role=\"img\" aria-label=\"The West has a concentration of Asian Americans, the Southwest of Hispanic Americans, and the Southeast of African Americans. Groups live across the U.S.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-051\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"m38 22 39 9 54-9 42 12 79 7 61 13 47-9 31 5 40-25 23 11-13 41-23 21-40 16-6 29-17-25-53-9-39 11-28-2-23-15-42 3-35-11-40-13-16-24z\" fill=\"#202e43\" stroke=\"#89a0be\" stroke-width=\"2\"/><rect x=\"44\" y=\"30\" width=\"133\" height=\"48\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"110.5\" y=\"49\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">West</text><text x=\"110.5\" y=\"69\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Asian American</text><rect x=\"62\" y=\"88\" width=\"147\" height=\"49\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"135.5\" y=\"107.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Southwest</text><text x=\"135.5\" y=\"127.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Hispanic</text><rect x=\"310\" y=\"91\" width=\"163\" height=\"49\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"391.5\" y=\"110.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Southeast</text><text x=\"391.5\" y=\"130.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">African American</text></svg></figure>",
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-052",
@@ -1677,7 +1708,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-053",
@@ -1714,7 +1746,8 @@
     ],
     "graphic": "<figure><figcaption>Swedish ancestry clusters in Minnesota · schematic</figcaption><svg viewBox=\"0 0 490 160\" role=\"img\" aria-label=\"A schematic county grid shows darker squares in parts of northern and central Minnesota, reflecting several clusters in the class map.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-053\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"34\" y=\"18\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"62\" y=\"18\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"90\" y=\"18\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"118\" y=\"18\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"146\" y=\"18\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"174\" y=\"18\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"34\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"62\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"90\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"118\" y=\"48\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"146\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"174\" y=\"48\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"34\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"62\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"90\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"118\" y=\"78\" width=\"27\" height=\"29\" fill=\"#8e6cbf\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"146\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"174\" y=\"78\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"34\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"62\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"90\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"118\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"146\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"174\" y=\"108\" width=\"27\" height=\"29\" fill=\"#253b52\" stroke=\"#8b9cb7\" stroke-width=\".8\"/><rect x=\"252\" y=\"30\" width=\"210\" height=\"37\" rx=\"9\" fill=\"#4a3969\" stroke=\"#91a1bf\"/><text x=\"357\" y=\"53.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Higher reported share</text><rect x=\"252\" y=\"86\" width=\"210\" height=\"37\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"357\" y=\"109.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Lower reported share</text></svg></figure>",
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-054",
@@ -1781,7 +1814,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-056",
@@ -1877,7 +1911,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-058",
@@ -1977,7 +2012,8 @@
     ],
     "graphic": "<figure><figcaption>Routes in the Atlantic trade system · schematic</figcaption><svg viewBox=\"0 0 490 185\" role=\"img\" aria-label=\"Three arrows run from Europe to West Africa, from West Africa to the Americas, and from the Americas to Europe.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-060\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><line x1=\"153\" y1=\"119\" x2=\"207\" y2=\"62\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-060)\"/><line x1=\"294\" y1=\"62\" x2=\"341\" y2=\"119\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-060)\"/><line x1=\"338\" y1=\"143\" x2=\"154\" y2=\"143\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-060)\"/><rect x=\"181\" y=\"13\" width=\"128\" height=\"46\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"245\" y=\"41\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Europe</text><rect x=\"338\" y=\"121\" width=\"145\" height=\"43\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"410.5\" y=\"147.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">West Africa</text><rect x=\"7\" y=\"121\" width=\"146\" height=\"43\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"80\" y=\"147.5\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Americas</text></svg></figure>",
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-061",
@@ -2043,7 +2079,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-063",
@@ -2076,7 +2113,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-064",
@@ -2139,7 +2177,8 @@
     ],
     "graphic": "<figure><figcaption>Selected routes of the Great Migration · schematic</figcaption><svg viewBox=\"0 0 490 145\" role=\"img\" aria-label=\"Arrows lead from the U.S. South to urban destinations in the Northeast and Midwest. Other routes also led west.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-065\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><line x1=\"246\" y1=\"97\" x2=\"112\" y2=\"58\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-065)\"/><line x1=\"246\" y1=\"97\" x2=\"376\" y2=\"58\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-065)\"/><rect x=\"9\" y=\"12\" width=\"186\" height=\"46\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"102\" y=\"40\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Midwest cities</text><rect x=\"295\" y=\"12\" width=\"186\" height=\"46\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Northeast cities</text><rect x=\"150\" y=\"99\" width=\"190\" height=\"40\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"245\" y=\"124\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">U.S. South</text></svg></figure>",
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-066",
@@ -2168,7 +2207,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-067",
@@ -2231,7 +2271,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-069",
@@ -2268,7 +2309,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-070",
@@ -2334,7 +2376,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-072",
@@ -2367,7 +2410,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-073",
@@ -2433,7 +2477,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-075",
@@ -2467,7 +2512,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-076",
@@ -2501,7 +2547,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-077",
@@ -2566,7 +2613,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-079",
@@ -2600,7 +2648,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-080",
@@ -2659,7 +2708,8 @@
       ]
     },
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-081",
@@ -2688,7 +2738,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-082",
@@ -2754,7 +2805,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-084",
@@ -2784,7 +2836,8 @@
     ],
     "graphic": "<figure><figcaption>Kurdish settlement across borders · schematic</figcaption><svg viewBox=\"0 0 490 176\" role=\"img\" aria-label=\"A shaded area crosses parts of eastern Türkiye, northern Iraq, western Iran, and northern Syria. Shading indicates a broad settlement pattern, not a proposed border.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-084\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><path d=\"M30 17H461V153H30Z\" fill=\"#1c3044\" stroke=\"#92a4bd\"/><path d=\"M117 72q77-49 162-9t118 31l-48 25q-88-45-148-10l-76-7Z\" fill=\"#654986\" stroke=\"#ae98d0\" stroke-width=\"2\"/><path d=\"M30 84l146-18 67 7 58-35 58-8m-186 37 10 87m118-116 25 115\" stroke=\"#e0e7f4\" stroke-dasharray=\"4 4\" stroke-width=\"2\" fill=\"none\"/><text x=\"111\" y=\"46\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Türkiye</text><text x=\"99\" y=\"133\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Syria</text><text x=\"248\" y=\"137\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Iraq</text><text x=\"385\" y=\"127\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Iran</text><text x=\"244\" y=\"169\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Dashed lines = state boundaries</text></svg></figure>",
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-085",
@@ -2852,7 +2905,8 @@
     ],
     "graphic": "<figure><figcaption>South Asia after the 1947 partition · schematic</figcaption><svg viewBox=\"0 0 490 118\" role=\"img\" aria-label=\"India lies between West Pakistan and East Pakistan. West and East Pakistan were parts of the same state until East Pakistan became Bangladesh in 1971.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-086\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"9\" y=\"21\" width=\"145\" height=\"62\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"81.5\" y=\"57\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">West Pakistan</text><rect x=\"165\" y=\"21\" width=\"160\" height=\"62\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"245\" y=\"57\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">India</text><rect x=\"336\" y=\"21\" width=\"145\" height=\"62\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"408.5\" y=\"57\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">East Pakistan</text><text x=\"245\" y=\"107\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Purple = territory of Pakistan, 1947–1971</text></svg></figure>",
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-087",
@@ -2886,7 +2940,8 @@
     ],
     "graphic": "<figure><figcaption>Breakup of Yugoslavia · schematic</figcaption><svg viewBox=\"0 0 490 168\" role=\"img\" aria-label=\"One federation becomes several independent states. Croatia, Bosnia and Herzegovina, and Slovenia are examples among the successor states.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-087\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"8\" y=\"57\" width=\"154\" height=\"60\" rx=\"9\" fill=\"#3e3659\" stroke=\"#91a1bf\"/><text x=\"85\" y=\"92\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Yugoslavia</text><line x1=\"168\" y1=\"84\" x2=\"224\" y2=\"84\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-087)\"/><rect x=\"237\" y=\"7\" width=\"245\" height=\"42\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"359.5\" y=\"33\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Slovenia</text><rect x=\"237\" y=\"62\" width=\"245\" height=\"42\" rx=\"9\" fill=\"#24504b\" stroke=\"#91a1bf\"/><text x=\"359.5\" y=\"88\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Croatia</text><rect x=\"237\" y=\"116\" width=\"245\" height=\"42\" rx=\"9\" fill=\"#253b52\" stroke=\"#91a1bf\"/><text x=\"359.5\" y=\"142\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Bosnia & Herzegovina</text></svg></figure>",
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-088",
@@ -2955,7 +3010,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-090",
@@ -2987,7 +3043,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-091",
@@ -3020,7 +3077,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-092",
@@ -3050,7 +3108,8 @@
       }
     ],
     "difficulty": 1,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-093",
@@ -3080,7 +3139,8 @@
     ],
     "graphic": "<figure><figcaption>Simplified territorial pattern in the Bosnia case · schematic</figcaption><svg viewBox=\"0 0 490 150\" role=\"img\" aria-label=\"Before, two controlled areas are separated by inhabited land. After forced removals, the two controlled areas are joined.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-093\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"8\" y=\"30\" width=\"210\" height=\"96\" rx=\"9\" fill=\"#1e3046\" stroke=\"#91a1bf\"/><rect x=\"272\" y=\"30\" width=\"210\" height=\"96\" rx=\"9\" fill=\"#1e3046\" stroke=\"#91a1bf\"/><path d=\"M21 47h62v64H21zm120 0h62v64h-62zm144 0h62v64h-62zm120 0h62v64h-62zm-58 22h58v21h-58z\" fill=\"#8263a5\"/><path d=\"M104 63h16m-17 15h22m-22 15h17\" stroke=\"#b3c4df\" stroke-width=\"3\"/><line x1=\"222\" y1=\"76\" x2=\"268\" y2=\"76\" stroke=\"#97adcb\" stroke-width=\"2.5\" marker-end=\"url(#atlas-3b-093)\"/><text x=\"111\" y=\"21\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Before</text><text x=\"374\" y=\"21\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">After forced removal</text><text x=\"245\" y=\"145\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Purple = areas of control</text></svg></figure>",
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-094",
@@ -3110,7 +3170,8 @@
     ],
     "graphic": "<figure><figcaption>A political border over an existing settlement pattern · schematic</figcaption><svg viewBox=\"0 0 490 132\" role=\"img\" aria-label=\"The same shaded community extends across both sides of a newly drawn political border.\" font-family=\"system-ui,sans-serif\"><defs><marker id=\"atlas-3b-094\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10z\" fill=\"#97adcb\"/></marker></defs><rect x=\"10\" y=\"14\" width=\"470\" height=\"105\" rx=\"11\" fill=\"#21394f\" stroke=\"#91a1bf\"/><ellipse cx=\"245\" cy=\"65\" rx=\"132\" ry=\"35\" fill=\"#695088\" stroke=\"#c6b2eb\"/><path d=\"M245 16v101\" stroke=\"#f0d4af\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/><text x=\"153\" y=\"70\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Same community</text><text x=\"348\" y=\"70\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Same community</text><text x=\"245\" y=\"129\" text-anchor=\"middle\" fill=\"#e3e8f4\" font-size=\"15\" font-weight=\"650\">Dashed line = political border</text></svg></figure>",
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-095",
@@ -3178,7 +3239,8 @@
       }
     ],
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-097",
@@ -3210,7 +3272,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-098",
@@ -3269,7 +3332,8 @@
       ]
     },
     "difficulty": 3,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-099",
@@ -3301,7 +3365,8 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
   },
   {
     "id": "3b-100",
@@ -3331,6 +3396,331 @@
       }
     ],
     "difficulty": 2,
-    "math": false
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-101",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "what-helps-explain-the-lutheran-presence-in-the-upper-midwest",
+    "prompt": "What helps explain the Lutheran presence in the Upper Midwest?",
+    "choices": [
+      "Settlement by Spanish missionaries",
+      "Settlement by Scandinavian and German immigrants",
+      "Recent migration from the Arabian Peninsula",
+      "Diffusion from a Buddhist hearth"
+    ],
+    "answer": 1,
+    "hint": "Think about historic immigration from northern Europe.",
+    "explanation": "Immigrants brought religious traditions with them. Lutheran communities became established where many Scandinavian and German settlers lived.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-102",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "which-country-is-the-clearest-example-of-a-shia-majority-state-in-southwest-asia",
+    "prompt": "Which country is the clearest example of a Shia-majority state in Southwest Asia?",
+    "choices": [
+      "Saudi Arabia",
+      "Turkey",
+      "Jordan",
+      "Iran"
+    ],
+    "answer": 3,
+    "hint": "Use the distinction between Southwest Asia overall and the distribution of one branch.",
+    "explanation": "Iran has a large Shia majority. Sunni Islam predominates in many other countries of the region.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-103",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "why-did-sunni-and-shia-islam-initially-diverge",
+    "prompt": "Why did Sunni and Shia Islam initially diverge?",
+    "choices": [
+      "Disagreement over leadership after Muhammad's death",
+      "Dispute over the location of Mecca",
+      "Disagreement over whether to practice pilgrimage",
+      "Division over the language of the Quran"
+    ],
+    "answer": 0,
+    "hint": "Focus on succession, not geography.",
+    "explanation": "The early split concerned who should lead the Muslim community after Muhammad.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-104",
+    "topic": "Religious types & distribution",
+    "sectionId": "religion-distribution",
+    "focus": "which-record-best-illustrates-the-large-muslim-population-outside-southwest-asia",
+    "prompt": "Which record best illustrates the large Muslim population outside Southwest Asia?",
+    "choices": [
+      "A small diaspora in northern Europe",
+      "A cluster of pilgrims visiting Jerusalem",
+      "Major population centers in South and Southeast Asia",
+      "A minority community in western Canada"
+    ],
+    "answer": 2,
+    "hint": "Separate the location of a hearth from the location of today's followers.",
+    "explanation": "Large Muslim populations live in South and Southeast Asia, far from Islam's Arabian hearth.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-105",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "why-is-roman-catholicism-widespread-in-the-philippines",
+    "prompt": "Why is Roman Catholicism widespread in the Philippines?",
+    "choices": [
+      "Portuguese trade introduced Eastern Orthodoxy.",
+      "British industrialization spread Protestantism inland.",
+      "Spanish colonial rule supported missionary activity.",
+      "Religious practice spread outward from an island hearth."
+    ],
+    "answer": 2,
+    "hint": "Think about the historical link between the islands and Spain.",
+    "explanation": "Missionaries and colonial institutions helped establish Catholicism under Spanish rule.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-106",
+    "topic": "Religious hearths & diffusion",
+    "sectionId": "religion-diffusion",
+    "focus": "which-region-contains-the-hearths-of-judaism-christianity-and-islam",
+    "prompt": "Which region contains the hearths of Judaism, Christianity, and Islam?",
+    "choices": [
+      "Southwest Asia",
+      "South Asia",
+      "Southeast Asia",
+      "Northern Europe"
+    ],
+    "answer": 0,
+    "hint": "Locate the eastern Mediterranean and Arabian Peninsula.",
+    "explanation": "Judaism and Christianity began in the eastern Mediterranean region, and Islam began on the Arabian Peninsula. Both areas are in Southwest Asia.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-107",
+    "topic": "Sacred places & religious organization",
+    "sectionId": "sacred-space",
+    "focus": "a-hindu-pilgrim-visits-varanasi-what-geographic-feature-helps-explain-the-city-s-significance",
+    "prompt": "A Hindu pilgrim visits Varanasi. What geographic feature helps explain the city's significance?",
+    "choices": [
+      "Its position on the Arabian Sea",
+      "Its proximity to the city of Mecca",
+      "Its location in the Himalayas",
+      "Its location on the Ganges River"
+    ],
+    "answer": 3,
+    "hint": "Think about a sacred river rather than a national border.",
+    "explanation": "Varanasi lies on the Ganges, a river sacred to many Hindus.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-108",
+    "topic": "Ethnic identity & distribution",
+    "sectionId": "identity-distribution",
+    "focus": "why-are-spanish-place-names-common-in-southern-california",
+    "prompt": "Why are Spanish place names common in Southern California?",
+    "choices": [
+      "Most communities were founded by Scandinavian settlers.",
+      "Past Spanish and Mexican rule shaped the cultural landscape.",
+      "The names originated with a recent language law.",
+      "Local communities translated their names from French."
+    ],
+    "answer": 1,
+    "hint": "A toponym can preserve evidence of earlier political and cultural influence.",
+    "explanation": "Spanish and Mexican settlement and governance left a visible legacy in many Southern California place names.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-109",
+    "topic": "Migration & segregation",
+    "sectionId": "ethnic-migration",
+    "focus": "a-researcher-finds-an-increase-in-black-migration-to-southern-metropolitan-areas-in-recent-decades-which-trend-does-this-illustrate",
+    "prompt": "A researcher finds an increase in Black migration to Southern metropolitan areas in recent decades. Which trend does this illustrate?",
+    "choices": [
+      "The Middle Passage",
+      "White flight",
+      "The partition of South Asia",
+      "A reverse Great Migration"
+    ],
+    "answer": 3,
+    "hint": "Compare the direction of movement with the earlier movement out of the South.",
+    "explanation": "The reverse Great Migration describes substantial Black migration back to the U.S. South, including to growing metro areas.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-110",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "a-national-sports-team-draws-support-across-regional-and-ethnic-divisions-what-role-is-it-playing",
+    "prompt": "A national sports team draws support across regional and ethnic divisions. What role is it playing?",
+    "choices": [
+      "A centrifugal force",
+      "A push factor",
+      "A centripetal force",
+      "A form of partition"
+    ],
+    "answer": 2,
+    "hint": "Ask whether the activity strengthens unity or pulls groups apart.",
+    "explanation": "A shared team and symbols can build a common identity across domestic differences.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-111",
+    "topic": "Nations, states & forces",
+    "sectionId": "nations-forces",
+    "focus": "an-autonomous-republic-makes-some-regional-decisions-while-the-central-government-controls-foreign-policy-what-does-this-show",
+    "prompt": "An autonomous republic makes some regional decisions, while the central government controls foreign policy. What does this show?",
+    "choices": [
+      "The creation of a fully sovereign state",
+      "Regional autonomy within a larger state",
+      "The removal of all regional authority",
+      "Control of the state by a foreign power"
+    ],
+    "answer": 1,
+    "hint": "Check whether the region controls external affairs.",
+    "explanation": "Autonomy can give a region local authority while leaving sovereignty with the state as a whole.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
+  },
+  {
+    "id": "3b-112",
+    "topic": "Ethnic conflict & displacement",
+    "sectionId": "ethnic-conflict",
+    "focus": "in-western-sudan-what-region-is-associated-with-mass-displacement-and-attacks-involving-the-janjaweed",
+    "prompt": "In western Sudan, what region is associated with mass displacement and attacks involving the Janjaweed?",
+    "choices": [
+      "Darfur",
+      "South Kordofan",
+      "The Nile Delta",
+      "The Sinai Peninsula"
+    ],
+    "answer": 0,
+    "hint": "The region lies in western Sudan.",
+    "explanation": "Darfur experienced large-scale forced displacement and violence involving the Janjaweed. It is geographically distinct from South Sudan.",
+    "sourceLabel": "Teacher’s Unit 3B Blooket review",
+    "sourceUrl": "https://dashboard.blooket.com/set/6b05aed2156f258e45428ddb",
+    "source": [
+      {
+        "key": "b",
+        "slides": []
+      }
+    ],
+    "difficulty": 2,
+    "math": false,
+    "reviewPriority": true
   }
 ]

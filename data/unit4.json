@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "4-core-001",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-001",
+    "prompt": "Which feature most directly distinguishes a sovereign state from a cultural nation?",
+    "choices": [
+      "A shared language",
+      "A common ancestry",
+      "Authority to govern its territory",
+      "A distinctive cuisine"
+    ],
+    "answer": 2,
+    "hint": "Think about who makes political decisions.",
+    "explanation": "Sovereignty is the authority to govern internal and external affairs. A nation can share identity without having that authority.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 8",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-002",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-002",
+    "prompt": "A group actively claims and protects a stretch of land. What concept does this illustrate?",
+    "choices": [
+      "Territoriality",
+      "Devolution",
+      "Supranationalism",
+      "Redistricting"
+    ],
+    "answer": 0,
+    "hint": "Focus on the act of claiming and defending space.",
+    "explanation": "Territoriality is the effort to control and defend an area.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 8",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-003",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-003",
+    "prompt": "Why is Vatican City classified as a microstate?",
+    "choices": [
+      "It is governed by another country.",
+      "It has a large overseas territory.",
+      "It is made of separate islands.",
+      "It is sovereign and has very little land."
+    ],
+    "answer": 3,
+    "hint": "The prefix describes size.",
+    "explanation": "A microstate is an independent state with very small territory.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 8",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "4-core-004",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-004",
+    "prompt": "Why is Taiwan useful for studying disputed statehood?",
+    "choices": [
+      "A permanent population always guarantees recognition.",
+      "Self-government and international recognition are separate issues.",
+      "An island cannot have sovereignty.",
+      "Separate economies always create separate states."
+    ],
+    "answer": 1,
+    "hint": "Distinguish how a territory functions from how others recognize it.",
+    "explanation": "Taiwan governs itself, while the PRC claims it and formal diplomatic recognition is limited.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 12",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "4-core-005",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-005",
+    "prompt": "How does the class describe the political division of the Korean Peninsula?",
+    "choices": [
+      "Two nations governed as a single state",
+      "A stateless nation with no government",
+      "One historically shared nation divided between two states",
+      "Two territories ruled by the United Nations"
+    ],
+    "answer": 2,
+    "hint": "Count governments separately from shared historical identity.",
+    "explanation": "North and South Korea have separate governments and share a broader historical and cultural heritage.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 16",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-006",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-006",
+    "prompt": "An outside power claims a neighboring district based on historical ownership and ethnic ties. What is this?",
+    "choices": [
+      "Irredentism",
+      "Federalism",
+      "Decolonization",
+      "Supranationalism"
+    ],
+    "answer": 0,
+    "hint": "The claim reaches across an existing border.",
+    "explanation": "Irredentism claims territory on grounds such as historical ownership or national identity.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 22",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-007",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-007",
+    "prompt": "What makes a region a shatterbelt?",
+    "choices": [
+      "A state has no coastline or major rivers.",
+      "A country shares authority among provinces.",
+      "An alliance reduces trade barriers among neighbors.",
+      "Rival outside powers intensify tensions in a divided region."
+    ],
+    "answer": 3,
+    "hint": "Look for local tensions interacting with outside rivalry.",
+    "explanation": "Shatterbelts are caught between competing outside powers and often face internal divisions.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 22",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-008",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-008",
+    "prompt": "Why can overlapping Arctic claims matter economically?",
+    "choices": [
+      "They determine official languages.",
+      "They affect access to seabed resources.",
+      "They establish election districts.",
+      "They define religious pilgrimage sites."
+    ],
+    "answer": 1,
+    "hint": "Consider what lies below the water.",
+    "explanation": "Shelf claims can affect rights over resources beneath the seabed.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 31",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "4-core-009",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-009",
+    "prompt": "Under UNCLOS, how far can the territorial sea generally extend from the baseline?",
+    "choices": [
+      "24 nautical miles",
+      "100 nautical miles",
+      "12 nautical miles",
+      "200 nautical miles"
+    ],
+    "answer": 2,
+    "hint": "Distinguish the sovereign coastal belt from the larger resource zone.",
+    "explanation": "The territorial sea may reach 12 nautical miles. The contiguous zone may extend to 24 nautical miles from the baseline.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 34",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-010",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-010",
+    "prompt": "A coastal state wants to regulate fishing 100 nautical miles from its baseline. What zone usually gives it these resource rights?",
+    "choices": [
+      "Exclusive economic zone",
+      "Territorial sea",
+      "Contiguous zone",
+      "Inland waters"
+    ],
+    "answer": 0,
+    "hint": "The question is about resource rights farther from shore.",
+    "explanation": "An EEZ may extend up to 200 nautical miles and grants rights over resources, subject to applicable limits.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 34",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-011",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-011",
+    "prompt": "At 20 nautical miles from its baseline, a coastal state acts against a customs violation. Which zone explains that limited enforcement power?",
+    "choices": [
+      "Territorial sea",
+      "High seas",
+      "Internal waters",
+      "Contiguous zone"
+    ],
+    "answer": 3,
+    "hint": "Think of the limited enforcement belt beyond the territorial sea.",
+    "explanation": "The contiguous zone may extend to 24 nautical miles from the baseline, allowing specified enforcement including customs.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 34",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-012",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-012",
+    "prompt": "Which starting line is equally distant from both coasts in the diagram?",
+    "choices": [
+      "Territorial baseline",
+      "Median line",
+      "Continental shelf edge",
+      "International Date Line"
+    ],
+    "answer": 1,
+    "hint": "Compare the distances to opposing shores.",
+    "explanation": "An equidistant line is a starting point for some maritime boundary discussions, with agreements and circumstances also relevant.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 36",
+    "difficulty": 3,
+    "math": false,
+    "visual": {
+      "type": "steps",
+      "caption": "Opposing coasts • conceptual cross-section",
+      "nodes": [
+        "Coast A",
+        "60 nautical miles",
+        "Line X",
+        "60 nautical miles",
+        "Coast B"
+      ]
+    }
+  },
+  {
+    "id": "4-core-013",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-013",
+    "prompt": "Why can the 200-nautical-mile limit produce conflicting EEZ claims?",
+    "choices": [
+      "Every state's zone must stop at 12 nautical miles.",
+      "Only islands generate fishing rights.",
+      "Nearby coasts can generate overlapping zones.",
+      "The EEZ divides only land territory."
+    ],
+    "answer": 2,
+    "hint": "Compare the distance between the coasts with the reach of both zones.",
+    "explanation": "When coasts are close, their potential 200-nautical-mile EEZs can overlap and need delimitation.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 37",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "4-core-014",
+    "topic": "States & territorial claims",
+    "sectionId": "states",
+    "focus": "4-core-014",
+    "prompt": "What was the political significance of creating Nunavut?",
+    "choices": [
+      "It gave Inuit communities a stronger role in territorial government.",
+      "It made the territory a sovereign country.",
+      "It transferred Canadian sovereignty to another state.",
+      "It dissolved the Canadian federal system."
+    ],
+    "answer": 0,
+    "hint": "Distinguish greater local influence from independence.",
+    "explanation": "Nunavut is a Canadian territory whose creation strengthened Inuit participation in regional governance.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 27",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-015",
+    "topic": "Nations, state formation & colonialism",
+    "sectionId": "development",
+    "focus": "4-core-015",
+    "prompt": "A self-governing city also controls neighboring farmland. What form of state does this illustrate?",
+    "choices": [
+      "Multinational state",
+      "Stateless nation",
+      "Federal district",
+      "City-state"
+    ],
+    "answer": 3,
+    "hint": "The political unit is built around one city.",
+    "explanation": "An early city-state combined a sovereign city with surrounding territory that supplied resources.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 48",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-016",
+    "topic": "Nations, state formation & colonialism",
+    "sectionId": "development",
+    "focus": "4-core-016",
+    "prompt": "What makes a country a close example of a nation-state?",
+    "choices": [
+      "Its government has no recognized territory.",
+      "Its territory broadly corresponds to one national community.",
+      "Its population lives mainly in one large city.",
+      "Its economy depends on a nearby country."
+    ],
+    "answer": 1,
+    "hint": "Think about the relationship between identity and territory.",
+    "explanation": "A nation-state exists where the territory and population of a state broadly align with a national community.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 51",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-017",
+    "topic": "Nations, state formation & colonialism",
+    "sectionId": "development",
+    "focus": "4-core-017",
+    "prompt": "A people argues that it should be able to choose its own form of government. Which principle supports that claim?",
+    "choices": [
+      "Colonialism",
+      "Territorial waters",
+      "Self-determination",
+      "Redistricting"
+    ],
+    "answer": 2,
+    "hint": "The people want to decide how they are governed.",
+    "explanation": "Self-determination is the principle that a people may determine its political status.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 51",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-018",
+    "topic": "Nations, state formation & colonialism",
+    "sectionId": "development",
+    "focus": "4-core-018",
+    "prompt": "Why did the number of independent states rise after World War II?",
+    "choices": [
+      "Former colonies gained independence.",
+      "City-states merged into empires.",
+      "Most countries abolished international boundaries.",
+      "Military alliances became sovereign governments."
+    ],
+    "answer": 0,
+    "hint": "Consider what happened to European empires.",
+    "explanation": "Decolonization turned many former colonial territories into independent states.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 55",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "4-core-019",
+    "topic": "Nations, state formation & colonialism",
+    "sectionId": "development",
+    "focus": "4-core-019",
+    "prompt": "What makes a state multinational in the class model?",
+    "choices": [
+      "It has unusually large cities.",
+      "It shares a currency with neighbors.",
+      "It has a highly centralized government.",
+      "It contains distinct nations with their own political identities."
+    ],
+    "answer": 3,
+    "hint": "Look for multiple national communities within one border.",
+    "explanation": "A multinational state contains more than one national group, sometimes with distinct demands for autonomy.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 59",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-020",
+    "topic": "Nations, state formation & colonialism",
+    "sectionId": "development",
+    "focus": "4-core-020",
+    "prompt": "What can a multiethnic state have even when citizens share one national identity?",
+    "choices": [
+      "Several sovereign governments",
+      "Several distinct ethnic communities",
+      "A border defined only by mountains",
+      "A separate currency for each ethnic group"
+    ],
+    "answer": 1,
+    "hint": "Compare ethnic heritage with membership in the same country.",
+    "explanation": "Several ethnic groups can coexist within one political state and share a civic identity.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 59",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-021",
+    "topic": "Nations, state formation & colonialism",
+    "sectionId": "development",
+    "focus": "4-core-021",
+    "prompt": "A former colonial power uses trade and debt to exert influence without governing directly. What concept fits?",
+    "choices": [
+      "Self-determination",
+      "Political fragmentation",
+      "Neocolonialism",
+      "Redistricting"
+    ],
+    "answer": 2,
+    "hint": "Focus on indirect rather than formal control.",
+    "explanation": "Neocolonialism describes indirect influence through tools such as finance, investment, or trade.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 47",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-022",
+    "topic": "Nations, state formation & colonialism",
+    "sectionId": "development",
+    "focus": "4-core-022",
+    "prompt": "Why can a territory have a special political status without becoming a sovereign state?",
+    "choices": [
+      "Local powers can exist under another state's ultimate authority.",
+      "Every territory has a separate foreign policy.",
+      "A territory with an island is always independent.",
+      "Membership in a commonwealth erases local government."
+    ],
+    "answer": 0,
+    "hint": "Separate local autonomy from control over international affairs.",
+    "explanation": "Territories can administer many local matters while a sovereign state retains powers such as defense or foreign affairs.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 47",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "4-core-023",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-023",
+    "prompt": "Which Cold War alliance was led by the United States and its Western allies?",
+    "choices": [
+      "Warsaw Pact",
+      "European Union",
+      "United Nations",
+      "NATO"
+    ],
+    "answer": 3,
+    "hint": "Identify the Western military bloc.",
+    "explanation": "NATO formed as a collective defense alliance. The Soviet-led Warsaw Pact was its Cold War counterpart.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 100",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-024",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-024",
+    "prompt": "What was the main purpose of Cold War military alliances such as NATO and the Warsaw Pact?",
+    "choices": [
+      "A shared world currency",
+      "Collective defense among members",
+      "A global system of electoral districts",
+      "The breakup of member states"
+    ],
+    "answer": 1,
+    "hint": "Think about the response to an attack.",
+    "explanation": "Military alliances coordinated defense against perceived external threats.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 100",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-025",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-025",
+    "prompt": "Which theory assigns special geopolitical importance to the interior of Eurasia?",
+    "choices": [
+      "Rimland Theory",
+      "Central Place Theory",
+      "Heartland Theory",
+      "Demographic Transition Model"
+    ],
+    "answer": 2,
+    "hint": "Focus on the continental core rather than its coast.",
+    "explanation": "Mackinder's Heartland Theory emphasized the strategic importance of interior Eurasia.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 109",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-026",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-026",
+    "prompt": "Which theory emphasizes the coastal belt around the Eurasian interior?",
+    "choices": [
+      "Rimland Theory",
+      "Heartland Theory",
+      "Central Place Theory",
+      "Distance Decay"
+    ],
+    "answer": 0,
+    "hint": "The strategic area surrounds the center.",
+    "explanation": "Spykman's Rimland Theory emphasized coastal Eurasia as a strategic belt.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 109",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-027",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-027",
+    "prompt": "Which activity best illustrates a role of the United Nations?",
+    "choices": [
+      "Drawing every country's election districts",
+      "Governing all countries directly",
+      "Replacing every military alliance",
+      "Coordinating a peacekeeping mission"
+    ],
+    "answer": 3,
+    "hint": "Think of cooperation in an international crisis.",
+    "explanation": "The UN can authorize peacekeeping and coordinate diplomacy while member states remain sovereign.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 106",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-028",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-028",
+    "prompt": "States agree to follow certain collective rules set by an organization they joined. What process is this?",
+    "choices": [
+      "Devolution",
+      "Supranationalism",
+      "Irredentism",
+      "Secession"
+    ],
+    "answer": 1,
+    "hint": "Authority is coordinated above the level of a single state.",
+    "explanation": "Supranationalism involves states pooling or delegating some authority for shared objectives.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 155",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-029",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-029",
+    "prompt": "Why might several countries establish a common market?",
+    "choices": [
+      "It creates an international boundary around each town.",
+      "It automatically ends each member's sovereignty.",
+      "A larger shared market can lower costs and expand trade.",
+      "It turns all trade into foreign aid."
+    ],
+    "answer": 2,
+    "hint": "Connect access to more buyers with economic scale.",
+    "explanation": "Access to larger markets can let producers spread fixed costs and benefit from economies of scale.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 155",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "4-core-030",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-030",
+    "prompt": "Which characteristic identifies a federal system?",
+    "choices": [
+      "Constitutional authority is divided between national and regional governments.",
+      "All regional authority belongs exclusively to the capital.",
+      "No territory has a central government.",
+      "All local decisions are made by an alliance."
+    ],
+    "answer": 0,
+    "hint": "Ask whether regional authority is constitutionally protected.",
+    "explanation": "Federal systems allocate some governing powers to national and subnational levels.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 155",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-031",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-031",
+    "prompt": "In the diagram, which system is shown by Country B?",
+    "choices": [
+      "Federal system",
+      "International alliance",
+      "Confederation of independent states",
+      "Unitary system"
+    ],
+    "answer": 3,
+    "hint": "Notice which level can change the powers of local offices.",
+    "explanation": "A unitary state concentrates ultimate authority at the national level even when it delegates some responsibilities.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 155",
+    "difficulty": 3,
+    "math": false,
+    "visual": {
+      "type": "table",
+      "caption": "Two ways to allocate governing power",
+      "headers": [
+        "Country",
+        "National power",
+        "Regional power"
+      ],
+      "rows": [
+        [
+          "A",
+          "Constitution assigns national powers",
+          "Constitution protects regional powers"
+        ],
+        [
+          "B",
+          "National legislature holds ultimate power",
+          "National legislature can change local powers"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "4-core-032",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-032",
+    "prompt": "A national government transfers education powers to a regional assembly. What process is illustrated?",
+    "choices": [
+      "Supranationalism",
+      "Devolution",
+      "Irredentism",
+      "Colonialism"
+    ],
+    "answer": 1,
+    "hint": "Power is moving down to a smaller geographic scale.",
+    "explanation": "Devolution transfers decision-making powers from a central government to regional authorities.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 155",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-033",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-033",
+    "prompt": "What distinguishes an autocracy from a democracy?",
+    "choices": [
+      "The country has several regional governments.",
+      "The country is densely populated.",
+      "Political power is concentrated with limited public competition.",
+      "The state has a written constitution."
+    ],
+    "answer": 2,
+    "hint": "Think about how leaders can be challenged or replaced.",
+    "explanation": "Autocracies constrain meaningful political competition. Democracies give citizens substantive means to choose leadership.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 155",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-034",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-034",
+    "prompt": "What distinguishes domestic from international terrorism in the class comparison?",
+    "choices": [
+      "Whether the actors, targets, or operations cross national contexts",
+      "Whether the country has a federal government",
+      "Whether the state is large or small",
+      "Whether the incident concerns a maritime boundary"
+    ],
+    "answer": 0,
+    "hint": "Focus on whether the activity remains within one country.",
+    "explanation": "Domestic terrorism is primarily internal to one country, while international terrorism involves transnational dimensions.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 157",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-035",
+    "topic": "Government, cooperation & conflict",
+    "sectionId": "power",
+    "focus": "4-core-035",
+    "prompt": "Which situation illustrates state sponsorship in the political geography sense?",
+    "choices": [
+      "A city redraws election districts.",
+      "Two states set up a common market.",
+      "A province requests greater autonomy.",
+      "A government knowingly provides support to a terrorist group."
+    ],
+    "answer": 3,
+    "hint": "Identify the role of the government in enabling an outside group.",
+    "explanation": "State sponsorship means a government knowingly supports a terrorist group, such as by providing funding or safe haven.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 157",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-036",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-036",
+    "prompt": "A border follows the ridgeline of a mountain range. What kind of boundary is it?",
+    "choices": [
+      "Geometric",
+      "Physical",
+      "Relic",
+      "Maritime"
+    ],
+    "answer": 1,
+    "hint": "Classify it by the feature the border follows.",
+    "explanation": "Physical boundaries follow natural features such as mountains, rivers, or deserts.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 186",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-037",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-037",
+    "prompt": "Negotiators draw a boundary to separate areas with different dominant languages. What type is it by the feature used?",
+    "choices": [
+      "Physical",
+      "Maritime",
+      "Cultural",
+      "Relic"
+    ],
+    "answer": 2,
+    "hint": "Language is a human characteristic.",
+    "explanation": "A cultural boundary follows patterns such as language, ethnicity, or religion.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 190",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-038",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-038",
+    "prompt": "A boundary follows a straight segment of a latitude line. How is it classified by form?",
+    "choices": [
+      "Geometric",
+      "Physical",
+      "Relic",
+      "Consequent"
+    ],
+    "answer": 0,
+    "hint": "Ask what fixed reference the line follows.",
+    "explanation": "Geometric boundaries follow straight surveyed lines or coordinates.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 190",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-039",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-039",
+    "prompt": "A boundary is drawn before the main settlement pattern develops. What type is it?",
+    "choices": [
+      "Superimposed",
+      "Relic",
+      "Consequent",
+      "Antecedent"
+    ],
+    "answer": 3,
+    "hint": "Think about the timing of the line.",
+    "explanation": "An antecedent boundary predates the cultural landscape or major settlement pattern.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 193",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-040",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-040",
+    "prompt": "Outside rulers draw a border through an established community without considering its location. What type is this?",
+    "choices": [
+      "Antecedent",
+      "Superimposed",
+      "Relic",
+      "Consequent"
+    ],
+    "answer": 1,
+    "hint": "Notice whether existing settlement shaped the line.",
+    "explanation": "A superimposed boundary is imposed on a landscape while disregarding existing cultural patterns.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 193",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-041",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-041",
+    "prompt": "An old border no longer has legal force but still shapes the landscape. What term fits?",
+    "choices": [
+      "Antecedent boundary",
+      "Active maritime boundary",
+      "Relic boundary",
+      "New geometric boundary"
+    ],
+    "answer": 2,
+    "hint": "Separate its present legal status from the traces it left.",
+    "explanation": "A relic boundary no longer functions politically, although evidence of it remains.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 193",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-042",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-042",
+    "prompt": "A boundary is drawn after settlement to reflect an existing cultural divide. What type is it?",
+    "choices": [
+      "Consequent",
+      "Antecedent",
+      "Relic",
+      "Superimposed"
+    ],
+    "answer": 0,
+    "hint": "Look for a line shaped by an already existing pattern.",
+    "explanation": "A consequent boundary develops in response to an existing cultural landscape.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 193",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-043",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-043",
+    "prompt": "What geographic benefit can a compact shape offer?",
+    "choices": [
+      "Automatic access to an ocean",
+      "A guarantee of cultural unity",
+      "Control of every nearby trade route",
+      "More even travel distances to a central capital"
+    ],
+    "answer": 3,
+    "hint": "Imagine a center and a relatively even set of edges.",
+    "explanation": "A compact shape can reduce extreme differences in distance from a centrally located capital.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 198",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-044",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-044",
+    "prompt": "What common challenge can an elongated state face?",
+    "choices": [
+      "Maintaining jurisdiction inside a state it surrounds",
+      "Connecting settlements at opposite ends",
+      "Connecting territories separated by an ocean",
+      "Defending a protrusion from an otherwise compact core"
+    ],
+    "answer": 1,
+    "hint": "Picture a long, narrow territory.",
+    "explanation": "An elongated shape can make many cross-country trips long and complicate connections to distant regions.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 198",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-045",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-045",
+    "prompt": "How should the state with a projecting corridor in the diagram be classified?",
+    "choices": [
+      "Compact",
+      "Perforated",
+      "Prorupted",
+      "Fragmented"
+    ],
+    "answer": 2,
+    "hint": "Compare the main body with the narrow extension.",
+    "explanation": "A prorupted state has a projecting extension from its main territory.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 201",
+    "difficulty": 3,
+    "math": false,
+    "visual": {
+      "type": "table",
+      "caption": "Sample territories",
+      "headers": [
+        "Territory",
+        "Form"
+      ],
+      "rows": [
+        [
+          "A",
+          "Round main body without extensions"
+        ],
+        [
+          "B",
+          "Broad main body with a narrow corridor extending outward"
+        ],
+        [
+          "C",
+          "Two separate islands"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "4-core-046",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-046",
+    "prompt": "Country X entirely surrounds sovereign Country Y. How is Country X classified?",
+    "choices": [
+      "Perforated",
+      "Elongated",
+      "Fragmented",
+      "Prorupted"
+    ],
+    "answer": 0,
+    "hint": "Pay attention to the surrounding country.",
+    "explanation": "A perforated state surrounds another state. South Africa surrounding Lesotho is a classroom example.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 203",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-047",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-047",
+    "prompt": "A state consists of land areas separated by water or foreign territory. What shape is it?",
+    "choices": [
+      "Compact",
+      "Perforated",
+      "Prorupted",
+      "Fragmented"
+    ],
+    "answer": 3,
+    "hint": "Check whether its pieces are physically connected.",
+    "explanation": "Separated pieces make a fragmented state, which can make travel and governance more difficult.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 204",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-048",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-048",
+    "prompt": "Why can landlocked states face higher overseas shipping costs?",
+    "choices": [
+      "They cannot sign trade agreements.",
+      "They need transit through other countries to reach a seaport.",
+      "Their borders cannot follow rivers.",
+      "They must use only a single national currency."
+    ],
+    "answer": 1,
+    "hint": "Trace the route from the country to the ocean.",
+    "explanation": "Additional border crossings and reliance on neighboring transport networks can add time and cost.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 206",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "4-core-049",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-049",
+    "prompt": "Why is a narrow strait a chokepoint for global trade?",
+    "choices": [
+      "Its islands prevent countries from having EEZs.",
+      "It gives every nearby state equal fishing access.",
+      "Many ships must use a geographically restricted route.",
+      "It is always the border between two ethnic groups."
+    ],
+    "answer": 2,
+    "hint": "Consider what happens if traffic cannot pass.",
+    "explanation": "A chokepoint concentrates traffic in a narrow passage. Disruptions can affect routes and shipping costs.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 207",
+    "difficulty": 2,
+    "math": false
+  },
+  {
+    "id": "4-core-050",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-050",
+    "prompt": "How does the U.S. census affect congressional representation?",
+    "choices": [
+      "Population totals help apportion House seats among states.",
+      "It sets each state's number of senators.",
+      "It chooses which party controls each district.",
+      "It replaces elections every ten years."
+    ],
+    "answer": 0,
+    "hint": "Think about how representation responds to population change.",
+    "explanation": "The decennial census supplies population data for apportionment. Redistricting then draws district lines.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 214",
+    "difficulty": 1,
+    "math": false
+  },
+  {
+    "id": "4-core-051",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-051",
+    "prompt": "Which tactic is illustrated by concentrating most of Group A in District 1?",
+    "choices": [
+      "Cracking",
+      "Apportionment",
+      "Devolution",
+      "Packing"
+    ],
+    "answer": 3,
+    "hint": "Compare one overwhelming majority with the other districts.",
+    "explanation": "Packing puts many opposing voters in one district, reducing their influence in the others.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 219",
+    "difficulty": 3,
+    "math": false,
+    "visual": {
+      "type": "table",
+      "caption": "Group A’s share in three equal-population districts",
+      "headers": [
+        "District",
+        "Group A"
+      ],
+      "rows": [
+        [
+          "1",
+          "90%"
+        ],
+        [
+          "2",
+          "25%"
+        ],
+        [
+          "3",
+          "25%"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "4-core-052",
+    "topic": "Boundaries, state shapes & elections",
+    "sectionId": "boundaries",
+    "focus": "4-core-052",
+    "prompt": "A map splits a concentrated group among districts so it cannot form a majority in any of them. What tactic is this?",
+    "choices": [
+      "Packing",
+      "Cracking",
+      "Apportionment",
+      "Annexation"
+    ],
+    "answer": 1,
+    "hint": "Think about spreading voters thinly.",
+    "explanation": "Cracking divides a voting bloc across districts to reduce its electoral influence.",
+    "sourceUrl": "https://docs.google.com/presentation/d/1dTED2lDXKjzVGgH75iitz74cFCiEcatJdSCLmgReKVc/edit",
+    "sourceLabel": "Chapter 8 class slides · slide 219",
+    "difficulty": 1,
+    "math": false
+  }
+]
