@@ -44,6 +44,6 @@ export function readStudyReview(key:string,unit:string):string[]|null{
 }
 
 export function writeStudyReview(key:string,unit:string,ids:string[]){
- try{localStorage.setItem(key+':review:'+unit,JSON.stringify(ids));}
- catch{/* Review remains usable for this visit when storage is unavailable. */}
+ try{localStorage.setItem(key+':review:'+unit,JSON.stringify(ids));return true;}
+ catch{return false;}
 }

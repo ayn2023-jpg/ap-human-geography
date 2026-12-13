@@ -145,3 +145,18 @@ footer .footer-links { padding-inline-end:56px; }
   .preview-course { transition:none; }
   .preview-course:hover { transform:none; }
 }
+
+/* The cover keeps one unit in view, even as the course catalog grows. */
+.preview-unit-picker { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+.preview-unit-picker button {
+ min-width:44px; min-height:44px; padding:6px 12px; border-radius:9px;
+ border:1px solid #34364a; background:#171925; color:#c3c5da; font-weight:680;
+}
+.preview-unit-picker button:hover { background:#232539; }
+.preview-unit-picker button[aria-pressed=true] { border-color:#bca5f5; background:#332751; color:#f5efff; }
+.preview-selection { min-height:132px; }
+.preview-selection .preview-course { min-height:132px; }
+.preview-selection .preview-course-copy p { font-size:.84rem; }
+.preview-selection .preview-course-copy h2 { font-size:clamp(1rem,2vw,1.3rem); }
+.preview-selection .preview-course { animation-duration:.25s; }
+@media (prefers-reduced-motion:reduce) { .preview-selection .preview-course { animation:none; } }

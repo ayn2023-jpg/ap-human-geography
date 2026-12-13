@@ -29,12 +29,14 @@ export default function Hub({signIn,signOut}:{signIn:string;signOut:string}){
  const [boot,setBoot]=useState<any>(null),[view,setView]=useState('dashboard'),[busy,setBusy]=useState(false),[error,setError]=useState(''),[toast,setToast]=useState(''),[handbook,setHandbook]=useState(false),[profileOpen,setProfileOpen]=useState(false),[profileSaving,setProfileSaving]=useState(false),[setup,setSetup]=useState<any>(null),[count,setCount]=useState(LEADERBOARD_QUESTION_COUNT),[mode,setMode]=useState('learn'),[timed,setTimed]=useState(false),[minutes,setMinutes]=useState(60),[session,storeSession]=useState<any>(null),[index,setIndex]=useState(0),[choice,setChoice]=useState<number|null>(null),[hint,setHint]=useState(false),[now,setNow]=useState(Date.now()),[gate,setGate]=useState(false),[finishPrompt,setFinishPrompt]=useState(false),[filter,setFilter]=useState('all'),[search,setSearch]=useState(''),[leaderUnit,setLeaderUnit]=useState('unit3a'),[studyLoading,setStudyLoading]=useState(false),[libraryError,setLibraryError]=useState(''),[studyRevision,setStudyRevision]=useState(0),[terms,setTerms]=useState<any[]>([]),[library,setLibrary]=useState<any[]>([]),[studyUnit,setStudyUnit]=useState('unit3a'),[flash,setFlash]=useState(0),[flipped,setFlipped]=useState(false),[review,setReview]=useState<any>(null),[mobileMenu,setMobileMenu]=useState(false);
  const [studyTopic,setStudyTopic]=useState('all'),[lastStudyUnit,setLastStudyUnit]=useState<string|null>(null);
  const [reviewOnly,setReviewOnly]=useState(false),[reviewFlash,setReviewFlash]=useState(0),[reviewIds,setReviewIds]=useState<string[]>([]);
+ const [knownIds,setKnownIds]=useState<string[]>([]);
  const SetupIcon=courseIcon(setup?.icon);
  const [curriculum,setCurriculum]=useState<any>(null),[adaptive,setAdaptive]=useState(true),[quitPrompt,setQuitPrompt]=useState<any>(null);
  const epochRef=useRef<string|null>(null),libraryIdentity=useRef<string|null>(null);
  const locked=useRef(false),expiryRetryAt=useRef(0),clockOffset=useRef(0);
  const signed=!!boot?.signedIn,profile=boot?.profile,courses=boot?.courses||[],attempts=boot?.attempts||[],bookmarks=boot?.bookmarks||[],q=session?.items?.[index];
  const studyStorageKey=signed&&boot.userKey&&boot.progressEpoch?.id?'atlas-study-place-v1:'+boot.userKey+':'+boot.progressEpoch.id:null;
+ const knownStorageKey=studyStorageKey?studyStorageKey+':known':null;
  const resumeStudyCourse=courses.find((course:any)=>course.id===lastStudyUnit);
  const isRankedSetup=count===LEADERBOARD_QUESTION_COUNT;
  const maxCount=Math.min(100,setup?.count||100),countPresets=[...new Set([10,25,50,maxCount])].filter(n=>n<=maxCount);
@@ -79,6 +81,7 @@ export default function Hub({signIn,signOut}:{signIn:string;signOut:string}){
     libraryIdentity.current=studyStorageKey+':'+studyUnit;
     setLibrary(restored.questions);setTerms(collection.terms);setCurriculum(collection.curriculum||null);
     setStudyTopic(restored.topic);setFlash(restored.position);setFlipped(false);
+    setKnownIds(knownStorageKey?readStudyReview(knownStorageKey,studyUnit)??[]:[]);
     setReviewIds(studyStorageKey?(readStudyReview(studyStorageKey,studyUnit)||[]):[]);
     setReviewOnly(false);setReviewFlash(0);
    }})
@@ -151,6 +154,26 @@ export default function Hub({signIn,signOut}:{signIn:string;signOut:string}){
   ?reviewOnly?Math.min(reviewFlash,libraryQuestions.length-1):flash%libraryQuestions.length
   :0;
  const flashQuestion=libraryQuestions[flashPosition];
+ const knownSet=useMemo(()=>new Set(knownIds),[knownIds]);
+ const knownCount=library.filter(card=>knownSet.has(card.id)).length;
+ const nextUnlearned=libraryQuestions.findIndex((_,offset)=>{
+  const index=(flashPosition+offset+1)%libraryQuestions.length;
+  return index!==flashPosition&&!knownSet.has(libraryQuestions[index].id);
+ });
+ function selectStudyCard(position:number){
+  if(reviewOnly)setReviewFlash(position);else setFlash(position);
+  setFlipped(false);
+ }
+ function toggleKnown(){
+  if(!flashQuestion)return;
+  const cards=new Set((knownStorageKey&&readStudyReview(knownStorageKey,studyUnit))||knownIds);
+  const id=flashQuestion.id,wasKnown=cards.has(id);
+  if(wasKnown)cards.delete(id);else cards.add(id);
+  const next=[...cards];
+  setKnownIds(next);
+  const persisted=knownStorageKey&&writeStudyReview(knownStorageKey,studyUnit,next);
+  setToast(persisted?(wasKnown?'Card moved back to practice':'Card marked known'):'Updated for this visit');
+ }
  const libraryCourse=courses.find((c:any)=>c.id===studyUnit);
  const filteredTerms=terms.filter(t=>[t.name,t.definition,t.example,t.contrast].join(' ').toLowerCase().includes(query));
  useEffect(()=>{
@@ -215,6 +238,11 @@ export default function Hub({signIn,signOut}:{signIn:string;signOut:string}){
   <button type="button" className="btn secondary study-shuffle" disabled={libraryQuestions.length<2} onClick={shuffleStudyDeck}><Shuffle size={16}/>Shuffle</button>
   <button type="button" className="btn secondary study-review-filter" aria-pressed={reviewOnly} onClick={()=>{setReviewOnly(!reviewOnly);setReviewFlash(0);setFlipped(false);}}><Flag size={15}/>Review list<span>{markedCount}</span></button>
  </div>
+ <div className="study-known-summary">
+  <div><strong>{knownCount} of {library.length} marked known</strong><progress aria-label="Cards marked known" value={knownCount} max={library.length}/></div>
+  <button type="button" className="btn secondary" disabled={nextUnlearned<0}
+   onClick={()=>selectStudyCard((flashPosition+nextUnlearned+1)%libraryQuestions.length)}>Next unlearned card</button>
+ </div>
 </div>}
 {studyLoading?<StudyLibrarySkeleton/>:libraryError?<div className="board-error" role="alert"><p>{libraryError}</p><button className="btn secondary" onClick={()=>setStudyRevision(n=>n+1)}>Try again<RotateCcw size={15}/></button></div>:libraryQuestions.length>0?<><StudyFlashcards
  key={studyUnit}
@@ -225,10 +253,12 @@ export default function Hub({signIn,signOut}:{signIn:string;signOut:string}){
  flipped={flipped}
  saved={bookmarks.some((b:any)=>b.id===flashQuestion.id)}
  marked={reviewSet.has(flashQuestion.id)}
+ known={knownSet.has(flashQuestion.id)}
+ onKnown={toggleKnown}
  reviewOnly={reviewOnly}
  busy={busy}
  error={error}
- onSelect={position=>{if(reviewOnly)setReviewFlash(position);else setFlash(position);setFlipped(false);}}
+ onSelect={selectStudyCard}
  onReview={toggleReviewCard}
  onFlip={()=>setFlipped(value=>!value)}
  onSave={()=>bookmark(flashQuestion,studyUnit)}

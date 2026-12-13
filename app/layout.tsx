@@ -11,7 +11,7 @@ import "./study-flashcards.css";
 
 export const metadata: Metadata = {
   title: "Atlas · AP Human Geography",
-  description: "AP Human Geography quizzes for Units 1, 2, 3A, and 3B, with class notes, explanations, and study tools.",
+  description: "AP Human Geography quizzes for Units 1–4, with class notes, explanations, and study tools.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

@@ -1,5 +1,6 @@
 'use client';
 
+import {useState} from 'react';
 import {courseIcon} from './course-icon';
 
 type PreviewCourse = {
@@ -13,6 +14,10 @@ type PreviewCourse = {
 };
 
 export default function CoursePreview({courses}: {courses: PreviewCourse[]}) {
+  const [selected,setSelected]=useState<string|null>(null);
+  const course=courses.find(item=>item.id===selected)??courses[0];
+  if(!course)return null;
+  const Icon=courseIcon(course.icon);
   return <section className="course-preview" aria-label="Available quizzes">
     <div className="preview-atmosphere" aria-hidden="true">
       <svg viewBox="0 0 560 560" fill="none" focusable="false">
@@ -39,20 +44,20 @@ export default function CoursePreview({courses}: {courses: PreviewCourse[]}) {
         <span>{courses.length} units</span>
       </div>
     </div>
-    <div className="course-preview-list">
-      {courses.map(course => {
-        const Icon = courseIcon(course.icon);
-        return <article key={course.id} className={'preview-course ' + course.color}>
-          <span className="preview-course-icon"><Icon size={23}/></span>
-          <div className="preview-course-copy">
-            <small>{course.code}</small>
-            <h2>{course.title}</h2>
-            <p>{course.topics.slice(0, 2).join(' · ')}</p>
-          </div>
-          <span className="preview-course-count"><b>{course.count}</b><small>questions</small></span>
-        </article>;
-      })}
+    <div className="preview-unit-picker" role="group" aria-label="Choose a unit to preview">
+      {courses.map(item=><button key={item.id} type="button" aria-label={item.code+' · '+item.title}
+        aria-pressed={item.id===course.id} onClick={()=>setSelected(item.id)}>{item.code.replace('UNIT ','')}</button>)}
     </div>
-    <p className="course-preview-note">Study with feedback. Test when you’re ready.</p>
+    <div className="preview-selection" aria-live="polite">
+      <article key={course.id} className={'preview-course '+course.color}>
+        <span className="preview-course-icon"><Icon size={23}/></span>
+        <div className="preview-course-copy">
+          <small>{course.code}</small>
+          <h2>{course.title}</h2>
+          <p>{course.topics.slice(0,2).join(' · ')}</p>
+        </div>
+        <span className="preview-course-count"><b>{course.count}</b><small>questions</small></span>
+      </article>
+    </div>
   </section>;
 }

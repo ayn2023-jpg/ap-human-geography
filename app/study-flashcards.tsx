@@ -14,6 +14,8 @@ type Props = {
  flipped:boolean;
  saved?:boolean;
  marked?:boolean;
+ known?:boolean;
+ onKnown?:()=>void;
  reviewOnly?:boolean;
  busy:boolean;
  error:string;
@@ -23,7 +25,7 @@ type Props = {
  onReview?:()=>void;
 };
 
-export default function StudyFlashcards({question,position,total,unitLabel,flipped,saved,marked,reviewOnly,busy,error,onSelect,onFlip,onSave,onReview}:Props){
+export default function StudyFlashcards({question,position,total,unitLabel,flipped,saved,marked,known,onKnown,reviewOnly,busy,error,onSelect,onFlip,onSave,onReview}:Props){
  const [expanded,setExpanded]=useState(false);
  const [inlineHeight,setInlineHeight]=useState(0);
  const dialog=useRef<HTMLDialogElement>(null);
@@ -129,11 +131,14 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
     {!flipped&&<Visual q={question}/>}
     {flipped&&<>
      <p>{question.explanation}</p>
+     <div className="flash-recall-actions">
+     {onKnown&&<button type="button" className="btn secondary" aria-pressed={!!known} onClick={onKnown}><Check size={16}/>{known?'Marked known':'Mark known'}</button>}
      {onReview&&<button type="button" className="btn flash-review-mark" aria-label="Review this card again" aria-pressed={!!marked}
       onClick={()=>{if(reviewOnly&&marked)focusNewCard.current=true;onReview();}}>
       {marked?<Check size={16}/>:<Flag size={16}/>}
       {marked?'Marked for review':'Review again'}
      </button>}
+     </div>
      <ConceptCoach lesson={question.learning}/>
      <a className="source-link" href={question.sourceUrl} target="_blank" rel="noopener noreferrer">{question.sourceLabel}<ArrowUpRight size={14}/></a>
     </>}
