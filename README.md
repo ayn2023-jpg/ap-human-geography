@@ -1,6 +1,6 @@
 # Atlas · AP Human Geography
 
-Atlas is a study hub for AP Human Geography. Practice with quizzes, review core
+Atlas is a study space for AP Human Geography. Practice with quizzes, review core
 concepts with flashcards, or look up a term while you study.
 
 Created by **Narayan Yadav** ([@ayn2023-jpg](https://github.com/ayn2023-jpg)).
@@ -58,7 +58,7 @@ node scripts/verify-offline.mjs
 
 | Path | Contents |
 | --- | --- |
-| `app/` | Quiz hub, Study Library, and public Study Tools |
+| `app/` | Quizzes, Study Library, and public Study Tools |
 | `content/` | Authored course material and class source references |
 | `data/` | Generated question banks and curated flashcard lists |
 | `public/downloads/atlas-complete.html` | Standalone offline practice |
