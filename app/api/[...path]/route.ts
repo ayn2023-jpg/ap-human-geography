@@ -31,7 +31,7 @@ async function handle(req:Request){try{
  if(path[0]==='presence'&&path.length===1&&req.method==='POST'){
   const present=req.headers.get('cookie')?.match(/(?:^|;\s*)atlas_presence=([0-9a-f-]{36})(?:;|$)/i)?.[1];
   const token=present||crypto.randomUUID();
-  const data=await updatePresence(uid?'account:'+uid:'guest:'+token,uid,body.listed===true,body.includeNames===true);
+  const data=await updatePresence(uid?'account:'+uid:'guest:'+token,uid,body.includeNames===true);
   return json(data,200,!uid&&!present?{'Set-Cookie':`atlas_presence=${token}; Path=/; HttpOnly; SameSite=Strict; Max-Age=86400${new URL(req.url).protocol==='https:'?'; Secure':''}`}:{});
  }
  const epoch=await progressEpoch();
