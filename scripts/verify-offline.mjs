@@ -23,6 +23,12 @@ function runtime(saved=null,blocked=false){
  vm.runInContext(script,context);return {run:s=>vm.runInContext(s,context),storage,key(key,extra={}){let prevented=false;listeners.get('keydown')?.({key,target:{closest:()=>null},preventDefault(){prevented=true},...extra});return prevented;}};
 }
 const r=runtime();
+const retired=data.retired[0];
+assert.equal(retired.moduleId,'unit3b');
+const old=runtime(JSON.stringify({saved:[retired.id],seen:{},session:{unit:'unit3b',mode:'exam',started:Date.now(),deadline:null,index:0,items:[{id:retired.id,options:[0,1,2,3],answer:null}]}}));
+assert.equal(old.run('state.saved[0]'),retired.id,'Earlier offline bookmarks are still available');
+assert.equal(old.run('state.session.items[0].id'),retired.id,'Earlier offline sessions still resume');
+assert.ok(!r.run("sample('unit3b',100)").some(q=>q.id===retired.id),'Retired questions stay out of new quizzes');
 for(const id of units){for(const count of [1,10,25,50,Math.min(100,data.courses.find(c=>c.id===id).bank.length)]){const questions=r.run(`sample('${id}',${count})`);assert.equal(questions.length,count);assert.equal(new Set(questions.map(x=>x.id)).size,count);assert.ok(questions.every(x=>new Set(x.options).size===4));const originals=data.courses.find(c=>c.id===id).bank;assert.ok(questions.filter(x=>originals.find(q=>q.id===x.id).math).length<=Math.floor(count/30));}}
 r.run("unit='unit3a'; startSession(101,'learn',0)");assert.equal(r.run('state.session'),null,'Hard max of 100');
 r.run("unit='unit3a'; startSession(50,'learn',0)");assert.equal(r.run('state.session.deadline-state.session.started'),3600000,'50 questions always use 60 minutes');

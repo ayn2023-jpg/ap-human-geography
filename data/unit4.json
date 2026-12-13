@@ -615,7 +615,7 @@
     "topic": "Government, cooperation & conflict",
     "sectionId": "power",
     "focus": "4-core-031",
-    "prompt": "In the diagram, which system is shown by Country B?",
+    "prompt": "What system of government does Country B have, based on the table?",
     "choices": [
       "Federal system",
       "International alliance",
@@ -916,7 +916,7 @@
     "topic": "Boundaries, state shapes & elections",
     "sectionId": "boundaries",
     "focus": "4-core-045",
-    "prompt": "How should the state with a projecting corridor in the diagram be classified?",
+    "prompt": "What shape best describes Territory B in the table?",
     "choices": [
       "Compact",
       "Perforated",
