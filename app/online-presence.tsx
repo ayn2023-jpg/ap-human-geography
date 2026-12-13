@@ -21,11 +21,11 @@ export default function OnlinePresence({userKey}:{userKey?:string}){
  },[open,userKey]);
 
  return <aside className="online-presence">
+  <button type="button" aria-expanded={open} aria-label={open?'Hide online list':'Show online list'} onClick={()=>setOpen(!open)}>{online?online.count+' online':'Online · —'}</button>
   {open&&<div className="online-panel">
    <strong>Active in the last 90 seconds</strong>
    {userKey?<>
     {online?.names.length?<ul>{online.names.map((name,index)=><li key={index}>{name}</li>)}</ul>:<p>No active profiles right now.</p>}</>:<p>Sign in to see who is online.</p>}
   </div>}
-  <button type="button" aria-expanded={open} aria-label={open?'Hide online list':'Show online list'} onClick={()=>setOpen(!open)}>{online?online.count+' online':'Online · —'}</button>
  </aside>;
 }
