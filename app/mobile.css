@@ -1,0 +1,35 @@
+.mobile-study-nav { display:none; }
+
+@media (max-width:760px) {
+ .main-content { padding-inline:max(14px,env(safe-area-inset-left)) max(14px,env(safe-area-inset-right)); }
+ .main-content:has(.mobile-study-nav) { padding-bottom:calc(76px + env(safe-area-inset-bottom)); }
+ .mobile-study-nav {
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); position:fixed;
+  inset:auto 0 0; z-index:28; border-top:1px solid #343448; background:#12141ff5;
+  padding:5px max(8px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));
+ }
+ .mobile-study-nav button {
+  display:grid; min-height:52px; place-content:center; justify-items:center;
+  gap:3px; padding:4px; border-radius:9px; color:#b4b8cc; font-size:12px;
+ }
+ .mobile-study-nav button[aria-current=page] { color:#f1eaff; background:#312746; }
+ .mobile-header>.icon-btn { width:44px; height:44px; }
+ .welcome-buttons .btn { min-height:48px; }
+ .preview-unit-picker button { flex:1 0 44px; }
+ .filter-row .segmented { display:flex; flex-wrap:wrap; }
+ .filter-row .segmented button { min-height:44px; }
+ .main-content :is(input,select,textarea) { font-size:16px; }
+ .quiz-layout,.question-card,.flashcard,.study-deck-controls { min-width:0; }
+ .question-card h1 { font-size:clamp(1.16rem,4.6vw,1.45rem); overflow-wrap:anywhere; }
+ .answers .answer { min-height:56px; font-size:1rem; line-height:1.45; overflow-wrap:anywhere; }
+ .question-actions [data-quiz-primary] { min-height:50px; font-size:1rem; }
+ .flashcard .flash-actions .btn { min-height:46px; }
+ .study-known-summary .btn { min-height:44px; }
+ .study-topic-filter { min-width:0; }
+ .study-topic-filter select { max-width:100%; }
+ .flashcard .qvisual,.question-card .qvisual { max-width:100%; }
+}
+@media (max-width:390px) {
+ .mobile-study-nav button { font-size:11px; }
+ .flashcard:not(.flash-stage .flashcard) .flash-actions .quiet span { display:none; }
+}

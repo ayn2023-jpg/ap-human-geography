@@ -8,6 +8,7 @@ import "./experience.css";
 import "./ui-polish.css";
 import "./study-assistant.css";
 import "./study-flashcards.css";
+import "./mobile.css";
 
 export const metadata: Metadata = {
   title: "Atlas · AP Human Geography",
