@@ -20,7 +20,7 @@ export default async function ToolsPage({searchParams}:{searchParams:Promise<{un
   progressEpoch(),query('SELECT question_id AS id FROM bookmarks WHERE user_id=? AND module_id=?',user.userId,course.id)
  ]):[null,[]];
  const studyKey=user&&epoch?'atlas-study-place-v1:'+user.userId+':'+epoch.id:'atlas-study-place-v1:guest';
- return <main className="tools-page atlas-centered-page" data-unit-theme={course.id}>
+ return <main className="tools-page atlas-centered-page">
   <header className="tools-nav">
    <a className="btn quiet" href="/"><ArrowLeft size={17}/>Back to Atlas</a>
    <div className="tools-nav-actions"><MusicButton/><a href="/settings" className="btn quiet" aria-label="Settings"><Settings2 size={19}/></a></div>

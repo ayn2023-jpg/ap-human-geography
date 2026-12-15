@@ -39,7 +39,7 @@ export default function Leaderboard({courses,selectedUnit,onSelectUnit,count,onS
     <button type="button" className="btn secondary" aria-pressed={untimed} disabled={!fullAvailable} onClick={()=>onSelectCount(100)}>100 questions · untimed</button>
     {!fullAvailable&&<small>{course.code} has {course.count} questions available.</small>}
    </div>
-   <section className={'board-hero '+course.color}>
+   <section className="board-hero">
     <div className="board-hero-copy"><span className="eyebrow"><Trophy size={14}/>{course.code} LEADERBOARD</span><h2>{course.title}</h2><p>Complete <b>{size} questions</b> in <b>Study or Test</b>. {untimed?'Take as long as you need.':'Finish within the fixed time limit.'}</p><div className="board-hero-chips"><span><Check size={13}/>Study hints allowed</span><span><Users size={13}/>Best result per student</span><span><Clock3 size={13}/>{untimed?'Ranked by score':'Time breaks score ties'}</span></div></div>
     <button className="btn primary board-start" onClick={()=>start('learn')}>Start {size}-question challenge<ArrowRight size={17}/></button>
    </section>
