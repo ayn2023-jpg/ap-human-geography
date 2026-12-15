@@ -17,6 +17,7 @@ type Props = {
  known?:boolean;
  onKnown?:()=>void;
  reviewOnly?:boolean;
+ unlearnedOnly?:boolean;
  busy:boolean;
  error:string;
  onSelect:(position:number)=>void;
@@ -25,7 +26,7 @@ type Props = {
  onReview?:()=>void;
 };
 
-export default function StudyFlashcards({question,position,total,unitLabel,flipped,saved,marked,known,onKnown,reviewOnly,busy,error,onSelect,onFlip,onSave,onReview}:Props){
+export default function StudyFlashcards({question,position,total,unitLabel,flipped,saved,marked,known,onKnown,reviewOnly,unlearnedOnly,busy,error,onSelect,onFlip,onSave,onReview}:Props){
  const [expanded,setExpanded]=useState(false);
  const [inlineHeight,setInlineHeight]=useState(0);
  const dialog=useRef<HTMLDialogElement>(null);
@@ -35,6 +36,7 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
  const launch=useRef<HTMLButtonElement>(null);
  const returnFocus=useRef(false);
  const focusNewCard=useRef(false);
+ const focusRevealedCard=useRef(false);
  const stageTitle=useId(),cardTitle=useId(),faceId=useId();
 
  useLayoutEffect(()=>{
@@ -64,6 +66,13 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
   heading.current?.focus({preventScroll:true});
  },[position,question.id,expanded]);
 
+ useLayoutEffect(()=>{
+  if(!focusRevealedCard.current)return;
+  focusRevealedCard.current=false;
+  if(expanded&&scroll.current)scroll.current.scrollTop=0;
+  heading.current?.focus({preventScroll:true});
+ },[flipped,expanded]);
+
  function open(){
   setInlineHeight(card.current?.getBoundingClientRect().height??0);
   returnFocus.current=true;
@@ -81,10 +90,7 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
  }
 
  function flip(){
-  if(expanded){
-   if(scroll.current)scroll.current.scrollTop=0;
-   heading.current?.focus({preventScroll:true});
-  }
+  focusRevealedCard.current=true;
   onFlip();
  }
 
@@ -103,7 +109,7 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
   }
  }
 
- const flashcard=<article className="flashcard" ref={card} aria-labelledby={cardTitle} onKeyDown={expanded?undefined:shortcut}>
+ const flashcard=<article className="flashcard atlas-flashcard" ref={card} aria-labelledby={cardTitle} onKeyDown={expanded?undefined:shortcut}>
   <div className="question-meta flashcard-meta">
    <span className="flash-topic">{question.topic}</span>
    <label className="flashcard-jump">
@@ -113,8 +119,8 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
     </select>
    </label>
    <div className="flashcard-tools">
-    {onSave&&<button type="button" className="btn quiet library-save" disabled={busy} aria-pressed={!!saved} onClick={onSave}>
-     <Bookmark size={16}/>{saved?'Saved':'Save for later'}
+    {onSave&&<button type="button" className="btn secondary library-save" disabled={busy} aria-pressed={!!saved} aria-label={saved?'Remove from saved cards':'Save for later'} onClick={onSave}>
+     <Bookmark size={16}/><span>{saved?'Saved':'Save'}</span>
     </button>}
     {!expanded&&<button ref={launch} type="button" className="btn flash-expand" aria-haspopup="dialog" onClick={open}>
      <Maximize size={16}/>Full screen
@@ -124,15 +130,15 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
     <i style={{width:`${100*(position+1)/total}%`}}/>
    </div>
   </div>
-  <div className="flash-scroll" ref={scroll} id={faceId} role={expanded?'region':undefined} aria-label={expanded?'Flashcard content':undefined}>
+  <div className="flash-scroll" ref={scroll} id={faceId} role={expanded?'region':undefined} aria-label={expanded?'Flashcard content':undefined} tabIndex={expanded?0:undefined}>
    <div className={'flash-content '+(flipped?'flipped':'')} key={question.id}>
-    <div className="eyebrow">{flipped?'ANSWER':'RECALL'}</div>
+    <div className="flash-face-label">{flipped?'Answer':'Question'}</div>
     <h2 ref={heading} id={cardTitle} tabIndex={-1}>{flipped?question.choices[question.answer]:question.studyPrompt||question.prompt}</h2>
     {!flipped&&<Visual q={question}/>}
     {flipped&&<>
      <p>{question.explanation}</p>
      <div className="flash-recall-actions">
-     {onKnown&&<button type="button" className="btn secondary" aria-pressed={!!known} onClick={onKnown}><Check size={16}/>{known?'Marked known':'Mark known'}</button>}
+     {onKnown&&<button type="button" className="btn secondary" aria-pressed={!!known} onClick={()=>{if(unlearnedOnly&&!known)focusNewCard.current=true;onKnown();}}><Check size={16}/>{known?'Marked known':'Mark known'}</button>}
      {onReview&&<button type="button" className="btn flash-review-mark" aria-label="Review this card again" aria-pressed={!!marked}
       onClick={()=>{if(reviewOnly&&marked)focusNewCard.current=true;onReview();}}>
       {marked?<Check size={16}/>:<Flag size={16}/>}

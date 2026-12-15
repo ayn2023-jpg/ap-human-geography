@@ -41,8 +41,12 @@ export default function PracticeTools({title,unit,studyKey,questions,terms,saved
  },[query,terms]);
 
  return <>
-  <div className="tools-picker" role="group" aria-label="Study tools">{tools.map(({id,label,Icon})=><button key={id} className="btn secondary" type="button" onClick={()=>setActive(id)} aria-pressed={active===id}><Icon size={17}/>{label}</button>)}</div>
-  {active==='cards'&&<StudyDeck title={title} unit={unit} studyKey={studyKey} questions={questions} savedIds={savedIds}/>}
+  <div className="tools-picker" role="group" aria-label="Study tools">
+   {tools.map(({id,label,Icon})=><button key={id} className={'btn '+(active===id?'primary':'quiet')} type="button" onClick={()=>setActive(id)} aria-pressed={active===id}><Icon size={17} aria-hidden="true"/>{label}</button>)}
+  </div>
+  <div hidden={active!=='cards'}>
+   <StudyDeck title={title} unit={unit} studyKey={studyKey} questions={questions} savedIds={savedIds}/>
+  </div>
   {active==='terms'&&<section className="tools-panel tools-glossary">
    <div className="tools-panel-heading"><div><h2>{title} glossary</h2><p aria-live="polite">{matches.length} {matches.length===1?'term':'terms'}</p></div><button type="button" className="btn secondary" onClick={()=>window.print()} disabled={!matches.length}><Printer size={16}/>Print glossary</button></div>
    <label className="search tools-search"><Search size={16}/><input type="search" aria-label="Search vocabulary" placeholder="Search vocabulary" value={query} onChange={event=>setQuery(event.target.value)}/></label>

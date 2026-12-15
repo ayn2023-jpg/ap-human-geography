@@ -1,5 +1,5 @@
 'use client';
-import {createContext,useContext,useEffect,useId,useState,type ReactNode} from 'react';
+import {createContext,useContext,useEffect,useId,useRef,useState,type ReactNode} from 'react';
 import {ChevronRight,Info,Users} from 'lucide-react';
 import Avatar from './avatar';
 
@@ -42,18 +42,27 @@ export function PresenceProvider({children}:{children:ReactNode}){
 }
 export default function OnlinePresence(){
  const panelId=useId();
+ const root=useRef<HTMLElement>(null),trigger=useRef<HTMLButtonElement>(null);
  const [open,setOpen]=useState(false),[showAll,setShowAll]=useState(false),[page,setPage]=useState(0);
  const count=useContext(OnlineCount);
  const directory=usePresenceRequest<Directory>(open?`/api/presence/directory?show=${showAll?'all':'online'}&page=${page}`:null);
  const error=directory.value===null;
- return <aside className="online-presence">
-  <button type="button" className="presence-toggle" aria-expanded={open} aria-controls={open?panelId:undefined} onClick={()=>setOpen(!open)}>
+ useEffect(()=>{
+  if(!open)return;
+  function dismiss(event:PointerEvent){
+   if(event.target instanceof Node&&!root.current?.contains(event.target))setOpen(false);
+  }
+  document.addEventListener('pointerdown',dismiss);
+  return()=>document.removeEventListener('pointerdown',dismiss);
+ },[open]);
+ return <aside className="online-presence" ref={root} onKeyDown={event=>{
+  if(event.key==='Escape'&&open){event.stopPropagation();setOpen(false);trigger.current?.focus();}
+ }}>
+  <button type="button" ref={trigger} className="presence-toggle" aria-expanded={open} aria-controls={open?panelId:undefined} onClick={()=>setOpen(!open)}>
    <span className={'presence-dot '+(count!==undefined?'is-live':'')} aria-hidden="true"/>
    <span>{count!==undefined?`${count} online`:'Online · —'}</span><Info size={14} aria-hidden="true"/>
   </button>
-  {open&&<section id={panelId} className="online-panel" aria-label="Atlas community" onKeyDown={event=>{
-   if(event.key==='Escape')setOpen(false);
-  }}>
+  {open&&<section id={panelId} className="online-panel" aria-label="Atlas community">
     <div className="presence-heading"><Users size={18}/><h2>People on Atlas</h2></div>
     <p className="presence-note">Open tabs check in automatically. Guests count anonymously.</p>
     <div className="presence-filters" role="group" aria-label="Filter profiles">

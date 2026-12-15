@@ -25,19 +25,23 @@ export default async function ToolsPage({searchParams}:{searchParams:Promise<{un
    <a className="btn quiet" href="/"><ArrowLeft size={17}/>Back to Atlas</a>
    <div className="tools-nav-actions"><MusicButton/><a href="/settings" className="btn quiet" aria-label="Settings"><Settings2 size={19}/></a></div>
   </header>
-  <section className="tools-hero">
-   <p className="eyebrow tools-active-unit">{course.code} · {course.title}</p>
-   <h1>Study Tools</h1>
-   <p>Review flashcards, look up key terms, or work through population formulas.</p>
-  </section>
-  <nav aria-label="Study tools by unit" className="tools-units">
-   {COURSES.map(item=>{const Icon=courseIcon(item.icon);return <a key={item.id} className={'course-tone '+item.color} href={'/tools?unit='+item.id} aria-current={item.id===course.id?'page':undefined} aria-label={item.code+' '+item.title}>
-    <Icon size={19}/><span><small>{item.code.replace('UNIT','Unit')}</small><span className="tool-unit-title">{item.title}</span></span>
-   </a>;})}
-  </nav>
-  <PracticeTools key={course.id} title={course.title} unit={course.id} studyKey={studyKey} questions={collection.questions}
-   terms={collection.terms} savedIds={user?saved.map(row=>String(row.id)):undefined}/>
-  {collection.curriculum&&<section className="tools-sources">
+  <div className="tools-workspace">
+   <aside className="tools-courses" aria-label="Courses">
+    <p className="tools-rail-label">Courses</p>
+    <nav aria-label="Study tools by unit" className="tools-units">
+     {COURSES.map(item=>{const Icon=courseIcon(item.icon);return <a key={item.id} className={'course-tone '+item.color} href={'/tools?unit='+item.id} aria-current={item.id===course.id?'page':undefined} aria-label={item.code+' '+item.title}>
+      <Icon size={18} aria-hidden="true"/><span><small>{item.code.replace('UNIT','Unit')}</small><span className="tool-unit-title">{item.title}</span></span>
+     </a>;})}
+    </nav>
+   </aside>
+   <div className="tools-main">
+    <header className="tools-heading">
+     <p>Study Tools / {course.code.replace('UNIT','Unit')}</p>
+     <h1>{course.title}</h1>
+    </header>
+    <PracticeTools key={course.id} title={course.title} unit={course.id} studyKey={studyKey} questions={collection.questions}
+     terms={collection.terms} savedIds={user?saved.map(row=>String(row.id)):undefined}/>
+    {collection.curriculum&&<section className="tools-sources">
    <h2>Class review</h2>
    <p>{collection.curriculum.summary}</p>
    <details className="tools-review-topics"><summary>Topics to know<ChevronRight size={16}/></summary>
@@ -52,6 +56,8 @@ export default async function ToolsPage({searchParams}:{searchParams:Promise<{un
    {course.id==='unit2'&&<details className="tools-review-topics"><summary>Class diagrams<ChevronRight size={16}/></summary>
     <div className="tools-diagrams">{[['class-dtm.jpg','Demographic transition model'],['class-pyramids.jpg','Population pyramids'],['class-zelinsky.jpg','Zelinsky migration model']].map(([src,title])=><details key={src}><summary>{title}</summary><img loading="lazy" src={'/figures/'+src} alt={title+' from the class slides'}/></details>)}</div>
    </details>}
-  </section>}
+    </section>}
+   </div>
+  </div>
  </main>;
 }

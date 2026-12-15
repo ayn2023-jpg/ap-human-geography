@@ -1,56 +1,184 @@
 'use client';
+
 import {useEffect,useRef,useState} from 'react';
-import {ArrowRight,BookOpen,Check,ChevronRight,Clock3,LoaderCircle,Medal,RotateCcw,ShieldCheck,Target,Trophy,Users} from 'lucide-react';
-import {type BoardCount,FULL_CHALLENGE_QUESTION_COUNT,LEADERBOARD_QUESTION_COUNT} from '../lib/leaderboard-rules';
+import {ArrowDown,ArrowRight,BookOpen,ChevronDown,Clock3,RotateCcw,Search,ShieldCheck,Target,Trophy} from 'lucide-react';
+import {type BoardCount,FULL_CHALLENGE_QUESTION_COUNT,LEADERBOARD_QUESTION_COUNT,LEADERBOARD_TIME_MINUTES} from '../lib/leaderboard-rules';
 import Avatar from './avatar';
 import {courseIcon} from './course-icon';
+import './leaderboard-redesign.css';
+
+type Mode='learn'|'exam';
+type Course={id:string;code:string;title:string;color:string;icon:string;count:number};
+type BoardRow={rank:number;name:string;avatar:number;photoUrl?:string|null;mode:Mode;correct:number;elapsedMs:number;isYou:boolean|number};
+type BoardData={moduleId:string;questionCount:BoardCount;totalEntries:number;rows:BoardRow[];myEntry:BoardRow|null};
+type Props={courses:Course[];selectedUnit:string;onSelectUnit:(id:string)=>void;count:BoardCount;onSelectCount:(count:BoardCount)=>void;onStart:(course:Course,mode:Mode,count:BoardCount)=>void};
+
+const modes=[{id:'all',label:'All'},{id:'learn',label:'Study'},{id:'exam',label:'Test'}] as const;
+const score=(correct:number,total:number)=>Math.round(correct/total*100)+'%';
 const duration=(ms:number)=>`${Math.floor(ms/60000)}:${String(Math.floor(ms/1000)%60).padStart(2,'0')}`;
-type Props={courses:any[];selectedUnit:string;onSelectUnit:(id:string)=>void;count:BoardCount;onSelectCount:(count:BoardCount)=>void;onStart:(course:any,mode:string,count:BoardCount)=>void};
+
+function Standings({board,size,title}:{board:BoardData;size:BoardCount;title:string}){
+ const [search,setSearch]=useState('');
+ const [mode,setMode]=useState<(typeof modes)[number]['id']>('all');
+ const ownRow=useRef<HTMLTableRowElement>(null);
+ if(!board.rows.length)
+  return <div className="atlas-rank-empty"><Trophy aria-hidden="true" size={24}/><h3>No ranked scores yet</h3><p>Complete a ranked Study or Test session to earn the first spot.</p></div>;
+
+ const needle=search.trim().toLocaleLowerCase();
+ const rows=board.rows.filter(row=>(mode==='all'||row.mode===mode)&&row.name.toLocaleLowerCase().includes(needle));
+ const filtered=!!needle||mode!=='all';
+ return <>
+  <div className="atlas-rank-filters">
+   <label className="atlas-rank-search">
+    <Search size={17} aria-hidden="true"/>
+    <input type="search" placeholder="Find a student" aria-label="Find a student in the standings" value={search} onChange={event=>setSearch(event.target.value)}/>
+   </label>
+   <div className="atlas-rank-segments" role="group" aria-label="Filter by quiz mode">
+    {modes.map(item=><button type="button" key={item.id} aria-pressed={mode===item.id} onClick={()=>setMode(item.id)}>{item.label}</button>)}
+   </div>
+   {rows.some(row=>row.isYou)&&<button type="button" className="atlas-rank-link" onClick={()=>ownRow.current?.focus()}><ArrowDown size={16} aria-hidden="true"/>My row</button>}
+  </div>
+  <p className="sr-only" role="status">{filtered?`${rows.length} matching ${rows.length===1?'student':'students'}`:`${rows.length} students in the standings`}</p>
+  {!rows.length?<div className="atlas-rank-empty">
+   <Search aria-hidden="true" size={24}/><h3>No matching students</h3>
+   <button type="button" className="atlas-rank-control" onClick={()=>{setMode('all');setSearch('');}}>Clear filters</button>
+  </div>:<table className="atlas-rank-table">
+   <caption className="sr-only">{title} standings for the {size}-question challenge</caption>
+   <thead><tr>
+    <th scope="col">Rank</th><th scope="col">Student</th><th scope="col" className="atlas-rank-mode-col">Mode</th>
+    <th scope="col" className="atlas-rank-numeric">Score</th><th scope="col" className="atlas-rank-numeric atlas-rank-time-col">Time</th>
+   </tr></thead>
+   <tbody>{rows.map(row=>{
+    const modeLabel=row.mode==='exam'?'Test':'Study';
+    return <tr key={row.rank} data-own-row={row.isYou?'true':undefined} tabIndex={row.isYou?-1:undefined} ref={row.isYou?ownRow:undefined}>
+     <td className="atlas-rank-place">{row.rank}</td>
+     <td><div className="atlas-rank-student">
+      <Avatar avatar={row.avatar} photoUrl={row.photoUrl} className="atlas-rank-avatar"/>
+      <div><strong>{row.name}{!!row.isYou&&<span className="atlas-rank-you">You</span>}</strong><small className="atlas-rank-mobile">{modeLabel}</small></div>
+     </div></td>
+     <td className="atlas-rank-mode-col">{modeLabel}</td>
+     <td className="atlas-rank-numeric"><strong>{score(row.correct,size)}</strong>
+      <small>{row.correct}/{size} correct</small>
+      <small className="atlas-rank-mobile">{duration(row.elapsedMs)} elapsed</small>
+     </td>
+     <td className="atlas-rank-numeric atlas-rank-time-col">{duration(row.elapsedMs)}</td>
+    </tr>;
+   })}</tbody>
+  </table>}
+  {board.totalEntries>board.rows.length&&<p className="atlas-rank-list-note">The top {board.rows.length} of {board.totalEntries} students are available to browse.</p>}
+ </>;
+}
+
 export default function Leaderboard({courses,selectedUnit,onSelectUnit,count,onSelectCount,onStart}:Props){
- const [board,setBoard]=useState<any>(null),[loading,setLoading]=useState(true),[error,setError]=useState(''),[revision,setRevision]=useState(0);
- const request=useRef(0);
- const course=courses.find(c=>c.id===selectedUnit)||courses[0];
+ const [boards,setBoards]=useState<Record<string,BoardData>>({});
+ const [settled,setSettled]=useState<{key:string;revision:number;error?:string}>();
+ const [revision,setRevision]=useState(0);
+ const course=courses.find(item=>item.id===selectedUnit)??courses[0];
+ const courseId=course?.id;
  const fullAvailable=(course?.count??0)>=FULL_CHALLENGE_QUESTION_COUNT;
  const size=fullAvailable?count:LEADERBOARD_QUESTION_COUNT;
- const untimed=size===FULL_CHALLENGE_QUESTION_COUNT;
+ const timed=size===LEADERBOARD_QUESTION_COUNT;
+ const boardKey=`${courseId}:${size}`;
+ const active=boards[boardKey];
+ const loading=settled?.key!==boardKey||settled.revision!==revision;
+ const error=loading?undefined:settled.error;
+ const myEntry=active?.myEntry;
+
  useEffect(()=>{
-  if(!course)return;
-  const controller=new AbortController(),token=++request.current;
-  setLoading(true);setError('');
-  fetch('/api/leaderboard?unit='+encodeURIComponent(course.id)+'&count='+size,{credentials:'same-origin',cache:'no-store',signal:controller.signal})
-   .then(async r=>{const body:any=await r.json();if(!r.ok)throw Error(body.error||'Could not load this leaderboard.');return body;})
-   .then(data=>{if(token===request.current)setBoard(data);})
-   .catch(e=>{if(!controller.signal.aborted&&token===request.current)setError(e.message);})
-   .finally(()=>{if(!controller.signal.aborted&&token===request.current)setLoading(false);});
+  if(!courseId)return;
+  const controller=new AbortController();
+  async function fetchBoard(unit:string){
+   try{
+    const response=await fetch('/api/leaderboard?'+new URLSearchParams({unit,count:String(size)}),{
+     credentials:'same-origin',cache:'no-store',signal:controller.signal,
+    });
+    const data=await response.json() as BoardData|{error?:string}|null;
+    if(!response.ok){
+     const message=data&&'error' in data?data.error:null;
+     throw new Error(message||'Could not load this leaderboard.');
+    }
+    if(!data||!('rows' in data)||!Array.isArray(data.rows)||data.moduleId!==unit||data.questionCount!==size)
+     throw new Error('The leaderboard response was incomplete.');
+    if(controller.signal.aborted)return;
+    setBoards(previous=>({...previous,[boardKey]:data}));
+    setSettled({key:boardKey,revision});
+   }catch(problem){
+    if(!controller.signal.aborted)setSettled({key:boardKey,revision,error:problem instanceof Error?problem.message:'Could not load this leaderboard.'});
+   }
+  }
+  void fetchBoard(courseId);
   return()=>controller.abort();
- },[course?.id,size,revision]);
+ },[boardKey,courseId,revision,size]);
+
  if(!course)return null;
- const active=board?.moduleId===course.id&&board.questionCount===size?board:null,rows=active?.rows||[],mine=active?.myEntry;
- const pending=loading||!active&&!error;
- const start=(mode:string)=>onStart(course,mode,size);
- return <section className="leaderboard-page page-enter">
-  <div className="page-title"><div><h1>Leaderboards</h1><p>Compare your best ranked Study or Test sessions by unit.</p></div><div className="leader-cup"><Trophy size={38}/></div></div>
-  <div className="board-course-tabs" role="tablist" aria-label="Quiz leaderboards">
-   {courses.map((c,index)=>{const Icon=courseIcon(c.icon);return <button key={c.id} role="tab" id={'board-tab-'+c.id} tabIndex={course.id===c.id?0:-1} aria-selected={course.id===c.id} aria-controls="course-leaderboard" className={`${c.color} ${course.id===c.id?'selected':''}`} onClick={()=>onSelectUnit(c.id)} onKeyDown={e=>{const next=e.key==='ArrowRight'?(index+1)%courses.length:e.key==='ArrowLeft'?(index-1+courses.length)%courses.length:e.key==='Home'?0:e.key==='End'?courses.length-1:null;if(next!==null){e.preventDefault();onSelectUnit(courses[next].id);document.getElementById('board-tab-'+courses[next].id)?.focus();}}}><span className="board-tab-icon"><Icon size={21}/></span><span><small>{c.code}</small><b>{c.title}</b></span><ChevronRight size={17}/></button>;})}
+ const refresh=()=>setRevision(value=>value+1);
+ return <section className="atlas-rank" aria-labelledby="atlas-rank-heading">
+  <header className="atlas-rank-header">
+   <span className="atlas-rank-header-icon"><Trophy size={23} aria-hidden="true"/></span>
+   <div><h1 id="atlas-rank-heading">Leaderboards</h1><p>Compare the best score from each student, by unit.</p></div>
+  </header>
+
+  <div className="atlas-rank-tabs" role="tablist" aria-label="Unit leaderboards">
+   {courses.map((item,index)=>{
+    const Icon=courseIcon(item.icon);
+    const selected=course.id===item.id;
+    return <button type="button" key={item.id} role="tab" id={'rank-unit-'+item.id} tabIndex={selected?0:-1}
+     aria-label={item.code+' '+item.title} aria-selected={selected} aria-controls="atlas-rank-unit"
+     onClick={()=>onSelectUnit(item.id)} onKeyDown={event=>{
+      const next=event.key==='ArrowRight'?(index+1)%courses.length:event.key==='ArrowLeft'?(index-1+courses.length)%courses.length:event.key==='Home'?0:event.key==='End'?courses.length-1:null;
+      if(next===null)return;
+      event.preventDefault();
+      onSelectUnit(courses[next].id);
+      document.getElementById('rank-unit-'+courses[next].id)?.focus();
+     }}>
+     <span className={'atlas-rank-unit-icon course-tone '+item.color}><Icon size={17} aria-hidden="true"/></span>
+     <span>{item.code.replace('UNIT','Unit')}</span>
+    </button>;
+   })}
   </div>
-  <div id="course-leaderboard" role="tabpanel" aria-labelledby={'board-tab-'+course.id}>
-   <div className="board-format-picker" role="group" aria-label="Leaderboard length">
-    <button type="button" className="btn secondary" aria-pressed={!untimed} onClick={()=>onSelectCount(50)}>50 questions</button>
-    <button type="button" className="btn secondary" aria-pressed={untimed} disabled={!fullAvailable} onClick={()=>onSelectCount(100)}>100 questions · untimed</button>
-    {!fullAvailable&&<small>{course.code} has {course.count} questions available.</small>}
-   </div>
-   <section className="board-hero">
-    <div className="board-hero-copy"><span className="eyebrow"><Trophy size={14}/>{course.code} LEADERBOARD</span><h2>{course.title}</h2><p>Complete <b>{size} questions</b> in <b>Study or Test</b>. {untimed?'Take as long as you need.':'Finish within the fixed time limit.'}</p><div className="board-hero-chips"><span><Check size={13}/>Study hints allowed</span><span><Users size={13}/>Best result per student</span><span><Clock3 size={13}/>{untimed?'Ranked by score':'Time breaks score ties'}</span></div></div>
-    <button className="btn primary board-start" onClick={()=>start('learn')}>Start {size}-question challenge<ArrowRight size={17}/></button>
+
+  <div id="atlas-rank-unit" className="atlas-rank-unit" role="tabpanel" aria-labelledby={'rank-unit-'+course.id}>
+   <section className="atlas-rank-overview" aria-labelledby="atlas-rank-course">
+    <div className="atlas-rank-challenge">
+     <h2 id="atlas-rank-course">{course.title}</h2>
+     <div className="atlas-rank-segments atlas-rank-format" role="group" aria-label="Challenge format">
+      <button type="button" aria-pressed={timed} onClick={()=>onSelectCount(LEADERBOARD_QUESTION_COUNT)}>50 questions</button>
+      {fullAvailable&&<button type="button" aria-pressed={!timed} onClick={()=>onSelectCount(FULL_CHALLENGE_QUESTION_COUNT)}>100 questions</button>}
+     </div>
+     <p className="atlas-rank-limit"><Clock3 size={15} aria-hidden="true"/>{timed?`${LEADERBOARD_TIME_MINUTES}-minute time limit`:'Untimed challenge'}</p>
+     <div className="atlas-rank-start">
+      <button type="button" className="atlas-rank-control atlas-rank-primary" onClick={()=>onStart(course,'learn',size)}><BookOpen size={17} aria-hidden="true"/>Start Study<ArrowRight size={16} aria-hidden="true"/></button>
+      <button type="button" className="atlas-rank-control" onClick={()=>onStart(course,'exam',size)}><Target size={17} aria-hidden="true"/>Start Test</button>
+     </div>
+    </div>
+    <div className="atlas-rank-personal">
+     <h3>Your standing</h3>
+     <dl>
+      <div><dt>Rank</dt><dd>{myEntry?'#'+myEntry.rank:'—'}</dd></div>
+      <div><dt>Best score</dt><dd>{myEntry?score(myEntry.correct,size):'—'}</dd></div>
+     </dl>
+     <p>{myEntry?`${myEntry.correct}/${size} correct · ${duration(myEntry.elapsedMs)} elapsed`:active?'Complete a ranked session to see your standing.':loading?'Loading your standing…':'Your standing is unavailable.'}</p>
+    </div>
    </section>
-   <div className="board-metrics"><div><span><Users size={16}/>On this board</span><strong>{pending?'—':active?.totalEntries||0}<small>{active?.totalEntries===1?'student':'students'}</small></strong></div><div><span><Medal size={16}/>Your rank</span><strong>{pending?'—':mine?'#'+mine.rank:'—'}<small>{mine?'personal best':'ready when you are'}</small></strong></div><div><span><Target size={16}/>Your best score</span><strong>{pending?'—':mine?Math.round(mine.correct/size*100)+'%':'—'}<small>{mine?`${mine.correct}/${size}${untimed?'':' · '+duration(mine.elapsedMs)}`:'complete a ranked session'}</small></strong></div></div>
-   <div className="board-list-heading"><div><h2>The standings</h2><span>{course.code} ONLY · {size} QUESTIONS · STUDY + TEST</span></div><button className="btn quiet" disabled={loading} onClick={()=>setRevision(n=>n+1)}><RotateCcw size={15} className={loading?'spin':''}/>Refresh</button></div>
-   {error?<div className="board-error" role="alert"><p>{error}</p><button className="btn secondary" onClick={()=>setRevision(n=>n+1)}>Try again<RotateCcw size={15}/></button></div>:pending?<div className="board-loading" role="status"><LoaderCircle className="spin" size={22}/><p>Loading {course.code} standings…</p></div>:rows.length?<>
-    <div className="board-podium">{rows.slice(0,3).map((r:any)=><article key={r.rank} className={'podium-card position-'+r.rank+(r.isYou?' is-you':'')}><span className="podium-position"><Medal size={15}/>#{r.rank}</span><Avatar avatar={r.avatar} photoUrl={r.photoUrl}/><b>{r.name}{!!r.isYou&&<small>You</small>}</b><strong>{Math.round(r.correct/size*100)}<small>%</small></strong><span className="podium-time">{r.mode==='exam'?'Test':'Study'}{!untimed&&' · '+duration(r.elapsedMs)}</span></article>)}</div>
-    <div className="leader-table table-scroll"><table><caption className="sr-only">{course.title} leaderboard. Results from complete {size}-question Study and Test sessions.</caption><thead><tr><th scope="col">RANK</th><th scope="col">STUDENT</th><th scope="col">MODE</th><th scope="col">SCORE</th>{!untimed&&<th scope="col">TIME</th>}</tr></thead><tbody>{rows.map((r:any)=><tr key={r.rank} className={r.isYou?'your-row':''}><td className={'rank rank-'+(r.rank-1)}>{String(r.rank).padStart(2,'0')}</td><td><div className="leader-name"><Avatar avatar={r.avatar} photoUrl={r.photoUrl}/><b>{r.name}{!!r.isYou&&<span className="you-label">YOU</span>}</b></div></td><td><span className={'mode-pill '+(r.mode==='exam'?'test':'study')}>{r.mode==='exam'?<Target size={12}/>:<BookOpen size={12}/>} {r.mode==='exam'?'Test':'Study'}</span></td><td><b>{Math.round(r.correct/size*100)}%</b><small>{r.correct}/{size} correct</small></td>{!untimed&&<td><b>{duration(r.elapsedMs)}</b><small>{(r.elapsedMs/(size*1000)).toFixed(1)} sec / question</small></td>}</tr>)}</tbody></table></div>
-    <p className="board-footnote">Showing {active.totalEntries===1?'1 student':`the top ${Math.min(active.totalEntries,100)} students`}. Each student appears once. Complete challenges appear on this board.</p>
-   </>:<div className="board-empty"><div className="empty-medal"><Trophy size={33}/></div><span className="eyebrow">{course.code} · A FRESH START</span><h2>Set the first score.</h2><p>This quiz’s leaderboard is ready. Complete a {size}-question challenge in either mode to earn a spot.</p><div className="button-row"><button className="btn primary" onClick={()=>start('learn')}><BookOpen size={17}/>{size} questions · Study<ArrowRight size={16}/></button><button className="btn secondary" onClick={()=>start('exam')}><Target size={17}/>{size} questions · Test</button></div></div>}
-   <details className="board-rules"><summary><ShieldCheck size={17}/>How to qualify & how ranking works<ChevronRight size={16}/></summary><div><ol><li>Sign in and choose <b>{size} questions</b> from this quiz. {untimed?'There is no time limit.':'The fixed 60-minute timer starts when you begin.'}</li><li>Use <b>Study or Test</b> mode. Study hints and explanations are allowed.</li><li>Answer all {size} questions to qualify. Your final answer finishes the session automatically.{!untimed&&' The timer keeps running if you leave.'}</li></ol><p>Your highest score is your best result. {untimed?'Equal scores are listed in completion order.':'Faster total time breaks a score tie.'} Each quiz has its own ranks; adding a course creates a separate board automatically.</p><p className="muted">Your chosen name, avatar, mode, and score appear here. {!untimed&&'Your completion time is also shown. '} Your private bookmarks and study history stay private.</p></div></details>
+
+   <section className="atlas-rank-standings" aria-labelledby="atlas-rank-list" aria-busy={loading&&!active}>
+    <header className="atlas-rank-list-header">
+     <div><h2 id="atlas-rank-list">Standings</h2>{active&&<p>{active.totalEntries} ranked {active.totalEntries===1?'student':'students'}</p>}</div>
+     <button type="button" className="atlas-rank-link" disabled={loading} onClick={refresh}><RotateCcw size={16} aria-hidden="true"/>{loading?'Refreshing…':'Refresh'}</button>
+    </header>
+    {error&&<div className="atlas-rank-error" role="alert"><p>{error}</p><button type="button" className="atlas-rank-link" onClick={refresh}>Try again</button></div>}
+    {active?<Standings key={boardKey} board={active} title={course.title} size={size}/>
+     :loading&&<div className="atlas-rank-empty" role="status">Loading standings…</div>}
+   </section>
+
+   <details className="atlas-rank-rules">
+    <summary><ShieldCheck size={18} aria-hidden="true"/>How ranking works<ChevronDown size={16} aria-hidden="true"/></summary>
+    <div>
+     <p>Finish all {size} questions in Study or Test mode to qualify. Hints and explanations are available in Study mode. {timed?'The timer keeps running if you leave.':'Take as long as you need.'}</p>
+     <p>Your highest score counts. {timed?'The faster total time breaks score ties.':'Tied scores are listed in completion order.'}</p>
+     <p>The board shows your display name, avatar, mode, score, and elapsed time.</p>
+    </div>
+   </details>
   </div>
  </section>;
 }

@@ -1,0 +1,182 @@
+.atlas-rank {
+ --rank-surface:#17151d;
+ --rank-inset:#100e15;
+ --rank-raised:#211c2c;
+ --rank-border:#35303f;
+ --rank-ink:#f4f0fa;
+ --rank-muted:#b6aec3;
+ --rank-accent:#c6aaf7;
+ --rank-fill:#6741a9;
+ display:grid;
+ align-content:start;
+ gap:20px;
+ color:var(--rank-ink);
+ min-inline-size:0;
+ container:atlas-rank / inline-size;
+}
+
+.atlas-rank-header { display:flex; align-items:center; gap:14px; }
+.atlas-rank-header-icon {
+ display:grid; place-items:center; flex:0 0 46px; block-size:46px;
+ border:1px solid #543c70; border-radius:12px; background:#2b1d40; color:var(--rank-accent);
+}
+.atlas-rank-header h1 { font-size:clamp(1.65rem,4cqw,2.55rem); line-height:1.12; letter-spacing:-.035em; }
+.atlas-rank-header p { margin-block-start:5px; color:var(--rank-muted); font-size:.875rem; line-height:1.55; }
+
+.atlas-rank-tabs {
+ display:flex; align-items:stretch; gap:4px; min-inline-size:0;
+ border:1px solid var(--rank-border); border-radius:12px;
+ background:var(--rank-inset); padding:5px;
+ overflow:auto; scrollbar-width:thin;
+}
+.atlas-rank-tabs button {
+ flex:1 0 94px; display:flex; justify-content:center; align-items:center; gap:7px;
+ min-block-size:44px; padding:7px; border-radius:8px; border:1px solid transparent;
+ background:none; color:var(--rank-muted); font-size:.875rem; font-weight:650; white-space:nowrap;
+}
+.atlas-rank-tabs button[aria-selected=true] {
+ border-color:#665086; background:#2b2039; color:var(--rank-ink);
+}
+.atlas-rank-tabs button:hover:not([aria-selected=true]) { background:var(--rank-raised); color:var(--rank-ink); }
+.atlas-rank-unit-icon { display:inline-flex; flex:none; color:var(--course-tint,var(--rank-accent)); }
+.atlas-rank-unit { display:grid; gap:16px; min-inline-size:0; }
+.atlas-rank-overview {
+ display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
+ border:1px solid var(--rank-border); border-radius:14px; background:var(--rank-surface);
+}
+.atlas-rank-challenge,.atlas-rank-personal { min-inline-size:0; padding:clamp(16px,3cqw,26px); }
+.atlas-rank-overview h2,.atlas-rank-list-header h2 { font-size:clamp(1.15rem,2.5cqw,1.45rem); line-height:1.25; letter-spacing:-.02em; }
+.atlas-rank-challenge h2 { margin-bottom:14px; }
+.atlas-rank-segments {
+ display:inline-flex; gap:3px; max-inline-size:100%;
+ border:1px solid var(--rank-border); border-radius:9px; background:var(--rank-inset); padding:3px;
+}
+.atlas-rank-segments button {
+ flex:1 1 auto; min-block-size:38px; padding:6px 12px;
+ border:1px solid transparent; border-radius:6px; background:none;
+ color:var(--rank-muted); font-size:.8125rem; font-weight:650; white-space:nowrap;
+ transition:background-color .15s ease,color .15s ease;
+}
+.atlas-rank-segments button[aria-pressed=true] { background:#342449; border-color:#634882; color:var(--rank-ink); }
+.atlas-rank-segments button:hover:not([aria-pressed=true]) { background:var(--rank-raised); color:var(--rank-ink); }
+.atlas-rank-limit {
+ display:flex; align-items:center; gap:6px; margin-block:10px 15px;
+ color:var(--rank-muted); font-size:.8125rem;
+}
+.atlas-rank-limit svg { color:var(--rank-accent); }
+.atlas-rank-start { display:flex; flex-wrap:wrap; gap:8px; }
+.atlas-rank-control,.atlas-rank-link {
+ display:inline-flex; align-items:center; justify-content:center; gap:7px;
+ min-block-size:44px; padding:8px 12px; border:1px solid var(--rank-border); border-radius:8px;
+ background:var(--rank-raised); color:var(--rank-ink); font-size:.875rem; font-weight:650; line-height:1.35;
+ transition:background-color .15s ease,border-color .15s ease;
+}
+.atlas-rank-control:hover { background:#2e263a; border-color:#60536f; }
+.atlas-rank .atlas-rank-primary { background:var(--rank-fill); border-color:#805dbb; color:#fff; }
+.atlas-rank .atlas-rank-primary:hover { background:#744eb4; border-color:#9e7cd4; }
+.atlas-rank-link { border-color:transparent; background:none; color:var(--rank-accent); }
+.atlas-rank-link:hover:enabled { background:var(--rank-raised); color:var(--rank-ink); }
+.atlas-rank-link:disabled { color:var(--rank-muted); }
+.atlas-rank-personal {
+ display:grid; align-content:center;
+ border-inline-start:1px solid var(--rank-border);
+ background:var(--rank-inset); border-radius:0 13px 13px 0;
+}
+.atlas-rank-personal h3 { font-size:1rem; font-weight:650; line-height:1.35; }
+.atlas-rank-personal dl { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:14px 0 8px; }
+.atlas-rank-personal dt,.atlas-rank-personal p { color:var(--rank-muted); font-size:.8125rem; line-height:1.55; }
+.atlas-rank-personal dd {
+ margin:2px 0 0; color:var(--rank-ink); font-size:clamp(1.65rem,4cqw,2.2rem);
+ line-height:1.12; font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:-.035em;
+}
+
+.atlas-rank-standings,.atlas-rank-rules { border:1px solid var(--rank-border); border-radius:14px; background:var(--rank-surface); }
+.atlas-rank-list-header,.atlas-rank-filters {
+ display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px;
+ padding:12px clamp(12px,2.4cqw,22px);
+}
+.atlas-rank-list-header { justify-content:space-between; }
+.atlas-rank-list-header p { margin-top:3px; color:var(--rank-muted); font-size:.8125rem; }
+.atlas-rank-filters { border-top:1px solid var(--rank-border); }
+.atlas-rank-search {
+ display:flex; flex:1 1 10rem; align-items:center; gap:8px; min-inline-size:0; min-block-size:44px;
+ padding-inline:10px; border:1px solid var(--rank-border); border-radius:8px; background:var(--rank-inset); color:var(--rank-muted);
+}
+.atlas-rank-search svg { flex:none; }
+.atlas-rank-search:focus-within { outline:2px solid var(--rank-accent); outline-offset:2px; }
+.atlas-rank-search input[type=search] {
+ inline-size:100%; min-inline-size:0; margin:0; padding:0; border:0; border-radius:0;
+ background:none; color:var(--rank-ink); box-shadow:none; font:inherit; font-size:.9375rem;
+}
+.atlas-rank-search input[type=search]:focus-visible { outline:0; }
+.atlas-rank-search input::placeholder { color:var(--rank-muted); opacity:1; }
+.atlas-rank-table { inline-size:100%; border-collapse:collapse; text-align:start; }
+.atlas-rank-table th,.atlas-rank-table td {
+ padding:12px clamp(8px,2cqw,20px);
+ border-block-start:1px solid var(--rank-border); font-size:.875rem; line-height:1.45;
+}
+.atlas-rank-table th { text-align:start; font-size:.8125rem; font-weight:650; color:var(--rank-muted); background:var(--rank-inset); }
+.atlas-rank-table tbody tr[data-own-row=true] { background:#261d33; }
+.atlas-rank-table tbody tr:focus { outline:2px solid var(--rank-accent); outline-offset:-3px; }
+.atlas-rank-table .atlas-rank-place,.atlas-rank-table .atlas-rank-numeric { font-variant-numeric:tabular-nums; }
+.atlas-rank-table .atlas-rank-place { inline-size:1%; color:var(--rank-muted); font-weight:650; }
+.atlas-rank-table .atlas-rank-numeric { text-align:end; white-space:nowrap; }
+.atlas-rank-table .atlas-rank-mode-col { color:var(--rank-muted); }
+.atlas-rank-table small { display:block; color:var(--rank-muted); font-size:.75rem; }
+.atlas-rank-table .atlas-rank-mobile { display:none; }
+.atlas-rank-student { display:flex; align-items:center; gap:10px; min-inline-size:0; }
+.atlas-rank-student strong { font-weight:650; overflow-wrap:anywhere; }
+.atlas-rank .atlas-rank-avatar {
+ flex:0 0 36px; inline-size:36px; block-size:36px;
+ border:1px solid #4c405b; border-radius:9px; background:#241b30; color:var(--rank-ink);
+}
+.atlas-rank-you {
+ display:inline-block; margin-inline-start:5px; padding:0 5px; border-radius:4px;
+ background:#3b2c4c; color:#e5d6fb; font-size:.75rem; font-weight:650; vertical-align:baseline;
+}
+.atlas-rank-empty {
+ display:grid; justify-items:center; gap:6px; padding:clamp(24px,5cqw,52px) 16px;
+ border-block-start:1px solid var(--rank-border); color:var(--rank-muted); text-align:center;
+}
+.atlas-rank-empty svg { color:var(--rank-accent); }
+.atlas-rank-empty h3 { margin-top:5px; font-size:1rem; color:var(--rank-ink); }
+.atlas-rank-empty p,.atlas-rank-list-note { font-size:.8125rem; line-height:1.55; }
+.atlas-rank-empty .atlas-rank-control { margin-top:5px; }
+.atlas-rank-list-note { color:var(--rank-muted); padding:12px 16px; border-top:1px solid var(--rank-border); }
+.atlas-rank-error {
+ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px;
+ padding:8px 16px; border-top:1px solid var(--rank-border); color:#f4bcc3; font-size:.875rem;
+}
+.atlas-rank-rules summary {
+ min-block-size:48px; display:flex; align-items:center; gap:8px; padding:10px 14px;
+ list-style:none; cursor:pointer; font-size:.875rem; font-weight:650;
+}
+.atlas-rank-rules summary::-webkit-details-marker { display:none; }
+.atlas-rank-rules summary svg { color:var(--rank-accent); flex:none; }
+.atlas-rank-rules summary svg:last-child { margin-inline-start:auto; }
+.atlas-rank-rules[open] summary svg:last-child { rotate:180deg; }
+.atlas-rank-rules div { display:grid; gap:8px; padding:0 14px 14px; }
+.atlas-rank-rules p { color:var(--rank-muted); font-size:.875rem; line-height:1.65; }
+
+.atlas-rank :is(button,summary):focus-visible { outline:2px solid var(--rank-accent); outline-offset:1px; }
+
+@container atlas-rank (max-width:620px) {
+ .atlas-rank-tabs button { flex-basis:49px; gap:4px; font-size:.8125rem; padding:6px 4px; }
+ .atlas-rank-unit-icon svg { width:14px; height:14px; }
+ .atlas-rank-overview { grid-template-columns:minmax(0,1fr); }
+ .atlas-rank-personal { border-inline-start:0; border-top:1px solid var(--rank-border); border-radius:0 0 13px 13px; }
+ .atlas-rank-challenge,.atlas-rank-personal { padding:14px; }
+ .atlas-rank-personal dl { margin-block:8px 4px; }
+ .atlas-rank-search input[type=search] { font-size:1rem; }
+ .atlas-rank-table :is(.atlas-rank-mode-col,.atlas-rank-time-col) { display:none; }
+ .atlas-rank-table .atlas-rank-mobile { display:block; }
+ .atlas-rank-segments button { min-block-size:44px; }
+}
+@container atlas-rank (max-width:360px) {
+ .atlas-rank-tabs button { flex-direction:column; }
+ .atlas-rank-student { gap:6px; }
+ .atlas-rank .atlas-rank-avatar { flex-basis:28px; inline-size:28px; block-size:28px; font-size:.875rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .atlas-rank :is(button,summary) { transition:none; }
+}
