@@ -1,24 +1,43 @@
 /* Shared Atlas palette. Keep course hues on their own icons and labels. */
 :root {
- --bg:#0b0910;
- --panel:#15121b;
- --line:#36303f;
- --muted:#b7afc3;
- --accent:#bd9afa;
- --primary-fill:#5631a1;
- --primary-hover:#663cb5;
+ --bg:#09070d;
+ --panel:#131018;
+ --line:#362e41;
+ --muted:#b9b0c5;
+ --accent:#c0a2f1;
+ --primary-fill:#512d8a;
+ --primary-hover:#633ca2;
 }
 body {
- --unit-selected:#251935;
- --atlas-surface-raised:#1a1621;
- --atlas-surface-sunken:#100d16;
+ --unit-selected:#241831;
+ --atlas-surface-raised:#191520;
+ --atlas-surface-sunken:#0e0b13;
+ --atlas-page-wash:radial-gradient(ellipse 60rem 30rem at 83% -3rem,#251437 0%,#130d1d 45%,transparent 76%);
+ --atlas-panel-wash:radial-gradient(ellipse 36rem 16rem at 96% 0%,#281a38,transparent 74%);
 }
-.app-shell {
- background:radial-gradient(ellipse 62rem 24rem at 72% 0%,#1d132b,transparent 72%),var(--bg);
+body,.app-shell {
+ background:var(--atlas-page-wash),var(--bg);
 }
-body :is(.welcome-header,.mobile-header,.mobile-study-nav,.sidebar) { background:#100d16; }
-body :is(.tools-hero,.flashcard) {
- background:radial-gradient(ellipse at 92% 0%,#231730,transparent 68%),var(--panel);
+body :is(.welcome-header,.mobile-header,.mobile-study-nav,.sidebar) { background:var(--atlas-surface-sunken); }
+body :is(.tools-hero,.flashcard,.board-hero,.result-hero,.community-hero,.challenge-banner) {
+ background:var(--atlas-panel-wash),linear-gradient(145deg,#191321,var(--panel) 65%);
+ border-color:var(--line);
+}
+body :is(.btn.primary,.board-hero .btn.primary) {
+ background:linear-gradient(165deg,#673fa4,var(--primary-fill));
+ border-color:#835ab9;
+}
+body :is(.btn.primary,.board-hero .btn.primary):hover:not(:disabled) {
+ background:linear-gradient(165deg,#754db1,var(--primary-hover));
+}
+body .welcome h1 em {
+ color:var(--accent);
+ background:linear-gradient(110deg,#e0cbff,#b998ef 72%);
+ background-clip:text;
+ -webkit-text-fill-color:transparent;
+}
+@media (forced-colors:active) {
+ body .welcome h1 em { -webkit-text-fill-color:currentColor; }
 }
 body .answer:not(.selected,.correct,.incorrect) {
  background:var(--atlas-surface-raised);
@@ -135,7 +154,7 @@ body .question-map>div button.current { color:var(--text); outline-color:var(--a
 .tools-page .tools-review-topics>summary { border-top:1px solid var(--line); }
 .tools-page .tools-review-topics[open]>summary svg { rotate:90deg; }
 .tools-cards .study-known-summary>div { min-inline-size:0; }
-body .flash-stage { background:radial-gradient(ellipse at 50% 0,#1b1228,var(--bg) 68%); }
+body .flash-stage { background:var(--atlas-page-wash),var(--bg); }
 body .flash-stage-header { background:var(--atlas-surface-sunken); border-color:var(--line); }
 .flashcard .flash-recall-actions { margin-top:12px; }
 .flashcard .flash-recall-actions .btn { min-height:44px; margin:0; }
