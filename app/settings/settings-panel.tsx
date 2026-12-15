@@ -1,6 +1,5 @@
 'use client';
 import {useState} from 'react';
-import Link from 'next/link';
 import {Headphones,ShieldCheck,UserRound} from 'lucide-react';
 import type {ProfileSharing} from '../../lib/live-presence';
 import ProfileEditor from '../profile-editor';
@@ -35,7 +34,7 @@ export default function SettingsPanel({sharing,profile:initialProfile,signIn}:{s
    <button type="button" className="btn primary" onClick={()=>window.dispatchEvent(new Event('atlas:open-music'))}>Open music player</button>
   </section>
   {prefs?<><section className="community-section"><h2><UserRound size={21}/>Profile appearance</h2>
-   {profile?<><ProfileEditor profile={profile} onSaved={next=>{setProfile(next);setAppearanceMessage('Profile appearance saved.');}} onSaving={saving=>{if(saving)setAppearanceMessage('');}}/><p role="status">{appearanceMessage}</p></>:<p><Link href="/">Create your Atlas profile</Link> to appear in the directory.</p>}
+   {profile?<><ProfileEditor profile={profile} onSaved={next=>{setProfile(next);setAppearanceMessage('Profile appearance saved.');}} onSaving={saving=>{if(saving)setAppearanceMessage('');}}/><p role="status">{appearanceMessage}</p></>:<p><a href="/">Create your Atlas profile</a> to appear in the directory.</p>}
   </section>
   <section className="community-section"><h2><ShieldCheck size={21}/>Profile sharing</h2><p>Your display name and online status appear in the directory. Choose what else appears on your profile.</p>
    <form onSubmit={save}>

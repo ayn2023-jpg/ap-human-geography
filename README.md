@@ -35,7 +35,7 @@ To build locally, run npm ci in the desktop folder, then npm run package with th
 | 4 | Political Geography, based on the Chapter 8 class slides |
 
 - Open the online directory to see Atlas profile pages. Settings controls sharing for ranked accomplishments, study totals, recent results, approximate last visit, and email.
-- Play local audio files from Music on Atlas or from Settings. Audio is played in the browser.
+- Play local audio files from Music on Atlas or from Settings. Audio is played in the browser. The local playlist can be resumed after navigation.
 
 ## Run locally
 
@@ -61,7 +61,7 @@ node scripts/verify-offline.mjs
 
 | Path | Contents |
 | --- | --- |
-| `app/` | Quizzes, Study Library, and public Study Tools |
+| `app/` | Quizzes, Study Tools, and account settings |
 | `content/` | Authored course material and class source references |
 | `data/` | Generated question banks and curated flashcard lists |
 | `public/downloads/atlas-complete.html` | Standalone offline practice |

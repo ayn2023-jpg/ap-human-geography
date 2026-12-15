@@ -11,6 +11,7 @@ import "./study-flashcards.css";
 import "./mobile.css";
 import "./unit-themes.css";
 import "./community.css";
+import "./layout-polish.css";
 import StudyMusic from "./study-music";
 import {PresenceProvider} from "./online-presence";
 

@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import {notFound} from 'next/navigation';
 import {ArrowLeft,BookOpen,CheckCircle2,Compass,Target,Trophy} from 'lucide-react';
 import Avatar from '../../avatar';
@@ -21,7 +20,7 @@ export default async function PublicProfilePage({params}:{params:Promise<{id:str
  const best=records.reduce((score,row)=>Math.max(score,Math.round(row.best/row.total*100)),0);
  const perfect=records.filter(row=>row.best===row.total).length;
  return <main className="atlas-extra-page">
-  <nav className="extra-nav" aria-label="Profile navigation"><Link href="/" className="btn quiet"><ArrowLeft size={17}/>Atlas</Link><Link href="/settings" className="btn secondary">Settings</Link></nav>
+  <nav className="extra-nav" aria-label="Profile navigation"><a href="/" className="btn quiet"><ArrowLeft size={17}/>Atlas</a><a href="/settings" className="btn secondary">Settings</a></nav>
   <header className="community-hero">
    <Avatar avatar={profile.avatar}/>
    <div><p className="eyebrow">ATLAS PROFILE</p><h1>{profile.name}</h1>

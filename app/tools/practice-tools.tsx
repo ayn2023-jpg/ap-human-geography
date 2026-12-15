@@ -1,8 +1,8 @@
 'use client';
 
 import {useMemo,useState} from 'react';
-import {BookOpen,Calculator,Layers,Printer,Search,Shuffle} from 'lucide-react';
-import StudyFlashcards from '../study-flashcards';
+import {BookOpen,Calculator,Layers,Printer,Search} from 'lucide-react';
+import StudyDeck from './study-deck';
 import type {Question} from '../../lib/courses';
 
 type Term={id:string;name:string;definition:string;example?:string;contrast?:string;sourceUrl?:string};
@@ -32,36 +32,21 @@ function PopulationCalculator(){
  </section>;
 }
 
-export default function PracticeTools({title,questions,terms}:{title:string;questions:Question[];terms:Term[]}){
+export default function PracticeTools({title,unit,studyKey,questions,terms,savedIds}:{title:string;unit:string;studyKey:string;questions:Question[];terms:Term[];savedIds?:string[]}){
  const [active,setActive]=useState<(typeof tools)[number]['id']>('cards');
- const [deck,setDeck]=useState(questions),[position,setPosition]=useState(0),[flipped,setFlipped]=useState(false);
  const [query,setQuery]=useState('');
  const matches=useMemo(()=>{
   const needle=query.trim().toLowerCase();
-  return terms.filter(term=>[term.name,term.definition,term.example].some(value=>value?.toLowerCase().includes(needle)));
+  return terms.filter(term=>[term.name,term.definition,term.example,term.contrast].some(value=>value?.toLowerCase().includes(needle)));
  },[query,terms]);
-
- function select(index:number){setPosition(index);setFlipped(false);}
- function shuffle(){
-  const next=[...deck];
-  for(let i=next.length-1;i>0;i--){
-   const j=crypto.getRandomValues(new Uint32Array(1))[0]%(i+1);
-   [next[i],next[j]]=[next[j],next[i]];
-  }
-  if(next.length>1&&next[0].id===deck[position].id)[next[0],next[1]]=[next[1],next[0]];
-  setDeck(next);select(0);
- }
 
  return <>
   <div className="tools-picker" role="group" aria-label="Study tools">{tools.map(({id,label,Icon})=><button key={id} className="btn secondary" type="button" onClick={()=>setActive(id)} aria-pressed={active===id}><Icon size={17}/>{label}</button>)}</div>
-  {active==='cards'&&deck.length>0&&<section className="tools-panel tools-cards">
-   <div className="tools-panel-heading"><div><h2>{title}</h2><p>{deck.length} core flashcards</p></div><button type="button" className="btn secondary" onClick={shuffle} disabled={deck.length<2}><Shuffle size={16}/>Shuffle</button></div>
-   <StudyFlashcards question={deck[position]} position={position} total={deck.length} unitLabel={title} flipped={flipped} busy={false} error="" onSelect={select} onFlip={()=>setFlipped(value=>!value)}/>
-  </section>}
+  {active==='cards'&&<StudyDeck title={title} unit={unit} studyKey={studyKey} questions={questions} savedIds={savedIds}/>}
   {active==='terms'&&<section className="tools-panel tools-glossary">
    <div className="tools-panel-heading"><div><h2>{title} glossary</h2><p aria-live="polite">{matches.length} {matches.length===1?'term':'terms'}</p></div><button type="button" className="btn secondary" onClick={()=>window.print()} disabled={!matches.length}><Printer size={16}/>Print glossary</button></div>
    <label className="search tools-search"><Search size={16}/><input type="search" aria-label="Search vocabulary" placeholder="Search vocabulary" value={query} onChange={event=>setQuery(event.target.value)}/></label>
-   {matches.length?<dl className="tools-terms">{matches.map(term=><div key={term.id}><dt>{term.name}</dt><dd>{term.definition}</dd>{term.example&&<dd className="tools-example">{term.example}</dd>}</div>)}</dl>:<p className="tools-note">No terms match your search.</p>}
+   {matches.length?<dl className="tools-terms">{matches.map(term=><div key={term.id}><dt>{term.name}</dt><dd>{term.definition}</dd>{term.example&&<dd className="tools-example">{term.example}</dd>}{term.contrast&&<dd>{term.contrast}</dd>}{term.sourceUrl&&<dd><a className="source-link" href={term.sourceUrl} target="_blank" rel="noopener noreferrer">Class source</a></dd>}</div>)}</dl>:<p className="tools-note">No terms match your search.</p>}
   </section>}
   {active==='calculator'&&<PopulationCalculator/>}
  </>;

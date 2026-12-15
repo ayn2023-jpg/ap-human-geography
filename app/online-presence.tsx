@@ -1,7 +1,6 @@
 'use client';
 import {createContext,useContext,useEffect,useId,useState,type ReactNode} from 'react';
 import {ChevronRight,Info,Users} from 'lucide-react';
-import Link from 'next/link';
 import Avatar from './avatar';
 
 type Person={id:string;name:string;avatar:number;online:boolean;lastSeen:string};
@@ -61,10 +60,10 @@ export default function OnlinePresence(){
      <button type="button" aria-pressed={!showAll} onClick={()=>{setShowAll(false);setPage(0);}}>Online now</button>
      <button type="button" aria-pressed={showAll} onClick={()=>{setShowAll(true);setPage(0);}}>All profiles</button>
     </div>
-    {directory.value&&<>{directory.value.people.length?<ul className="presence-people">{directory.value.people.map(person=><li key={person.id}><Link prefetch={false} href={'/people/'+person.id}><Avatar avatar={person.avatar}/>
+    {directory.value&&<>{directory.value.people.length?<ul className="presence-people">{directory.value.people.map(person=><li key={person.id}><a href={'/people/'+person.id}><Avatar avatar={person.avatar}/>
 
      <span><strong>{person.name}</strong><small><span className={'presence-dot '+(person.online?'is-live':'')} aria-hidden="true"/>{person.lastSeen}</small></span><ChevronRight size={15} aria-hidden="true"/>
-    </Link></li>)}</ul>:<p>{page?'No profiles on this page.':showAll?'No Atlas profiles yet.':'No signed-in profiles are online right now.'}</p>}
+    </a></li>)}</ul>:<p>{page?'No profiles on this page.':showAll?'No Atlas profiles yet.':'No signed-in profiles are online right now.'}</p>}
     {(page>0||directory.value.hasMore)&&<div className="presence-pagination"><button type="button" disabled={!page} onClick={()=>setPage(page-1)}>Previous</button><span>Page {page+1}</span><button type="button" disabled={!directory.value.hasMore} onClick={()=>setPage(page+1)}>Next</button></div>}</>}
    {error?<div role="status">Couldn’t load this view. <button type="button" onClick={directory.retry}>Try again</button></div>
     :directory.value===undefined&&<p role="status">Loading…</p>}

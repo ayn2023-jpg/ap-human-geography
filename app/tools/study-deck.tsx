@@ -1,0 +1,86 @@
+'use client';
+
+import {useEffect,useMemo,useState} from 'react';
+import {Flag,Search,Shuffle} from 'lucide-react';
+import StudyFlashcards from '../study-flashcards';
+import type {Question} from '../../lib/courses';
+import {readStudyPlace,restoreStudyPlace,saveStudyPlace,readStudyReview,writeStudyReview} from '../../lib/study-place';
+
+type Props={title:string;unit:string;studyKey:string;questions:Question[];savedIds?:string[]};
+export default function StudyDeck({title,unit,studyKey,questions,savedIds}:Props){
+ const [deck,setDeck]=useState(questions),[topic,setTopic]=useState('all'),[position,setPosition]=useState(0);
+ const [flipped,setFlipped]=useState(false),[reviewOnly,setReviewOnly]=useState(false),[filter,setFilter]=useState('');
+ const [known,setKnown]=useState<string[]>([]),[review,setReview]=useState<string[]>([]),[saved,setSaved]=useState(savedIds??[]);
+ const [restored,setRestored]=useState(false),[busy,setBusy]=useState(false),[error,setError]=useState('');
+ const knownKey=studyKey+':known';
+ useEffect(()=>{
+  const place=restoreStudyPlace(questions,readStudyPlace(studyKey,unit));
+  setDeck(place.questions);setTopic(place.topic);setPosition(place.position);
+  setKnown(readStudyReview(knownKey,unit)??[]);setReview(readStudyReview(studyKey,unit)??[]);setRestored(true);
+ },[questions,studyKey,knownKey,unit]);
+ const needle=filter.trim().toLowerCase();
+ const topics=useMemo(()=>[...new Set(questions.map(question=>question.topic))].sort(),[questions]);
+ const matches=useMemo(()=>deck.filter(q=>(topic==='all'||q.topic===topic)&&(!reviewOnly||review.includes(q.id))&&(!needle||[q.studyPrompt,q.prompt,q.topic,q.explanation,...q.choices].some(text=>text?.toLowerCase().includes(needle)))),[deck,topic,reviewOnly,review,needle]);
+ const currentIndex=Math.min(position,Math.max(0,matches.length-1)),question=matches[currentIndex];
+ useEffect(()=>{
+  if(restored&&question&&!reviewOnly&&!needle)saveStudyPlace(studyKey,unit,{questionId:question.id,topic,order:deck.map(q=>q.id)});
+ },[restored,question?.id,reviewOnly,needle,studyKey,unit,topic,deck]);
+
+ function select(index:number){setPosition(index);setFlipped(false);setError('');}
+ function shuffle(){
+  if(matches.length<2)return;
+  const order=[...matches];
+  for(let i=order.length-1;i>0;i--){
+   const j=crypto.getRandomValues(new Uint32Array(1))[0]%(i+1);
+   [order[i],order[j]]=[order[j],order[i]];
+  }
+  if(order[0].id===question?.id)[order[0],order[1]]=[order[1],order[0]];
+  const selection=new Set(order.map(q=>q.id));
+  let index=0;
+  setDeck(deck.map(q=>selection.has(q.id)?order[index++]:q));select(0);
+ }
+ function mark(key:string,ids:string[],setIds:(ids:string[])=>void){
+  if(!question)return;
+  const current=new Set(readStudyReview(key,unit)??ids),remove=current.has(question.id);
+  if(remove)current.delete(question.id);else current.add(question.id);
+  const next=[...current];
+  setIds(next);writeStudyReview(key,unit,next);
+  if(key===studyKey&&reviewOnly&&remove){select(currentIndex);}
+ }
+ async function bookmark(){
+  if(!question||busy)return;
+  const id=question.id,remove=saved.includes(id);
+  setBusy(true);setError('');
+  try{
+   const response=await fetch('/api/bookmarks',{method:remove?'DELETE':'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({moduleId:unit,questionId:id})});
+   if(!response.ok)throw Error('Could not update your saved questions. Try again.');
+   setSaved(current=>remove?current.filter(item=>item!==id):[...new Set([...current,id])]);
+  }catch(error){setError((error as Error).message);}
+  finally{setBusy(false);}
+ }
+
+ const knownCount=deck.filter(q=>known.includes(q.id)).length;
+ const reviewCount=deck.filter(q=>review.includes(q.id)).length;
+ let nextUnknown=-1;
+ for(let offset=1;offset<matches.length;offset++){
+  const index=(currentIndex+offset)%matches.length;
+  if(!known.includes(matches[index].id)){nextUnknown=index;break;}
+ }
+ return <section className="tools-panel tools-cards">
+  <div className="tools-panel-heading"><div><h2>{title}</h2><p>{matches.length} of {deck.length} core flashcards</p></div>
+   <button type="button" className="btn secondary" onClick={shuffle} disabled={matches.length<2}><Shuffle size={16}/>Shuffle</button></div>
+  <div className="tools-deck-controls">
+   <label className="study-topic-filter"><span>Topic</span><select value={topic} onChange={event=>{setTopic(event.target.value);select(0);}}><option value="all">All topics</option>{topics.map(value=><option key={value}>{value}</option>)}</select></label>
+   <label className="search tools-search"><Search size={17}/><input type="search" aria-label="Search flashcards" placeholder="Search flashcards" value={filter} onChange={event=>{setFilter(event.target.value);select(0);}}/></label>
+   <button className="btn secondary study-review-filter" type="button" aria-pressed={reviewOnly} onClick={()=>{setReviewOnly(!reviewOnly);select(0);}}><Flag size={15}/>Review list <span>{reviewCount}</span></button>
+  </div>
+  <div className="study-known-summary"><div><strong>{knownCount} of {deck.length} marked known</strong><progress aria-label="Cards marked known" max={Math.max(1,deck.length)} value={knownCount}/></div>
+   <button type="button" className="btn secondary" disabled={nextUnknown<0} onClick={()=>select(nextUnknown)}>Next unlearned card</button></div>
+  {question?<StudyFlashcards question={question} position={currentIndex} total={matches.length} unitLabel={title} flipped={flipped} busy={busy} error={error}
+   onSelect={select} onFlip={()=>setFlipped(value=>!value)} marked={review.includes(question.id)} known={known.includes(question.id)} reviewOnly={reviewOnly}
+   onReview={()=>mark(studyKey,review,setReview)} onKnown={()=>mark(knownKey,known,setKnown)} onSave={savedIds?bookmark:undefined} saved={saved.includes(question.id)}/>
+   :<div className="empty tools-empty"><h3>{reviewOnly&&!reviewCount?'Nothing marked for review':'No matching cards'}</h3>
+    <button type="button" className="btn secondary" onClick={()=>{setTopic('all');setFilter('');setReviewOnly(false);select(0);}}>Show all cards</button></div>}
+  {error&&<p role="alert" className="error">{error}</p>}
+ </section>;
+}
