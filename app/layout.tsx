@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import "./atlas.css";
 import "./refinements.css";
@@ -12,8 +12,11 @@ import "./mobile.css";
 import "./unit-themes.css";
 import "./community.css";
 import "./layout-polish.css";
+import "./phone-polish.css";
 import StudyMusic from "./study-music";
 import {PresenceProvider} from "./online-presence";
+
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#0b0910" };
 
 export const metadata: Metadata = {
   title: "Atlas · AP Human Geography",

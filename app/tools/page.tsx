@@ -26,12 +26,13 @@ export default async function ToolsPage({searchParams}:{searchParams:Promise<{un
    <div className="tools-nav-actions"><MusicButton/><a href="/settings" className="btn quiet" aria-label="Settings"><Settings2 size={19}/></a></div>
   </header>
   <section className="tools-hero">
+   <p className="eyebrow tools-active-unit">{course.code} · {course.title}</p>
    <h1>Study Tools</h1>
    <p>Review flashcards, look up key terms, or work through population formulas.</p>
   </section>
   <nav aria-label="Study tools by unit" className="tools-units">
-   {COURSES.map(item=>{const Icon=courseIcon(item.icon);return <a key={item.id} className={'course-tone '+item.color} href={'/tools?unit='+item.id} aria-current={item.id===course.id?'page':undefined}>
-    <Icon size={19}/><span><small>{item.code}</small>{item.title}</span>
+   {COURSES.map(item=>{const Icon=courseIcon(item.icon);return <a key={item.id} className={'course-tone '+item.color} href={'/tools?unit='+item.id} aria-current={item.id===course.id?'page':undefined} aria-label={item.code+' '+item.title}>
+    <Icon size={19}/><span><small>{item.code.replace('UNIT','Unit')}</small><span className="tool-unit-title">{item.title}</span></span>
    </a>;})}
   </nav>
   <PracticeTools key={course.id} title={course.title} unit={course.id} studyKey={studyKey} questions={collection.questions}

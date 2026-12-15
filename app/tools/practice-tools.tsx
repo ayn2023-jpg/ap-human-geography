@@ -6,7 +6,7 @@ import StudyDeck from './study-deck';
 import type {Question} from '../../lib/courses';
 
 type Term={id:string;name:string;definition:string;example?:string;contrast?:string;sourceUrl?:string};
-const tools=[{id:'cards',label:'Flashcards',Icon:Layers},{id:'terms',label:'Glossary',Icon:BookOpen},{id:'calculator',label:'Population calculator',Icon:Calculator}] as const;
+const tools=[{id:'cards',label:'Flashcards',Icon:Layers},{id:'terms',label:'Glossary',Icon:BookOpen},{id:'calculator',label:'Calculator',Icon:Calculator}] as const;
 const sample=['100000','1800','900','1200','700'];
 const fields=['Population','Births in the year','Deaths in the year','People moving in','People moving out'];
 const number=new Intl.NumberFormat('en-US',{maximumFractionDigits:3});

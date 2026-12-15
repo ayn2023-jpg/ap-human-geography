@@ -161,7 +161,7 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
      <span className="tiny-icon violet" aria-hidden="true"><BookOpen size={20}/></span>
      <div><h2 id={stageTitle}>Flashcards</h2><p>{unitLabel}</p></div>
     </div>
-    <button type="button" className="btn secondary flash-exit" onClick={()=>setExpanded(false)}><Minimize size={17}/>Exit full screen</button>
+    <button type="button" className="btn secondary flash-exit" onClick={()=>setExpanded(false)}><Minimize size={17}/><span>Exit full screen</span></button>
    </header>
    <div className="flash-stage-main">
     {error&&<p className="flash-stage-error" role="alert">{error}</p>}
