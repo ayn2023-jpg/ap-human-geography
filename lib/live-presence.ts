@@ -50,12 +50,12 @@ export async function getPublicProfile(id:string){
  const row=await one('SELECT p.user_id AS userId,p.name,d.seen_at AS seenAt FROM presence_directory d JOIN profiles p ON p.user_id=d.user_id WHERE d.public_id=?',id);
  if(!row)throw new HttpError(404,'Profile not found.');
  const epoch=await progressEpoch();
- const scores=await query(`SELECT a.module_id AS unit,MAX(a.correct) AS best,COUNT(*) AS attempts
+ const scores=await query(`SELECT a.module_id AS unit,a.total,MAX(a.correct) AS best,COUNT(*) AS attempts
   FROM attempts a JOIN quiz_sessions s ON s.id=a.id
   WHERE a.user_id=? AND s.started_at>=? AND ${QUALIFYING_ATTEMPT_SQL}
-  GROUP BY a.module_id`,row.userId,epoch.at);
+  GROUP BY a.module_id,a.total`,row.userId,epoch.at);
  return {name:row.name,...status(row.seenAt,Date.now()),stats:scores.flatMap(score=>{
   const course=COURSES.find(c=>c.id===score.unit);
-  return course?[{unit:course.code,best:score.best,attempts:score.attempts}]:[];
+  return course?[{unit:course.code,best:score.best,total:score.total,attempts:score.attempts}]:[];
  })};
 }

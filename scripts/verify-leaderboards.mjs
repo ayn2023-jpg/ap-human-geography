@@ -2,18 +2,39 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import ts from 'typescript';
+import {DatabaseSync} from 'node:sqlite';
 import {execFileSync} from 'node:child_process';
 const rules={};vm.runInNewContext(ts.transpileModule(fs.readFileSync('lib/leaderboard-rules.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,{exports:rules});
 for(const mode of ['learn','exam'])for(const total of [10,25,49,50,51,100])for(const answered of [0,total-1,total])for(const timeLimitMs of [null,59*60000,60*60000,61*60000]){
  const input={mode,total,answered,guest:false,timedOut:false,registeredCourse:true,timeLimitMs,elapsedMs:1000};assert.equal(rules.leaderboardStatus(input)==='eligible',total===50&&answered===50&&timeLimitMs===3600000);
  if(total===50&&answered===50&&timeLimitMs===3600000){assert.notEqual(rules.leaderboardStatus({...input,guest:true}),'eligible');assert.notEqual(rules.leaderboardStatus({...input,timedOut:true}),'eligible');assert.notEqual(rules.leaderboardStatus({...input,registeredCourse:false}),'eligible');assert.equal(rules.leaderboardStatus({...input,elapsedMs:3600000}),'expired');}
 }
-console.log('PASS: exactly 50 questions and a 60-minute timer, both modes, completion, guest, course and expiry checks.');
+for(const mode of ['learn','exam']){
+ const full={mode,total:100,answered:100,guest:false,timedOut:false,registeredCourse:true,timeLimitMs:null,elapsedMs:48*3600000,fullChallenge:true};
+ assert.equal(rules.leaderboardStatus(full),'eligible','A full quiz can take more than an hour');
+ for(const change of [{answered:99},{fullChallenge:false},{timeLimitMs:3600000},{guest:true},{timedOut:true},{registeredCourse:false}])assert.notEqual(rules.leaderboardStatus({...full,...change}),'eligible');
+}
+const sql=new DatabaseSync(':memory:');
+sql.exec('CREATE TABLE attempts(id TEXT,mode TEXT,total INTEGER,user_id TEXT,elapsed_ms INTEGER); CREATE TABLE quiz_sessions(id TEXT,user_id TEXT,guest_id TEXT,started_at INTEGER,completed_at INTEGER,deadline INTEGER,payload TEXT);');
+for(const [id,total,fullChallenge,deadline,answers,elapsed] of [
+ ['timed-50',50,false,3600000,50,10000],
+ ['full-100',100,true,null,100,7200000],
+ ['legacy-100',100,false,null,100,10000],
+ ['timed-100',100,true,3600000,100,10000],
+ ['partial-100',100,true,null,99,10000],
+ ['expired-50',50,false,3600000,50,3600000],
+]){
+ sql.prepare('INSERT INTO attempts VALUES (?,?,?,?,?)').run(id,'learn',total,'student',elapsed);
+ sql.prepare('INSERT INTO quiz_sessions VALUES (?,?,?,?,?,?,?)').run(id,'student',null,0,elapsed,deadline,JSON.stringify({fullChallenge,items:Array(total).fill({}),answers:Object.fromEntries(Array.from({length:answers},(_,i)=>[i,0]))}));
+}
+const qualifying=sql.prepare('SELECT a.id FROM attempts a JOIN quiz_sessions s ON s.id=a.id WHERE '+rules.QUALIFYING_ATTEMPT_SQL+' ORDER BY a.id').all();
+assert.deepEqual(qualifying.map(row=>row.id),['full-100','timed-50']);
+console.log('PASS: 50-question timed and 100-question untimed eligibility, both modes, and matching SQL history rules.');
 if(!process.argv.includes('--api'))process.exit(0);
 const base='http://127.0.0.1:5173';const login=await fetch(base+'/signin-with-chatgpt?return_to=/',{redirect:'manual'}),cookie=login.headers.getSetCookie().map(x=>x.split(';')[0]).join('; ');
 async function call(path,body,{signed=true,status=200}={}){const r=await fetch(base+'/api/'+path,{method:body?'POST':'GET',headers:{...(signed?{Cookie:cookie}:{}),Origin:base,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});const d=await r.json();assert.equal(r.status,status,JSON.stringify(d));return d;}
 await call('profile',{name:'Atlas Preview',avatar:1});
-for(const path of ['leaderboard','leaderboard?unit=all','leaderboard?unit=unit4'])await call(path,undefined,{status:400});
+for(const path of ['leaderboard','leaderboard?unit=all','leaderboard?unit=unit4&count=100'])await call(path,undefined,{status:400});
 await call('leaderboard?unit=unit3a',undefined,{signed:false,status:401});
 const originals=Object.fromEntries(['unit3a','unit2'].map(id=>[id,JSON.parse(fs.readFileSync('data/'+id+'.json','utf8'))]));
 async function completed(unit,mode,correctCount,{hint=false}={}){

@@ -10,7 +10,7 @@ export default async function ToolsPage({searchParams}:{searchParams:Promise<{un
  const {unit}=await searchParams;
  const course=COURSES.find(candidate=>candidate.id===unit)??COURSES[0];
  const collection=studyCollection(course);
- return <main className="tools-page">
+ return <main className="tools-page" data-unit-theme={unit&&COURSES.some(item=>item.id===unit)?course.id:undefined}>
   <header className="tools-nav"><a className="btn quiet" href="/"><ArrowLeft size={17}/>Back to Atlas</a><strong>atlas<span>.</span></strong></header>
   <section className="tools-hero">
    <h1>Study Tools</h1>

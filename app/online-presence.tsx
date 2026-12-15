@@ -4,7 +4,7 @@ import {ArrowLeft,ChevronRight,Info,Users} from 'lucide-react';
 
 type Person={id:string;name:string;online:boolean;lastSeen:string};
 type Directory={people:Person[];hasMore:boolean};
-type Profile=Omit<Person,'id'>&{stats:{unit:string;best:number;attempts:number}[]};
+type Profile=Omit<Person,'id'>&{stats:{unit:string;best:number;total:number;attempts:number}[]};
 
 function usePresenceRequest<T>(path:string|null,pulse=false){
  const [result,setResult]=useState<{path:string;value:T|null}>();
@@ -54,7 +54,7 @@ export default function OnlinePresence(){
     <button type="button" className="presence-back" onClick={()=>setSelected(null)}><ArrowLeft size={15}/>Back to people</button>
     <h2>{profile.value?.name??selected.name}</h2>
     <p>{profile.value?.lastSeen??selected.lastSeen}</p>
-    {profile.value&&<><h3>Ranked quiz results</h3>{profile.value.stats.length?<dl>{profile.value.stats.map(stat=><div key={stat.unit}><dt>{stat.unit}</dt><dd><b>{stat.best}/50</b> best · {stat.attempts} {stat.attempts===1?'attempt':'attempts'}</dd></div>)}</dl>:<p>No ranked quiz results yet.</p>}</>}
+    {profile.value&&<><h3>Ranked quiz results</h3>{profile.value.stats.length?<dl>{profile.value.stats.map(stat=><div key={stat.unit+stat.total}><dt>{stat.unit}</dt><dd><b>{stat.best}/{stat.total}</b> best · {stat.attempts} {stat.attempts===1?'attempt':'attempts'}</dd></div>)}</dl>:<p>No ranked quiz results yet.</p>}</>}
    </div>:<>
     <div className="presence-heading"><Users size={18}/><h2>People on Atlas</h2></div>
     <p className="presence-note">Open tabs check in automatically. Guests count anonymously.</p>

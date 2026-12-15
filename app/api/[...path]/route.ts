@@ -4,7 +4,7 @@ import {progressEpoch} from '../../../lib/progress-reset';
 import {studyCollection} from '../../../lib/study-content';
 import {getChatGPTUser} from '../../chatgpt-auth';
 import {courseMeta,COURSES,findQuestion,courseForQuestion} from '../../../lib/courses';
-import {LEADERBOARD_QUESTION_COUNT,LEADERBOARD_TIME_MS} from '../../../lib/leaderboard-rules';
+import {leaderboardStatus,LEADERBOARD_QUESTION_COUNT} from '../../../lib/leaderboard-rules';
 import {generateNudge} from '../../../lib/adaptive';
 import {sessionCoach} from '../../../lib/study-coach';
 import {HttpError,one,run,loadSession,serialize,createSession,expire,finish,accountData,getLeaderboard,answerAdaptively,quitSession} from '../../../lib/quiz-service';
@@ -71,7 +71,11 @@ async function handle(req:Request){try{
    if(s.data.adaptive){s=await answerAdaptively(s,i,choice,body.questionId);}
    else if(s.data.answers[i]===undefined){await run('UPDATE quiz_sessions SET payload=json_set(payload,?,?) WHERE id=? AND completed_at IS NULL AND json_extract(payload,?) IS NULL',`$.answers."${i}"`,s.data.items[i].options[choice],s.id,`$.answers."${i}"`);s=await loadSession(s.id,uid,gid);}
    const answered=Object.keys(s.data.answers).length;
-   if(s.guest_id&&answered>=10||s.user_id&&s.data.items.length===LEADERBOARD_QUESTION_COUNT&&answered===LEADERBOARD_QUESTION_COUNT&&s.deadline-s.started_at===LEADERBOARD_TIME_MS)s=await finish(s);
+   if(s.guest_id&&answered>=10||s.user_id&&leaderboardStatus({
+    total:s.data.items.length,answered,mode:s.mode,guest:false,timedOut:!!s.data.timedOut,
+    registeredCourse:COURSES.some(c=>c.id===s.module_id),timeLimitMs:s.deadline===null?null:s.deadline-s.started_at,
+    elapsedMs:Date.now()-s.started_at,fullChallenge:s.data.fullChallenge
+   })==='eligible')s=await finish(s);
   }else if(!s.completed_at&&path[2]==='hint'&&req.method==='POST'){
    const i=body.index;if(s.mode==='exam')throw new HttpError(403,'Hints are available in Study mode.');if(!Number.isInteger(i)||!s.data.items[i])throw new HttpError(400,'Unknown question.');
    if(s.data.adaptive&&(i!==Object.keys(s.data.answers).length||body.questionId!==s.data.items[i].id))throw new HttpError(409,'Request a hint for the current question.');
@@ -101,7 +105,10 @@ async function handle(req:Request){try{
   }
  }
  if(path[0]==='leaderboard'&&req.method==='GET'){
-  const id=auth();return json(await getLeaderboard(new URL(req.url).searchParams.get('unit')||'',id));
+  const id=auth(),params=new URL(req.url).searchParams;
+  const count=Number(params.get('count')??LEADERBOARD_QUESTION_COUNT);
+  if(count!==50&&count!==100)throw new HttpError(400,'Choose the 50- or 100-question board.');
+  return json(await getLeaderboard(params.get('unit')||'',id,count));
  }
  if(path[0]==='library'&&req.method==='GET'){auth();const c=COURSES.find(c=>c.id===new URL(req.url).searchParams.get('unit'));if(!c)throw new HttpError(400,'Choose a course.');return json(studyCollection(c));}
  throw new HttpError(404,'Page not found.');

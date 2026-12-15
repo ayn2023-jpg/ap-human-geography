@@ -4,14 +4,14 @@ import {progressEpoch} from './progress-reset';
 import {initialAdaptive,advanceAdaptive,arrangeNext,difficultyOf,DIFFICULTY_LABELS,type AdaptiveState} from './adaptive';
 import {COURSES,pickQuestions,pickCoreQuestions,shuffled,findQuestion,courseForQuestion,type Question} from './courses';
 import {reviewCandidates} from './study-coach';
-import {leaderboardStatus,LEADERBOARD_QUESTION_COUNT,LEADERBOARD_TIME_MINUTES,LEADERBOARD_TIME_MS,QUALIFYING_ATTEMPT_SQL} from './leaderboard-rules';
+import {type BoardCount,FULL_CHALLENGE_QUESTION_COUNT,leaderboardStatus,rankingCount,LEADERBOARD_QUESTION_COUNT,LEADERBOARD_TIME_MINUTES,LEADERBOARD_TIME_MS,QUALIFYING_ATTEMPT_SQL} from './leaderboard-rules';
 export class HttpError extends Error {constructor(public status:number,message:string){super(message)}}
 const db=()=>{if(!env.DB)throw new HttpError(503,'Study storage is temporarily unavailable. Please try again.');return env.DB;};
 export async function query(sql:string,...params:any[]){return (await db().prepare(sql).bind(...params).all()).results as any[];}
 export async function one(sql:string,...params:any[]){return (await query(sql,...params))[0]||null;}
 export async function run(sql:string,...params:any[]){return db().prepare(sql).bind(...params).run();}
 type Item=Question&{options:number[]};
-type Payload={items:Item[];answers:Record<string,number>;hints:string[];nudges?:Record<string,string>;aiClues?:Record<string,number>;coachClues?:Record<string,number>;adaptive?:AdaptiveState;timedOut?:boolean;abandoned?:boolean};
+type Payload={items:Item[];answers:Record<string,number>;hints:string[];nudges?:Record<string,string>;aiClues?:Record<string,number>;coachClues?:Record<string,number>;adaptive?:AdaptiveState;timedOut?:boolean;fullChallenge?:boolean;abandoned?:boolean};
 export async function loadSession(id:string,userId:string|null,guestId:string|null){
  const s=await one('SELECT * FROM quiz_sessions WHERE id=?',id);
  if(!s||!(userId&&s.user_id===userId||!userId&&guestId&&s.guest_id===guestId))throw new HttpError(404,'Session not found.');
@@ -38,11 +38,11 @@ export function serialize(s:any, compact=false){
  const lightweight=compact&&!done;
  const serverNow=Date.now(),elapsedMs=(s.completed_at||serverNow)-s.started_at,timeLimitMs=s.deadline===null?null:s.deadline-s.started_at;
  const answered=Object.keys(p.answers).length;
- const status=leaderboardStatus({total:p.items.length,answered,mode:s.mode,guest,timedOut:!!p.timedOut,registeredCourse:COURSES.some(c=>c.id===s.module_id),timeLimitMs,elapsedMs});
+ const status=leaderboardStatus({total:p.items.length,answered,mode:s.mode,guest,timedOut:!!p.timedOut,registeredCourse:COURSES.some(c=>c.id===s.module_id),timeLimitMs,elapsedMs,fullChallenge:p.fullChallenge});
  return {id:s.id,guest,done,moduleId:s.module_id,mode:s.mode,serverNow,startedAt:s.started_at,deadline:s.deadline,timeLimitMs,total:p.items.length,answered,timedOut:!!p.timedOut,
   ...(lightweight?{compact:true}:{}),
   ...(p.adaptive?{adaptive:{...p.adaptive,nextLabel:DIFFICULTY_LABELS[p.adaptive.target]}}:{}),
-  leaderboard:{status,eligible:done&&status==='eligible',questionCount:LEADERBOARD_QUESTION_COUNT,timeLimitMinutes:LEADERBOARD_TIME_MINUTES},elapsedMs,
+  leaderboard:{status,eligible:done&&status==='eligible',questionCount:p.fullChallenge?FULL_CHALLENGE_QUESTION_COUNT:rankingCount(p.items.length),timeLimitMinutes:p.fullChallenge?null:LEADERBOARD_TIME_MINUTES},elapsedMs,
   items:p.items.map((q,i)=>{
    const selected=p.answers[i],reveal=done||selected!==undefined&&s.mode==='learn';
    return {
@@ -78,7 +78,7 @@ export async function finish(s:any,timedOut=false,retries=0):Promise<any>{
  if(s.completed_at)return s;const observedAt=Date.now();timedOut=timedOut||!!s.deadline&&observedAt>=s.deadline;s.completed_at=timedOut&&s.deadline?Math.min(observedAt,s.deadline):observedAt;s.data.timedOut=timedOut;
  const p=s.data as Payload,correct=p.items.reduce((n,q,i)=>n+Number(p.answers[i]===q.answer),0),elapsed=Math.max(1,s.completed_at-s.started_at);
  const statements=[db().prepare('UPDATE quiz_sessions SET payload=?,completed_at=? WHERE id=? AND completed_at IS NULL AND payload=?').bind(JSON.stringify(p),s.completed_at,s.id,s.payload)];
- const eligible=leaderboardStatus({total:p.items.length,answered:Object.keys(p.answers).length,mode:s.mode,guest:!!s.guest_id,timedOut,registeredCourse:COURSES.some(c=>c.id===s.module_id),timeLimitMs:s.deadline===null?null:s.deadline-s.started_at,elapsedMs:elapsed})==='eligible';
+ const eligible=leaderboardStatus({total:p.items.length,answered:Object.keys(p.answers).length,mode:s.mode,guest:!!s.guest_id,timedOut,registeredCourse:COURSES.some(c=>c.id===s.module_id),timeLimitMs:s.deadline===null?null:s.deadline-s.started_at,elapsedMs:elapsed,fullChallenge:p.fullChallenge})==='eligible';
  if(s.user_id)statements.push(db().prepare("INSERT OR IGNORE INTO attempts(id,user_id,module_id,mode,correct,total,elapsed_ms,completed_at,eligible) SELECT ?,?,?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM quiz_sessions WHERE id=? AND completed_at=? AND json_extract(payload,'$.abandoned') IS NULL)").bind(s.id,s.user_id,s.module_id,s.mode,correct,p.items.length,elapsed,s.completed_at,Number(eligible),s.id,s.completed_at));
  const result=await db().batch(statements);
  if(!result[0].meta.changes){const latest=await one('SELECT * FROM quiz_sessions WHERE id=?',s.id);latest.data=JSON.parse(latest.payload);if(latest.data.abandoned)throw new HttpError(410,'This session was quit.');if(latest.completed_at)return latest;if(retries>=3)throw new HttpError(409,'Another tab is saving. Please retry.');return finish(latest,timedOut,retries+1);}return s;
@@ -113,11 +113,12 @@ export async function createSession(userId:string|null,guestId:string|null,input
   recent=seen.flatMap(s=>{const p=JSON.parse(s.payload) as Payload;return Object.keys(p.answers).map(Number).sort((a,b)=>b-a).map(i=>p.answers[i]===p.items[i]?.answer);}).slice(0,30);
  }
  const ranked=!!userId&&questions.length===LEADERBOARD_QUESTION_COUNT;
+ const fullChallenge=!!userId&&questions.length===FULL_CHALLENGE_QUESTION_COUNT;
  const minutes=ranked?LEADERBOARD_TIME_MINUTES:Number(input.minutes);
- if(userId&&!ranked&&input.timed&&(!Number.isInteger(minutes)||minutes<1||minutes>180))throw new HttpError(400,'Time limit must be 1–180 minutes.');
- const now=Date.now(),id=crypto.randomUUID(),deadline=ranked?now+LEADERBOARD_TIME_MS:userId&&input.timed?now+minutes*60000:null;
+ if(userId&&!ranked&&!fullChallenge&&input.timed&&(!Number.isInteger(minutes)||minutes<1||minutes>180))throw new HttpError(400,'Time limit must be 1–180 minutes.');
+ const now=Date.now(),id=crypto.randomUUID(),deadline=ranked?now+LEADERBOARD_TIME_MS:userId&&!fullChallenge&&input.timed?now+minutes*60000:null;
  const adaptive=userId&&mode==='learn'&&input.adaptive===true?initialAdaptive(recent):undefined;
- const data:Payload={items:questions.map(q=>({...q,options:shuffled([0,1,2,3])})),answers:{},hints:[],nudges:{},...(adaptive?{adaptive}:{})};
+ const data:Payload={items:questions.map(q=>({...q,options:shuffled([0,1,2,3])})),answers:{},hints:[],nudges:{},...(fullChallenge?{fullChallenge:true}:{}),...(adaptive?{adaptive}:{})};
  if(adaptive)data.items=arrangeNext(data.items,0,adaptive.target);
  await run('INSERT INTO quiz_sessions(id,user_id,guest_id,module_id,mode,payload,started_at,deadline) VALUES(?,?,?,?,?,?,?,?)',id,userId,guestId,moduleId,mode,JSON.stringify(data),now,deadline);
  return {id,user_id:userId,guest_id:guestId,module_id:moduleId,mode,data,started_at:now,deadline,completed_at:null};
@@ -127,17 +128,19 @@ export async function accountData(userId:string){
  const [profile,attempts,bookmarks,active,stats]=await Promise.all([one('SELECT name,avatar,photo_key FROM profiles WHERE user_id=?',userId),query(`SELECT a.id,a.module_id AS moduleId,a.mode,a.correct,a.total,a.elapsed_ms AS elapsedMs,a.completed_at AS completedAt,CASE WHEN ${QUALIFYING_ATTEMPT_SQL} THEN 1 ELSE 0 END AS eligible FROM attempts a JOIN quiz_sessions s ON s.id=a.id WHERE a.user_id=? AND s.started_at>=? ORDER BY a.completed_at DESC LIMIT 100`,userId,epoch.at),query('SELECT question_id AS id,module_id AS moduleId,snapshot,created_at AS createdAt FROM bookmarks WHERE user_id=? ORDER BY created_at DESC',userId),one('SELECT id,module_id AS moduleId,completed_at AS completedAt FROM quiz_sessions WHERE user_id=? AND started_at>=? ORDER BY started_at DESC,id DESC LIMIT 1',userId,epoch.at),query('SELECT a.module_id AS moduleId,COUNT(*) AS attempts,SUM(a.correct) AS correct,SUM(a.total) AS total,AVG(100.0*a.correct/a.total) AS avg FROM attempts a JOIN quiz_sessions s ON s.id=a.id WHERE a.user_id=? AND s.started_at>=? GROUP BY a.module_id',userId,epoch.at)]);
  return {profile:profile?{name:profile.name,avatar:profile.avatar,photoUrl:profilePhotoUrl(profile.photo_key)}:null,attempts,stats,bookmarks:bookmarks.map(b=>({...b,question:findQuestion(b.moduleId,b.id)||JSON.parse(b.snapshot),snapshot:undefined})),active:active&&!active.completedAt?{id:active.id,moduleId:active.moduleId}:null};
 }
-export async function getLeaderboard(moduleId:string,userId:string){
+export async function getLeaderboard(moduleId:string,userId:string,questionCount:BoardCount=LEADERBOARD_QUESTION_COUNT){
  const epoch=await progressEpoch();
- if(!COURSES.some(c=>c.id===moduleId))throw new HttpError(400,'Choose a quiz to see its leaderboard.');
+ const course=COURSES.find(c=>c.id===moduleId);
+ if(!course||questionCount>course.bank.length)throw new HttpError(400,'This challenge is unavailable for this unit.');
+ const timeTie=questionCount===LEADERBOARD_QUESTION_COUNT?'elapsed_ms ASC,':'';
  const ranked=`WITH best_attempts AS (
-  SELECT a.*,p.name,p.avatar,p.photo_key,ROW_NUMBER() OVER(PARTITION BY a.user_id ORDER BY a.correct DESC,a.elapsed_ms ASC,a.completed_at ASC,a.id ASC) AS best
+  SELECT a.*,p.name,p.avatar,p.photo_key,ROW_NUMBER() OVER(PARTITION BY a.user_id ORDER BY a.correct DESC,${timeTie}a.completed_at ASC,a.id ASC) AS best
   FROM attempts a JOIN profiles p ON p.user_id=a.user_id JOIN quiz_sessions s ON s.id=a.id
-  WHERE a.module_id=? AND s.started_at>=? AND ${QUALIFYING_ATTEMPT_SQL}
+  WHERE a.module_id=? AND a.total=? AND s.started_at>=? AND ${QUALIFYING_ATTEMPT_SQL}
  ), board AS (
-  SELECT *,ROW_NUMBER() OVER(ORDER BY correct DESC,elapsed_ms ASC,completed_at ASC,id ASC) AS rank,COUNT(*) OVER() AS totalEntries FROM best_attempts WHERE best=1
+  SELECT *,ROW_NUMBER() OVER(ORDER BY correct DESC,${timeTie}completed_at ASC,id ASC) AS rank,COUNT(*) OVER() AS totalEntries FROM best_attempts WHERE best=1
  )`;
  const columns='rank,module_id AS moduleId,name,avatar,photo_key AS photoKey,mode,correct,total,elapsed_ms AS elapsedMs,completed_at AS completedAt,CASE WHEN user_id=? THEN 1 ELSE 0 END AS isYou';
- const [rows,myEntry]=await Promise.all([query(`${ranked} SELECT ${columns},totalEntries FROM board ORDER BY rank LIMIT 100`,moduleId,epoch.at,userId),one(`${ranked} SELECT ${columns},totalEntries FROM board WHERE user_id=?`,moduleId,epoch.at,userId,userId)]);
- return {moduleId,questionCount:LEADERBOARD_QUESTION_COUNT,timeLimitMinutes:LEADERBOARD_TIME_MINUTES,totalEntries:rows[0]?.totalEntries||0,rows:rows.map(({totalEntries,photoKey,...row})=>({...row,photoUrl:profilePhotoUrl(photoKey)})),myEntry:myEntry?(({totalEntries,photoKey,...row})=>({...row,photoUrl:profilePhotoUrl(photoKey)}))(myEntry):null};
+ const [rows,myEntry]=await Promise.all([query(`${ranked} SELECT ${columns},totalEntries FROM board ORDER BY rank LIMIT 100`,moduleId,questionCount,epoch.at,userId),one(`${ranked} SELECT ${columns},totalEntries FROM board WHERE user_id=?`,moduleId,questionCount,epoch.at,userId,userId)]);
+ return {moduleId,questionCount,timeLimitMinutes:questionCount===LEADERBOARD_QUESTION_COUNT?LEADERBOARD_TIME_MINUTES:null,totalEntries:rows[0]?.totalEntries||0,rows:rows.map(({totalEntries,photoKey,...row})=>({...row,photoUrl:profilePhotoUrl(photoKey)})),myEntry:myEntry?(({totalEntries,photoKey,...row})=>({...row,photoUrl:profilePhotoUrl(photoKey)}))(myEntry):null};
 }

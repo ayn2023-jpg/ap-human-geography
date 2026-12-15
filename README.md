@@ -24,7 +24,7 @@ To build locally, run npm ci in the desktop folder, then npm run package with th
   mark cards to review again. Full-screen cards support keyboard navigation.
 - Use the searchable, printable glossary and population calculator. The calculator
   shows the formulas for birth and death rates, natural increase, and net migration.
-- Sign in to save quiz progress and bookmarks or compete on a unit leaderboard.
+- Sign in to save quiz progress and bookmarks or compete on a unit leaderboard. Ranked challenges are available as 50 questions with a fixed timer or 100 untimed questions in units with a large enough bank.
 
 | Unit | Topics |
 | --- | --- |
