@@ -1,23 +1,35 @@
-/* Atlas uses violet throughout. Course colors identify individual units. */
+/* Near-black surfaces and one violet action color. Course hues stay on their cards. */
+:root {
+ --bg:#09090d;
+ --panel:#14141b;
+ --line:#32323e;
+ --text:#f5f4f8;
+ --muted:#aaaab8;
+ --accent:#ad91f3;
+ --violet:var(--accent);
+ --primary-fill:#603ab2;
+ --primary-hover:#704bc0;
+ --primary-text:#fff;
+}
 body {
  --tone-gold:#f3cb75; --tone-teal:#79d6c0; --tone-rose:#f2a4b5; --tone-blue:#83baff; --tone-green:#a7d67d;
 }
 body {
- --unit-edge:color-mix(in srgb,var(--accent) 32%,#242a36);
- --unit-surface:color-mix(in srgb,var(--accent) 10%,#111621);
- --unit-selected:color-mix(in srgb,var(--accent) 24%,#141922);
- --unit-ink:color-mix(in srgb,var(--accent) 46%,white);
+ --unit-edge:var(--line);
+ --unit-surface:var(--panel);
+ --unit-selected:#251c36;
+ --unit-ink:var(--text);
 }
 .app-shell {
  min-height:100dvh;
- background:radial-gradient(ellipse at 74% -10%,color-mix(in srgb,var(--accent) 13%,transparent),transparent 65%),var(--bg);
+ background:radial-gradient(ellipse 66rem 31rem at 75% 0%,#251739 0%,transparent 72%),var(--bg);
 }
 body .main-content { background:none; }
 body :is(.sidebar,.mobile-header,.mobile-study-nav,.question-card,.results-page .result-ranking,.question-map,.modal,.review-list details,.tools-panel,.tools-sources,.online-panel) {
  background:var(--unit-surface);border-color:var(--unit-edge);
 }
 body :is(.setup-eligibility,.fixed-time-card,.ranked-session-strip,.leader-note,.leader-table,.history button,.section-title>.pill,.leader-table th,.stats-grid article,.active-session,.answer:not(.correct,.incorrect,.selected)) {
- background:color-mix(in srgb,var(--accent) 7%,#151a25);border-color:var(--unit-edge);
+ background:#17171f;border-color:var(--unit-edge);
 }
 body :is(.answer.selected:not(.correct,.incorrect),.setup-eligibility.qualifies,.board-format-picker [aria-pressed=true],.welcome-metrics) { border-color:var(--unit-edge); }
 body :is(.track,.flashcard-track,.quiz-page .pill,.flash-stage-header,.flashcard .flashcard-meta>span:first-child,.flashcard-jump select,.flash-expand,.flashcard .flash-review-mark:not([aria-pressed=true]),.difficulty-tag,.sidebar .saved-count,.switch) {
@@ -28,8 +40,8 @@ body :is(.flash-content.flipped h2,.result-hero h1,.quiz-progress b,.question-ca
 body :is(.sidebar nav button.active,.sidebar nav button:focus-visible,.flashcard .btn:focus-visible,.flash-exit:focus-visible) { outline-color:var(--accent); }
 body .sidebar nav button.active { box-shadow:inset 3px 0 var(--accent); }
 body .flashcard .flash-review-mark[aria-pressed=true] { background:var(--unit-selected);color:var(--unit-ink);border-color:var(--unit-edge); }
-body :is(.challenge-banner,.overview-shortcuts .feature-tile) { background:linear-gradient(125deg,var(--unit-selected),var(--unit-surface));border-color:var(--unit-edge); }
-body .study-music { background:color-mix(in srgb,var(--accent) 9%,#141722);border-color:color-mix(in srgb,var(--accent) 34%,#2d3140); }
+body :is(.challenge-banner,.overview-shortcuts .feature-tile) { background:linear-gradient(125deg,#1c1629,var(--unit-surface));border-color:var(--unit-edge); }
+body .study-music { background:var(--panel);border-color:var(--line); }
 
 /* Catalog tiles use their own palette, even on the general overview. */
 :is(.course-card,.preview-course,.course-tone,.board-course-tabs>button).amber { --card-accent:var(--tone-gold); }
@@ -41,16 +53,16 @@ body .study-music { background:color-mix(in srgb,var(--accent) 9%,#141722);borde
  --course-tint:var(--card-accent,var(--accent));
  --card-edge:color-mix(in srgb,var(--course-tint) 39%,#282c39);
 }
-.overview-page .course-card { background:linear-gradient(155deg,color-mix(in srgb,var(--course-tint) 11%,#161a25),#111620 70%);border-color:var(--card-edge); }
-.overview-page .course-card .course-top { background:linear-gradient(120deg,color-mix(in srgb,var(--course-tint) 27%,#141824),color-mix(in srgb,var(--course-tint) 10%,#141824)); }
+.overview-page .course-card { background:linear-gradient(155deg,#181820,#121218 70%);border-color:var(--card-edge); }
+.overview-page .course-card .course-top { background:linear-gradient(120deg,color-mix(in srgb,var(--course-tint) 17%,#15151d),#16161e); }
 .overview-page .course-card .course-top::after { background:linear-gradient(90deg,transparent,var(--card-edge),transparent); }
 .overview-page .course-card :is(.course-icon,.course-code,.card-art,.course-board-link,.course-learn-link) { color:var(--course-tint); }
 .overview-page .course-card .course-icon { background:color-mix(in srgb,var(--course-tint) 19%,#171b25);border-color:var(--card-edge); }
-.overview-page .course-card .course-start { background:var(--course-tint);color:#151821; }
-.overview-page .course-card .course-start:hover { background:color-mix(in srgb,var(--course-tint) 70%,white); }
+.overview-page .course-card .course-start { background:color-mix(in srgb,var(--course-tint) 12%,#171720);color:var(--course-tint);border-color:var(--card-edge); }
+.overview-page .course-card .course-start:hover { background:color-mix(in srgb,var(--course-tint) 21%,#171720); }
 .overview-page .course-card .course-track i { background:var(--course-tint); }
 .overview-page .course-card .topic-chips span { border-color:var(--card-edge); }
-.preview-course { border-color:var(--card-edge);background:linear-gradient(120deg,color-mix(in srgb,var(--course-tint) 14%,#171a25),#121722); }
+.preview-course { border-color:var(--card-edge);background:linear-gradient(120deg,color-mix(in srgb,var(--course-tint) 8%,#181820),#14141b); }
 .preview-course :is(.preview-course-icon,.preview-course-copy small,.preview-course-count b) { color:var(--course-tint);border-color:var(--card-edge); }
  .board-course-tabs>button .board-tab-icon { color:var(--course-tint);border-color:var(--card-edge);background:color-mix(in srgb,var(--course-tint) 14%,#141925); }
 .tools-units .course-tone { display:flex;gap:9px;align-items:center; }
@@ -100,7 +112,7 @@ body .study-music { background:color-mix(in srgb,var(--accent) 9%,#141722);borde
 .flash-stage .flash-stage-main { display:grid; grid-template-rows:minmax(0,1fr); place-items:center; position:relative; }
 .flash-stage .flash-stage-main:has(.flash-stage-error) { grid-template-rows:auto minmax(0,1fr); }
 .flash-stage .flash-stage-main .flashcard { inline-size:min(100%,860px); block-size:min(100%,690px); place-self:center; }
-body .flash-stage { background:radial-gradient(ellipse at 50% 0,var(--unit-selected),var(--unit-surface) 68%); }
+body .flash-stage { background:radial-gradient(ellipse at 50% 0,#21172f,var(--bg) 68%); }
 @media(max-width:520px){
  .welcome-copy { text-align:center; }
  .welcome-copy :is(.eyebrow,.welcome-note,.welcome-challenge) { justify-content:center; margin-inline:auto; }
@@ -114,3 +126,27 @@ body .flash-stage { background:radial-gradient(ellipse at 50% 0,var(--unit-selec
 body .board-course-tabs>button.selected { background:var(--unit-selected);border-color:var(--accent); }
 body .board-course-tabs>button.selected :is(b,small) { color:var(--unit-ink); }
 body .board-course-tabs>button.selected .board-tab-icon { color:var(--course-tint);background:color-mix(in srgb,var(--course-tint) 14%,#141925);border-color:var(--card-edge); }
+
+/* Give the accent to actions and focus, with neutral surfaces behind text. */
+body :is(.btn.primary,.board-hero .btn.primary) { background:var(--primary-fill);color:var(--primary-text);border-color:#7f5bd0;box-shadow:none; }
+body :is(.btn.primary,.board-hero .btn.primary):hover:not(:disabled) { background:var(--primary-hover);color:var(--primary-text); }
+body :is(.btn.secondary,.flash-expand,.presence-toggle,.study-music-trigger,.question-presets button,.mode-options button) {
+ background:#20202a;color:var(--text);border-color:#41414f;
+}
+body :is(.btn.secondary,.flash-expand,.presence-toggle,.question-presets button,.mode-options button):hover:not(:disabled) { background:#2a2736;border-color:#736392; }
+body :is(.btn.secondary[aria-pressed=true],.sidebar nav button.active,.mobile-study-nav [aria-current=page],.question-presets button.selected,.mode-options button.selected,.segmented button.active,.preview-unit-picker button[aria-pressed=true],.tools-picker button[aria-pressed=true]) {
+ background:var(--unit-selected);color:var(--text);border-color:#8066b1;
+}
+body .answer.selected:not(.correct,.incorrect) { background:#251c36;color:var(--text);border-color:var(--accent); }
+body .answer.selected:not(.correct,.incorrect) .letter { color:#181222;background:var(--accent); }
+body .brand-symbol { background:#2a2040;color:#d2bffb;border-color:#674f9c;box-shadow:none; }
+body .welcome h1 em { color:var(--accent); }
+body :is(.welcome .intro,.welcome-note,.caption,.fine,.muted,.course-progress,.course-meta,.course-scope,.topic-chips span,.quiz-progress,.question-map p,.flash-content p,.board-hero p,.board-footnote,.tools-hero p,.tools-panel-heading p,.setup-footer .fine,.fixed-time-card p) { color:var(--muted); }
+body :is(.welcome-header,.mobile-header,.mobile-study-nav,.sidebar) { background:#101017;border-color:var(--line); }
+body :is(.board-hero,.tools-hero,.result-hero,.flashcard,.community-hero) {
+ background:radial-gradient(ellipse at 92% 0%,#261b38,transparent 63%),var(--panel);
+ border-color:var(--line);
+}
+body :is(.community-section,.podium-card,.board-metrics>div,.online-panel,.modal) { background:var(--panel);border-color:var(--line); }
+body .course-preview::before { background:radial-gradient(ellipse,#593b8630,transparent 67%); }
+body :is(button,a,input,select,summary):focus-visible { outline:2px solid var(--accent);outline-offset:3px; }
