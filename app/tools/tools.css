@@ -1,12 +1,12 @@
 .tools-page.atlas-centered-page {
- --study-canvas:#0d0c11;
- --study-panel:#17151d;
- --study-tile:#1d1a24;
- --study-line:#393442;
- --study-ink:#f4f0fa;
- --study-muted:#bcb4c7;
- --study-accent:#bda5f4;
- --study-action:#6741a9;
+ --study-canvas:var(--bg);
+ --study-panel:var(--panel);
+ --study-tile:var(--atlas-raised);
+ --study-line:var(--line);
+ --study-ink:var(--text);
+ --study-muted:var(--muted);
+ --study-accent:var(--atlas-focus);
+ --study-action:var(--primary-fill);
  width:min(100%,1240px);
  max-width:none;
  margin-inline:auto;
@@ -63,8 +63,8 @@ body .tools-page .tools-courses .course-tone {
  background:transparent;
  color:var(--study-ink);
 }
-body .tools-page .tools-courses .course-tone[aria-current=page] { background:#2b2040; border-color:#65537e; }
-body .tools-page .tools-courses .course-tone:hover { background:#292431; border-color:var(--study-line); }
+body .tools-page .tools-courses .course-tone[aria-current=page] { background:var(--atlas-selected); border-color:transparent; }
+body .tools-page .tools-courses .course-tone:hover { background:var(--atlas-raised); border-color:var(--study-line); }
 body .tools-page .tools-courses .course-tone > svg { opacity:.9; }
 .tools-page .course-tone small { display:block; font-size:.6875rem; color:var(--study-muted); }
 body .tools-page .course-tone .tool-unit-title { display:block; font-size:.8125rem; line-height:1.35; }
@@ -91,7 +91,7 @@ body .tools-page .tools-picker .btn {
 }
 body .tools-page :is(.tools-picker,.tools-deck-queues) .btn.primary {
  background:var(--study-action);
- border-color:#8362b9;
+ border-color:transparent;
  color:white;
 }
 

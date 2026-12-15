@@ -199,13 +199,13 @@
  font-size:.8125rem;
  padding-inline:8px;
 }
-.tools-page .atlas-flashcard .flashcard-tools .btn[aria-pressed=true] { color:var(--study-accent); border-color:#8362b9; }
+.tools-page .atlas-flashcard .flashcard-tools .btn[aria-pressed=true] { color:var(--study-ink); background:var(--atlas-selected); border-color:var(--study-line); }
 .tools-page .atlas-flashcard .flashcard-track {
- background:#292333;
+ background:var(--study-tile);
  height:3px;
  overflow:hidden;
 }
-.tools-page .atlas-flashcard .flashcard-track i { background:var(--study-accent); }
+.tools-page .atlas-flashcard .flashcard-track i { background:var(--primary-hover); }
 .tools-page .atlas-flashcard .flash-content {
  gap:10px;
  min-height:230px;
@@ -244,7 +244,7 @@
  gap:8px;
  padding:10px 12px;
  border-top:1px solid var(--study-line);
- background:#131119;
+ background:var(--atlas-subtle);
  border-radius:0 0 12px 12px;
 }
 .tools-page .atlas-flashcard .flash-actions .btn {
@@ -254,7 +254,7 @@
  font-size:.875rem;
 }
 .tools-page .atlas-flashcard .flash-actions .primary { background:var(--study-action); }
-.tools-page .atlas-flashcard .flash-actions .primary:hover { background:#7550b5; }
+.tools-page .atlas-flashcard .flash-actions .primary:hover { background:var(--primary-hover); }
 .tools-page .flash-stage {
  background:var(--study-canvas);
  color:var(--study-ink);
