@@ -162,6 +162,47 @@ body .flash-stage-header { background:var(--atlas-surface-sunken); border-color:
 .flash-stage .flash-content { overflow-wrap:anywhere; }
 .flash-exit { min-height:44px; }
 
+.overview-page .page-title { margin-bottom:18px; flex-wrap:wrap; gap:8px; }
+.overview-page .page-title .btn { min-height:44px; }
+.overview-page .course-grid { gap:14px; align-items:start; }
+.overview-page .course-card .course-top {
+ height:auto;
+ min-height:0;
+ padding:12px 16px;
+ display:flex;
+ justify-content:flex-start;
+ align-items:center;
+ gap:10px;
+}
+.overview-page .course-top .course-icon { width:36px; height:36px; }
+.overview-page .course-top .course-icon svg { width:20px; height:20px; }
+.overview-page .course-body { padding:16px; }
+.overview-page .course-body>p { min-height:0; font-size:.8125rem; color:var(--muted); }
+.overview-page .course-actions { gap:8px; }
+.overview-page :is(.course-actions a,.course-actions button,.course-board-link) { min-height:44px; }
+.overview-progress,.deck-options {
+ margin-block:12px;
+ padding-inline:12px;
+ border:1px solid var(--line);
+ border-radius:10px;
+ background:var(--atlas-surface-sunken);
+}
+.overview-progress>summary,.deck-options>summary,.course-details>summary {
+ min-height:44px;
+ align-content:center;
+ color:var(--muted);
+ font-size:.8125rem;
+ cursor:pointer;
+}
+.overview-progress .stats-grid { margin-block:0 12px; }
+.deck-options[open] { padding-bottom:12px; }
+.course-details[open] { padding-bottom:8px; }
+
+@media screen and (max-width:600px) {
+ .overview-progress .stats-grid { grid-template-columns:1fr; }
+ .overview-progress .stats-grid article { flex-direction:row; }
+}
+
 @media screen and (max-width:760px) {
  .app-shell { --phone-header:calc(56px + env(safe-area-inset-top)); }
  body .mobile-header {

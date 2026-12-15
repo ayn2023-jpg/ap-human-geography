@@ -69,13 +69,13 @@ export default function StudyDeck({title,unit,studyKey,questions,savedIds}:Props
  return <section className="tools-panel tools-cards">
   <div className="tools-panel-heading"><div><h2>{title}</h2><p>{matches.length} of {deck.length} core flashcards</p></div>
    <button type="button" className="btn secondary" onClick={shuffle} disabled={matches.length<2}><Shuffle size={16}/>Shuffle</button></div>
-  <div className="tools-deck-controls">
+  <details className="deck-options"><summary>Filter cards and track progress</summary><div className="tools-deck-controls">
    <label className="study-topic-filter"><span>Topic</span><select value={topic} onChange={event=>{setTopic(event.target.value);select(0);}}><option value="all">All topics</option>{topics.map(value=><option key={value}>{value}</option>)}</select></label>
    <label className="search tools-search"><Search size={17}/><input type="search" aria-label="Search flashcards" placeholder="Search flashcards" value={filter} onChange={event=>{setFilter(event.target.value);select(0);}}/></label>
    <button className="btn secondary study-review-filter" type="button" aria-pressed={reviewOnly} onClick={()=>{setReviewOnly(!reviewOnly);select(0);}}><Flag size={15}/>Review list <span>{reviewCount}</span></button>
   </div>
   <div className="study-known-summary"><div><strong>{knownCount} of {deck.length} marked known</strong><progress aria-label="Cards marked known" max={Math.max(1,deck.length)} value={knownCount}/></div>
-   <button type="button" className="btn secondary" disabled={nextUnknown<0} onClick={()=>select(nextUnknown)}>Next unlearned card</button></div>
+   <button type="button" className="btn secondary" disabled={nextUnknown<0} onClick={()=>select(nextUnknown)}>Next unlearned card</button></div></details>
   {question?<StudyFlashcards question={question} position={currentIndex} total={matches.length} unitLabel={title} flipped={flipped} busy={busy} error={error}
    onSelect={select} onFlip={()=>setFlipped(value=>!value)} marked={review.includes(question.id)} known={known.includes(question.id)} reviewOnly={reviewOnly}
    onReview={()=>mark(studyKey,review,setReview)} onKnown={()=>mark(knownKey,known,setKnown)} onSave={savedIds?bookmark:undefined} saved={saved.includes(question.id)}/>
