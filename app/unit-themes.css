@@ -56,14 +56,7 @@
 .online-panel .presence-filters button { flex:1; }
 .online-panel .presence-filters button[aria-pressed=true] { background:#302746; border-color:#8873aa; color:#fff; }
 .online-panel .presence-people { list-style:none; margin:0; padding:0; max-height: min(36vh,17rem); overflow-y:auto; }
-.online-panel .presence-people button { width:100%; border:0; border-radius:6px; display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:9px; padding:7px; text-align:left; color:#eef0f8; }
-.online-panel .presence-people button:hover { background:#25283b; }
 .presence-people small { display:block; color:#bfc4d7; }
-.presence-profile { display:grid; gap:7px; }
-.presence-profile .presence-back { justify-self:start; display:inline-flex; align-items:center; gap:6px; }
-.presence-profile dl { margin:0; }
-.presence-profile dl div { display:flex; justify-content:space-between; gap:12px; border-top:1px solid #35394c; padding:6px 0; }
-.presence-profile dd { margin:0; }
 
 /* The active unit supplies the accent across the workspace and its dialogs. */
 [data-unit-theme] {

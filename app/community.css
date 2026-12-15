@@ -1,0 +1,51 @@
+.atlas-utility-row { display:flex; flex-wrap:wrap; justify-content:flex-end; align-items:flex-start; gap:8px; margin-bottom:12px; }
+.welcome-main>.atlas-utility-row { padding-top:10px; }
+.atlas-utility-row .online-presence { margin:0; }
+.atlas-utility-row .study-music-trigger { min-height:36px; padding:5px 10px; }
+.online-panel { width:min(22rem,calc(100vw - 28px)); }
+.online-panel .presence-people a { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:10px; padding:9px 7px; border-radius:8px; color:var(--text); }
+.online-panel .presence-people a:hover { background:var(--unit-selected,#28223a); }
+.presence-people a small { display:flex; align-items:center; gap:6px; }
+.presence-people .avatar { width:32px; height:32px; font-size:16px; }
+.atlas-extra-page { max-width:980px; margin:auto; padding:20px clamp(14px,4vw,44px) 46px; }
+.extra-nav { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:18px; }
+.extra-heading { margin-bottom:20px; }
+.extra-heading p { color:#bfc4d7; margin-top:5px; }
+.community-hero { display:flex; align-items:center; gap:20px; padding:clamp(18px,4vw,34px); border:1px solid #4c405f; border-radius:18px; background:radial-gradient(ellipse at 84% 0%,#412d62,transparent 73%),#181523; }
+.community-hero .avatar { width:clamp(52px,12vw,86px); height:clamp(52px,12vw,86px); font-size:clamp(24px,6vw,39px); flex:none; }
+.community-hero>div { min-width:0; }
+.community-hero h1 { font-size:clamp(25px,7vw,42px); overflow-wrap:anywhere; }
+.community-status { display:flex; align-items:center; gap:8px; color:#c4c6d7; }
+.community-email { display:inline-block; color:var(--accent); overflow-wrap:anywhere; margin-top:6px; }
+.community-section { display:grid; gap:14px; padding:clamp(15px,3vw,25px); border:1px solid #343044; border-radius:16px; background:#151722; margin-top:16px; }
+.community-section h2 { display:flex; align-items:center; gap:9px; font-size:clamp(19px,4vw,24px); }
+.community-section>.btn { justify-self:start; }
+.community-section>p { color:#bdc2d6; max-width:60ch; }
+.community-metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,132px),1fr)); gap:9px; }
+.community-metrics article { display:grid; gap:4px; padding:12px; border:1px solid #3b334c; border-radius:10px; background:#1d1929; }
+.community-metrics svg { color:#c8b0ff; }
+.community-metrics strong { font-size:clamp(20px,5vw,29px); font-variant-numeric:tabular-nums; }
+.community-metrics span,.community-rows small { color:#b2b5c9; }
+.community-rows article { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:9px 0; border-top:1px solid #343044; }
+.community-rows article>div:last-child { text-align:right; }
+.community-rows small { display:block; }
+.settings-stack fieldset { margin:0; border:0; padding:0; min-width:0; }
+.settings-row { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:13px 0; border-bottom:1px solid #343044; }
+.settings-row small { display:block; color:#bdc2d6; }
+.settings-row input { width:20px; height:20px; flex:none; accent-color:var(--accent); }
+.settings-actions { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:13px; }
+.study-music { width:min(94vw,540px); }
+.study-music h2 { display:flex; align-items:center; gap:8px; }
+.study-music>p { margin:9px 0; }
+.music-files,.music-current,.music-queue { display:grid; gap:7px; margin-top:12px; min-width:0; }
+.music-files input,.music-current audio { width:100%; }
+.music-current audio:not([controls]) { display:none; }
+.music-current strong,.music-queue button { overflow-wrap:anywhere; }
+.music-actions,.music-queue>div { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.music-actions label { display:flex; align-items:center; gap:6px; }
+.music-queue>div { justify-content:space-between; }
+.music-queue ol { max-height:23vh; overflow:auto; padding-left:22px; }
+.music-queue li button { text-align:left; white-space:normal; }
+.music-queue [aria-current=true] { color:var(--accent); }
+.music-error { color:#ffd5d4; }
+@media(max-width:760px){.atlas-utility-row .study-music-trigger,.atlas-utility-row .presence-toggle { min-height:44px; }}

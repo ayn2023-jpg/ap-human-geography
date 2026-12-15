@@ -1,4 +1,4 @@
-import {getDirectory,getPublicProfile,updatePresence} from '../../../lib/live-presence';
+import {getDirectory,getProfileSharing,getPublicProfile,saveProfileSharing,updatePresence} from '../../../lib/live-presence';
 import {saveProfile,getProfilePhoto} from '../../../lib/profile-service';
 import {progressEpoch} from '../../../lib/progress-reset';
 import {studyCollection} from '../../../lib/study-content';
@@ -28,8 +28,13 @@ async function handle(req:Request){try{
  }
  const auth=()=>{if(!uid)throw new HttpError(401,'Sign in with ChatGPT to unlock this feature.');return uid;};
  if(path[0]==='profile-photo'&&path.length===2&&req.method==='GET'){auth();return await getProfilePhoto(path[1]);}
+ if(path[0]==='profile-sharing'&&path.length===1){
+  const id=auth();
+  if(req.method==='GET')return json(await getProfileSharing(id));
+  if(req.method==='POST'&&user)return json(await saveProfileSharing(id,user.email,body));
+ }
  if(path[0]==='presence'&&req.method==='GET'){
-  if(path[1]==='profiles'&&path.length===3)return json(await getPublicProfile(path[2]));
+  if(path[1]==='profiles'&&path.length===3)return json(await getPublicProfile(path[2],uid));
   if(path[1]==='directory'&&path.length===2){
    const params=new URL(req.url).searchParams;
    const page=Number(params.get('page')??0);

@@ -34,6 +34,9 @@ To build locally, run npm ci in the desktop folder, then npm run package with th
 | 3B | Religion and Ethnicity, with Blooket-focused practice |
 | 4 | Political Geography, based on the Chapter 8 class slides |
 
+- Open the online directory to see Atlas profile pages. Settings controls sharing for ranked accomplishments, study totals, recent results, approximate last visit, and email.
+- Play local audio files from Music on Atlas or from Settings. Audio is played in the browser.
+
 ## Run locally
 
 Install Node.js **22.13 or newer**, then run:

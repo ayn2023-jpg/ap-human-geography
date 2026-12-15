@@ -10,6 +10,9 @@ import "./study-assistant.css";
 import "./study-flashcards.css";
 import "./mobile.css";
 import "./unit-themes.css";
+import "./community.css";
+import StudyMusic from "./study-music";
+import {PresenceProvider} from "./online-presence";
 
 export const metadata: Metadata = {
   title: "Atlas · AP Human Geography",
@@ -30,7 +33,7 @@ export default function RootLayout({
       <head>
         <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased"><PresenceProvider>{children}<StudyMusic/></PresenceProvider></body>
     </html>
   );
 }
