@@ -96,10 +96,11 @@ body .tools-page :is(.tools-picker,.tools-deck-queues) .btn.primary {
 }
 
 body .tools-page :is(.tools-panel,.tools-sources) {
- padding:clamp(14px,3vw,24px);
- border-radius:14px;
- background:var(--study-panel);
- border:1px solid var(--study-line);
+ padding:clamp(14px,3vw,28px);
+ border-radius:var(--atlas-radius);
+ background:var(--atlas-sheen),var(--atlas-glass);
+ border:1px solid var(--atlas-glass-line);
+ box-shadow:var(--atlas-shadow);
 }
 .tools-panel-heading {
  display:flex;

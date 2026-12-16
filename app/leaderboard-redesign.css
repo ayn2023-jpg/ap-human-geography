@@ -90,7 +90,10 @@
  line-height:1.12; font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:-.035em;
 }
 
-.atlas-rank-standings,.atlas-rank-rules { border:1px solid var(--rank-border); border-radius:14px; background:var(--rank-surface); }
+.atlas-rank-standings,.atlas-rank-rules {
+ border:1px solid var(--atlas-glass-line); border-radius:var(--atlas-radius);
+ background:var(--atlas-sheen),var(--atlas-glass); box-shadow:var(--atlas-shadow);
+}
 .atlas-rank-list-header,.atlas-rank-filters {
  display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px;
  padding:12px clamp(12px,2.4cqw,22px);
