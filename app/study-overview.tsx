@@ -5,7 +5,7 @@ import {BookOpen,Bookmark,ChartNoAxesColumn,Clock3,Target,Trophy} from 'lucide-r
 import {courseIcon} from './course-icon';
 
 type Course = {
- id:string; code:string; title:string; count:number; icon:string;
+ id:string; code:string; title:string; count:number; icon:string; color:string;
  description:string; scopeNote:string; topics:string[];
 };
 type Attempt = {
@@ -64,7 +64,7 @@ export default function StudyOverview({
      {courses.map(course=>{
       const Icon=courseIcon(course.icon),stats=statsFor(course.id);
       return <article className="atlas-course-row" key={course.id}>
-       <span className="atlas-course-glyph"><Icon size={22}/></span>
+       <span className={'atlas-course-glyph course-tone '+course.color}><Icon size={22}/></span>
        <div className="atlas-course-main">
         <p className="atlas-course-meta">{course.code.toLowerCase().replace('unit','Unit')} <span aria-hidden="true">·</span> {course.count} questions</p>
         <h3>{course.title}</h3>

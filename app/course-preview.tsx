@@ -9,6 +9,7 @@ type PreviewCourse = {
  code:string;
  title:string;
  icon:string;
+ color:string;
  topics:string[];
  count:number;
 };
@@ -23,7 +24,7 @@ export default function CoursePreview({courses}:{courses:PreviewCourse[]}){
    {courses.map(item=>{
     const Icon=courseIcon(item.icon);
     return <button key={item.id} type="button" aria-pressed={item.id===course.id} onClick={()=>setSelected(item.id)}>
-     <Icon size={19}/><span>{item.title}</span><small>{item.code.replace('UNIT ','')}</small>
+     <span className={'atlas-catalog-icon course-tone '+item.color}><Icon size={19}/></span><span>{item.title}</span><small>{item.code.replace('UNIT ','')}</small>
     </button>;
    })}
   </div>
