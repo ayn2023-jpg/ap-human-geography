@@ -281,3 +281,43 @@
 @media screen and (orientation:landscape) and (max-height:500px) {
  .tools-page .flash-stage .atlas-flashcard .flash-content { padding-block:10px; }
 }
+
+.tools-page .flash-stage[open] { grid-template-rows:minmax(0,1fr); }
+.tools-page .flash-stage-viewport {
+ display:grid;
+ grid-template-rows:auto minmax(0,1fr) auto;
+ min-block-size:0;
+ inline-size:100%;
+ background:var(--atlas-aurora),var(--bg);
+ color:var(--text);
+}
+.tools-page .flash-stage-viewport:fullscreen { inline-size:100%; block-size:100%; }
+.tools-page .flash-stage-viewport::backdrop { background:var(--bg); }
+.tools-page .flash-stage .flash-stage-header { gap:6px 14px; }
+.tools-page .flash-stage-controls {
+ display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:6px;
+}
+.tools-page .flash-stage-controls .btn { min-height:44px; }
+.tools-page .flash-stage-controls .btn[aria-pressed=true] {
+ background:var(--atlas-selected); border-color:var(--line); color:var(--text);
+}
+.tools-page .flash-stage .flash-stage-main .atlas-flashcard {
+ inline-size:min(100%,1080px);
+ max-inline-size:none;
+ block-size:100%;
+ border-color:var(--atlas-glass-line);
+ background:var(--atlas-sheen),var(--atlas-glass);
+ box-shadow:var(--atlas-shadow);
+}
+.tools-page .flash-stage .atlas-flashcard .flash-content { padding-inline:clamp(12px,4vw,48px); }
+.tools-page .flash-stage .atlas-flashcard .flash-content.flipped .flash-face-label { color:#a9cfdb; }
+.tools-page .flash-stage .atlas-flashcard[data-large-text] .flash-content h2 { font-size:clamp(1.5rem,4vw,2.65rem); }
+.tools-page .flash-stage .atlas-flashcard[data-large-text] .flash-content>p { font-size:clamp(1.0625rem,2vw,1.25rem); }
+.tools-page .flash-stage-error[role=status] { color:var(--muted); }
+@media (max-width:520px) {
+ .tools-page .flash-stage .flash-stage-header { flex-wrap:wrap; }
+ .tools-page .flash-stage-controls .btn { font-size:.8125rem; padding-inline:8px; }
+}
+@media (orientation:landscape) and (max-height:500px) {
+ .tools-page .flash-stage .flash-stage-header { padding-block:max(4px,env(safe-area-inset-top)) 4px; }
+}

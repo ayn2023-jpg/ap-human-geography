@@ -1,7 +1,7 @@
 'use client';
 
 import {useId,useLayoutEffect,useRef,useState,type KeyboardEvent} from 'react';
-import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,Bookmark,Check,Flag,Maximize,Minimize,RotateCcw} from 'lucide-react';
+import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,Bookmark,Check,Flag,Maximize,Minimize,RotateCcw,Type} from 'lucide-react';
 import type {Question} from '../lib/courses';
 import ConceptCoach from './concept-coach';
 import Visual from './question-visual';
@@ -28,8 +28,13 @@ type Props = {
 
 export default function StudyFlashcards({question,position,total,unitLabel,flipped,saved,marked,known,onKnown,reviewOnly,unlearnedOnly,busy,error,onSelect,onFlip,onSave,onReview}:Props){
  const [expanded,setExpanded]=useState(false);
+ const [largeText,setLargeText]=useState(false);
+ const [canFillScreen,setCanFillScreen]=useState(false);
+ const [fillingScreen,setFillingScreen]=useState(false);
+ const [screenNotice,setScreenNotice]=useState('');
  const [inlineHeight,setInlineHeight]=useState(0);
  const dialog=useRef<HTMLDialogElement>(null);
+ const viewport=useRef<HTMLDivElement>(null);
  const card=useRef<HTMLElement>(null);
  const scroll=useRef<HTMLDivElement>(null);
  const heading=useRef<HTMLHeadingElement>(null);
@@ -41,6 +46,7 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
 
  useLayoutEffect(()=>{
   const stage=dialog.current;
+  const surface=viewport.current;
   if(!expanded||!stage){
    if(returnFocus.current){
     returnFocus.current=false;
@@ -52,7 +58,13 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
   document.body.style.overflow='hidden';
   stage.showModal();
   heading.current?.focus({preventScroll:true});
+  setCanFillScreen(document.fullscreenEnabled&&typeof surface?.requestFullscreen==='function');
+  function syncFullscreen(){setFillingScreen(!!surface&&document.fullscreenElement===surface);}
+  document.addEventListener('fullscreenchange',syncFullscreen);
+  syncFullscreen();
   return ()=>{
+   document.removeEventListener('fullscreenchange',syncFullscreen);
+   if(surface&&document.fullscreenElement===surface)void document.exitFullscreen().catch(()=>{});
    stage.close();
    document.body.style.overflow=overflow;
   };
@@ -74,9 +86,22 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
  },[flipped,expanded]);
 
  function open(){
+  setScreenNotice('');
   setInlineHeight(card.current?.getBoundingClientRect().height??0);
   returnFocus.current=true;
   setExpanded(true);
+ }
+
+ async function toggleScreen(){
+  const surface=viewport.current;
+  if(!surface)return;
+  setScreenNotice('');
+  try{
+   if(document.fullscreenElement===surface)await document.exitFullscreen();
+   else await surface.requestFullscreen();
+  }catch{
+   setScreenNotice('Browser full screen is unavailable. You can still study in this view.');
+  }
  }
 
  function selectCard(next:number,focusCard=false){
@@ -98,6 +123,11 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
   const target=event.target;
   if(event.defaultPrevented||event.nativeEvent.isComposing||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
   if(target instanceof Element&&target.closest('input,select,textarea,summary,a,[contenteditable]'))return;
+  if(event.key.toLowerCase()==='f'&&!expanded&&!event.repeat){
+   event.preventDefault();
+   open();
+   return;
+  }
   const arrowFlip=event.key==='ArrowUp'||event.key==='ArrowDown';
   const spaceFlip=event.key===' '&&!(target instanceof Element&&target.closest('button'));
   if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
@@ -109,7 +139,7 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
   }
  }
 
- const flashcard=<article className="flashcard atlas-flashcard" ref={card} aria-labelledby={cardTitle} onKeyDown={expanded?undefined:shortcut}>
+ const flashcard=<article className="flashcard atlas-flashcard" data-large-text={largeText||undefined} ref={card} aria-labelledby={cardTitle} onKeyDown={expanded?undefined:shortcut}>
   <div className="question-meta flashcard-meta">
    <span className="flash-topic">{question.topic}</span>
    <label className="flashcard-jump">
@@ -122,7 +152,7 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
     {onSave&&<button type="button" className="btn secondary library-save" disabled={busy} aria-pressed={!!saved} aria-label={saved?'Remove from saved cards':'Save for later'} onClick={onSave}>
      <Bookmark size={16}/><span>{saved?'Saved':'Save'}</span>
     </button>}
-    {!expanded&&<button ref={launch} type="button" className="btn flash-expand" aria-haspopup="dialog" onClick={open}>
+    {!expanded&&<button ref={launch} type="button" className="btn flash-expand" aria-haspopup="dialog" aria-keyshortcuts="F" onClick={open}>
      <Maximize size={16}/>Full screen
     </button>}
    </div>
@@ -162,20 +192,27 @@ export default function StudyFlashcards({question,position,total,unitLabel,flipp
   <div className="flashcard-placeholder" style={{height:inlineHeight}} aria-hidden="true"/>
   <dialog ref={dialog} className="flash-stage" aria-labelledby={stageTitle} onKeyDown={shortcut}
    onCancel={event=>{event.preventDefault();setExpanded(false);}}>
+   <div className="flash-stage-viewport" ref={viewport}>
    <header className="flash-stage-header">
     <div className="flash-stage-brand">
      <span className="tiny-icon violet" aria-hidden="true"><BookOpen size={20}/></span>
      <div><h2 id={stageTitle}>Flashcards</h2><p>{unitLabel}</p></div>
     </div>
-    <button type="button" className="btn secondary flash-exit" onClick={()=>setExpanded(false)}><Minimize size={17}/><span>Exit full screen</span></button>
+    <div className="flash-stage-controls">
+     <button type="button" className="btn quiet flash-text-toggle" aria-pressed={largeText} onClick={()=>setLargeText(value=>!value)}><Type size={17}/>Larger text</button>
+     {canFillScreen&&<button type="button" className="btn quiet" aria-pressed={fillingScreen} onClick={toggleScreen}><Maximize size={17}/>Fill screen</button>}
+     <button type="button" className="btn secondary flash-exit" aria-label="Exit full screen" onClick={()=>setExpanded(false)}><Minimize size={17}/><span>Exit</span></button>
+    </div>
    </header>
    <div className="flash-stage-main">
     {error&&<p className="flash-stage-error" role="alert">{error}</p>}
+    {screenNotice&&!error&&<p className="flash-stage-error" role="status">{screenNotice}</p>}
     {flashcard}
    </div>
    <footer className="flash-stage-footer" aria-hidden="true">
     <span><kbd>←</kbd> <kbd>→</kbd> Navigate</span><span><kbd>↑</kbd> <kbd>↓</kbd> or <kbd>Space</kbd> Flip</span><span><kbd>Esc</kbd> Exit</span>
    </footer>
+   </div>
   </dialog>
  </>;
 }
