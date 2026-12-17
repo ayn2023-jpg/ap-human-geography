@@ -32,7 +32,7 @@ body :is(.setup-eligibility,.fixed-time-card,.ranked-session-strip,.leader-note,
  background:#17171f;border-color:var(--unit-edge);
 }
 body :is(.answer.selected:not(.correct,.incorrect),.setup-eligibility.qualifies,.board-format-picker [aria-pressed=true],.welcome-metrics) { border-color:var(--unit-edge); }
-body :is(.track,.flashcard-track,.quiz-page .pill,.flash-stage-header,.flashcard .flashcard-meta>span:first-child,.flashcard-jump select,.flash-expand,.flashcard .flash-review-mark:not([aria-pressed=true]),.difficulty-tag,.sidebar .saved-count,.switch) {
+body :is(.track,.flashcard-track,.quiz-page .pill,.flash-stage-header,.flashcard-jump select,.flash-expand,.flashcard .flash-review-mark:not([aria-pressed=true]),.difficulty-tag,.sidebar .saved-count,.switch) {
  background:var(--unit-selected);color:var(--unit-ink);border-color:var(--unit-edge);
 }
 body :is(.flashcard-track i,.track i,.switch.on,.choice-dot) { background:var(--accent); }
