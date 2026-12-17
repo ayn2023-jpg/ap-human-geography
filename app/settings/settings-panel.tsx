@@ -1,7 +1,8 @@
 'use client';
 
 import {useState, type FormEvent} from 'react';
-import {Check, Headphones, LogIn, LogOut, ShieldCheck, UserRound} from 'lucide-react';
+import {Check, Headphones, LogIn, LogOut, Monitor, ShieldCheck, UserRound} from 'lucide-react';
+import {InterfaceControls} from '../interface-preferences';
 import type {ProfileSharing} from '../../lib/live-presence';
 import ProfileEditor from '../profile-editor';
 
@@ -22,6 +23,7 @@ const sections = [
   {id: 'account', label: 'Account', Icon: LogIn},
   {id: 'profile', label: 'Profile', Icon: UserRound},
   {id: 'privacy', label: 'Privacy', Icon: ShieldCheck},
+  {id: 'appearance', label: 'Appearance', Icon: Monitor},
   {id: 'study-music', label: 'Study music', Icon: Headphones},
 ] as const;
 
@@ -73,7 +75,7 @@ export default function SettingsPanel({account, sharing, profile: initialProfile
 
   return <div className="atlas-settings-layout">
     <nav className="atlas-settings-nav" aria-label="Settings sections">
-      {sections.filter(({id}) => account || id === 'account' || id === 'study-music').map(({id, label, Icon}) =>
+      {sections.filter(({id}) => account || id === 'account' || id === 'appearance' || id === 'study-music').map(({id, label, Icon}) =>
         <a href={'#' + id} key={id}><Icon size={18} aria-hidden="true"/>{label}</a>)}
     </nav>
     <div className="atlas-settings-content">
@@ -138,6 +140,14 @@ export default function SettingsPanel({account, sharing, profile: initialProfile
           </div>
         </form>
       </section>}
+
+      <section id="appearance" className="atlas-settings-card" aria-labelledby="settings-appearance-title">
+        <header className="atlas-settings-card-heading">
+          <h2 id="settings-appearance-title">Appearance and feedback</h2>
+          <p>Preferences for this browser.</p>
+        </header>
+        <InterfaceControls/>
+      </section>
 
       <section id="study-music" className="atlas-settings-card" aria-labelledby="settings-music-title">
         <header className="atlas-settings-card-heading">

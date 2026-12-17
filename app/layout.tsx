@@ -16,6 +16,7 @@ import "./phone-polish.css";
 import "./atlas-redesign.css";
 import StudyMusic from "./study-music";
 import {PresenceProvider} from "./online-presence";
+import {InterfacePreferences} from "./interface-preferences";
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#0c0d10" };
 
@@ -38,7 +39,7 @@ export default function RootLayout({
       <head>
         <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
-      <body className="antialiased"><PresenceProvider>{children}<StudyMusic/></PresenceProvider></body>
+      <body className="antialiased"><InterfacePreferences/><PresenceProvider>{children}<StudyMusic/></PresenceProvider></body>
     </html>
   );
 }
