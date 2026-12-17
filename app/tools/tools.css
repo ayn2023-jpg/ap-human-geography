@@ -7,7 +7,7 @@
  --study-muted:var(--muted);
  --study-accent:var(--atlas-focus);
  --study-action:var(--primary-fill);
- width:min(100%,1240px);
+ width:min(100%,1480px);
  max-width:none;
  margin-inline:auto;
  padding:max(18px,env(safe-area-inset-top)) max(clamp(16px,4vw,48px),env(safe-area-inset-right)) max(42px,env(safe-area-inset-bottom)) max(clamp(16px,4vw,48px),env(safe-area-inset-left));
@@ -27,7 +27,7 @@
 
 .tools-workspace {
  display:grid;
- grid-template-columns:minmax(170px,218px) minmax(0,1fr);
+ grid-template-columns:clamp(170px,18vw,238px) minmax(0,1fr);
  align-items:start;
  gap:clamp(18px,3vw,34px);
 }
@@ -63,8 +63,10 @@ body .tools-page .tools-courses .course-tone {
  background:transparent;
  color:var(--study-ink);
 }
-body .tools-page .tools-courses .course-tone[aria-current=page] { background:var(--atlas-selected); border-color:transparent; }
-body .tools-page .tools-courses .course-tone:hover { background:var(--atlas-raised); border-color:var(--study-line); }
+body .tools-page .tools-courses .course-tone[aria-current=page] {
+ background:none; border-color:transparent; box-shadow:inset 2px 0 var(--accent);
+}
+body .tools-page .tools-courses .course-tone:hover { background:none; color:#fff; border-color:transparent; }
 body .tools-page .tools-courses .course-tone > svg { opacity:.9; }
 .tools-page .course-tone small { display:block; font-size:.6875rem; color:var(--study-muted); }
 body .tools-page .course-tone .tool-unit-title { display:block; font-size:.8125rem; line-height:1.35; }
@@ -90,9 +92,21 @@ body .tools-page .tools-picker .btn {
  font-size:.875rem;
 }
 body .tools-page :is(.tools-picker,.tools-deck-queues) .btn.primary {
- background:var(--study-action);
+ background:none;
  border-color:transparent;
- color:white;
+ box-shadow:inset 0 -2px var(--accent);
+ color:var(--study-ink);
+ font-weight:650;
+}
+body .tools-page :is(.tools-picker,.tools-deck-queues) .btn:hover:not(:disabled) {
+ background:none; border-color:transparent; color:var(--study-ink); translate:none;
+}
+body .tools-page :is(.tools-picker,.tools-deck-queues) .btn:not(.primary):hover:not(:disabled) {
+ box-shadow:inset 0 -1px var(--atlas-outline);
+}
+body .tools-page :is(button,a,summary):focus-visible {
+ outline:1px solid #bbc9e0;
+ outline-offset:1px;
 }
 
 body .tools-page :is(.tools-panel,.tools-sources) {

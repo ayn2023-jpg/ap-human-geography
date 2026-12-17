@@ -18,7 +18,7 @@ import StudyMusic from "./study-music";
 import {PresenceProvider} from "./online-presence";
 import {InterfacePreferences} from "./interface-preferences";
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#0c0d10" };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#0d1018" };
 
 export const metadata: Metadata = {
   title: "Atlas · AP Human Geography",
